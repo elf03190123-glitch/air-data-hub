@@ -1,0 +1,467 @@
+[
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "ZE",
+  "category": "항공사",
+  "meaning": "이스타항공"
+ },
+ {
+  "code": "TW",
+  "category": "항공사",
+  "meaning": "트리니티항공 (옛 티웨이항공)"
+ },
+ {
+  "code": "LJ",
+  "category": "항공사",
+  "meaning": "진에어"
+ },
+ {
+  "code": "BX",
+  "category": "항공사",
+  "meaning": "에어부산"
+ },
+ {
+  "code": "YP",
+  "category": "항공사",
+  "meaning": "에어프레미아"
+ },
+ {
+  "code": "WE",
+  "category": "항공사",
+  "meaning": "파라타항공"
+ },
+ {
+  "code": "RS",
+  "category": "항공사",
+  "meaning": "에어서울"
+ },
+ {
+  "code": "CA",
+  "category": "항공사",
+  "meaning": "중국국제항공(에어차이나)"
+ },
+ {
+  "code": "MU",
+  "category": "항공사",
+  "meaning": "중국동방항공"
+ },
+ {
+  "code": "CZ",
+  "category": "항공사",
+  "meaning": "중국남방항공"
+ },
+ {
+  "code": "FM",
+  "category": "항공사",
+  "meaning": "상하이항공 (동방항공 계열)"
+ },
+ {
+  "code": "9C",
+  "category": "항공사",
+  "meaning": "춘추항공 (LCC)"
+ },
+ {
+  "code": "SC",
+  "category": "항공사",
+  "meaning": "산둥항공"
+ },
+ {
+  "code": "QW",
+  "category": "항공사",
+  "meaning": "칭다오항공"
+ },
+ {
+  "code": "ZH",
+  "category": "항공사",
+  "meaning": "선전항공"
+ },
+ {
+  "code": "HO",
+  "category": "항공사",
+  "meaning": "준야오항공"
+ },
+ {
+  "code": "3U",
+  "category": "항공사",
+  "meaning": "쓰촨항공"
+ },
+ {
+  "code": "GJ",
+  "category": "항공사",
+  "meaning": "룽에어(장룽항공)"
+ },
+ {
+  "code": "MF",
+  "category": "항공사",
+  "meaning": "샤먼항공"
+ },
+ {
+  "code": "JD",
+  "category": "항공사",
+  "meaning": "수도항공"
+ },
+ {
+  "code": "HU",
+  "category": "항공사",
+  "meaning": "하이난항공"
+ },
+ {
+  "code": "GS",
+  "category": "항공사",
+  "meaning": "톈진항공"
+ },
+ {
+  "code": "DR",
+  "category": "항공사",
+  "meaning": "루이리항공"
+ },
+ {
+  "code": "9H",
+  "category": "항공사",
+  "meaning": "창안항공"
+ },
+ {
+  "code": "QR",
+  "category": "항공사",
+  "meaning": "카타르항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "GMP",
+  "category": "공항",
+  "meaning": "김포국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "CJU",
+  "category": "공항",
+  "meaning": "제주국제공항"
+ },
+ {
+  "code": "TAE",
+  "category": "공항",
+  "meaning": "대구국제공항"
+ },
+ {
+  "code": "CJJ",
+  "category": "공항",
+  "meaning": "청주국제공항"
+ },
+ {
+  "code": "YNY",
+  "category": "공항",
+  "meaning": "양양국제공항 (12/21 상하이 취항 예정)"
+ },
+ {
+  "code": "PEK",
+  "category": "공항",
+  "meaning": "베이징(서우두) (수도)"
+ },
+ {
+  "code": "PKX",
+  "category": "공항",
+  "meaning": "베이징(다싱) (수도)"
+ },
+ {
+  "code": "TSN",
+  "category": "공항",
+  "meaning": "톈진"
+ },
+ {
+  "code": "SJW",
+  "category": "공항",
+  "meaning": "스자좡"
+ },
+ {
+  "code": "SHE",
+  "category": "공항",
+  "meaning": "선양"
+ },
+ {
+  "code": "DLC",
+  "category": "공항",
+  "meaning": "다롄"
+ },
+ {
+  "code": "CGQ",
+  "category": "공항",
+  "meaning": "창춘"
+ },
+ {
+  "code": "YNJ",
+  "category": "공항",
+  "meaning": "옌지"
+ },
+ {
+  "code": "HRB",
+  "category": "공항",
+  "meaning": "하얼빈"
+ },
+ {
+  "code": "JMU",
+  "category": "공항",
+  "meaning": "자무쓰"
+ },
+ {
+  "code": "PVG",
+  "category": "공항",
+  "meaning": "상하이(푸둥)"
+ },
+ {
+  "code": "SHA",
+  "category": "공항",
+  "meaning": "상하이(훙차오)"
+ },
+ {
+  "code": "TAO",
+  "category": "공항",
+  "meaning": "칭다오"
+ },
+ {
+  "code": "WEH",
+  "category": "공항",
+  "meaning": "웨이하이"
+ },
+ {
+  "code": "YNT",
+  "category": "공항",
+  "meaning": "옌타이"
+ },
+ {
+  "code": "TNA",
+  "category": "공항",
+  "meaning": "지난"
+ },
+ {
+  "code": "NKG",
+  "category": "공항",
+  "meaning": "난징"
+ },
+ {
+  "code": "WUX",
+  "category": "공항",
+  "meaning": "우시"
+ },
+ {
+  "code": "YTY",
+  "category": "공항",
+  "meaning": "양저우"
+ },
+ {
+  "code": "YNZ",
+  "category": "공항",
+  "meaning": "옌청"
+ },
+ {
+  "code": "HGH",
+  "category": "공항",
+  "meaning": "항저우"
+ },
+ {
+  "code": "NGB",
+  "category": "공항",
+  "meaning": "닝보"
+ },
+ {
+  "code": "WNZ",
+  "category": "공항",
+  "meaning": "원저우"
+ },
+ {
+  "code": "HFE",
+  "category": "공항",
+  "meaning": "허페이"
+ },
+ {
+  "code": "XMN",
+  "category": "공항",
+  "meaning": "샤먼"
+ },
+ {
+  "code": "FOC",
+  "category": "공항",
+  "meaning": "푸저우"
+ },
+ {
+  "code": "CAN",
+  "category": "공항",
+  "meaning": "광저우"
+ },
+ {
+  "code": "SZX",
+  "category": "공항",
+  "meaning": "선전"
+ },
+ {
+  "code": "KWL",
+  "category": "공항",
+  "meaning": "구이린"
+ },
+ {
+  "code": "HAK",
+  "category": "공항",
+  "meaning": "하이커우"
+ },
+ {
+  "code": "WUH",
+  "category": "공항",
+  "meaning": "우한"
+ },
+ {
+  "code": "CSX",
+  "category": "공항",
+  "meaning": "창사"
+ },
+ {
+  "code": "DYG",
+  "category": "공항",
+  "meaning": "장자제"
+ },
+ {
+  "code": "CGO",
+  "category": "공항",
+  "meaning": "정저우"
+ },
+ {
+  "code": "TFU",
+  "category": "공항",
+  "meaning": "청두(톈푸)"
+ },
+ {
+  "code": "CKG",
+  "category": "공항",
+  "meaning": "충칭"
+ },
+ {
+  "code": "KMG",
+  "category": "공항",
+  "meaning": "쿤밍"
+ },
+ {
+  "code": "KWE",
+  "category": "공항",
+  "meaning": "구이양"
+ },
+ {
+  "code": "XIY",
+  "category": "공항",
+  "meaning": "시안"
+ },
+ {
+  "code": "SYX",
+  "category": "공항",
+  "meaning": "싼야 (지난 경유편만 있음, 직항 없음)"
+ },
+ {
+  "code": "URC",
+  "category": "공항",
+  "meaning": "우루무치 (옌타이 경유편만 있음, 직항 없음)"
+ },
+ {
+  "code": "77W",
+  "category": "기종",
+  "meaning": "B777-300ER"
+ },
+ {
+  "code": "772",
+  "category": "기종",
+  "meaning": "B777-200ER"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "359",
+  "category": "기종",
+  "meaning": "A350-900"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "332",
+  "category": "기종",
+  "meaning": "A330-200"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "321",
+  "category": "기종",
+  "meaning": "A321-200"
+ },
+ {
+  "code": "32N",
+  "category": "기종",
+  "meaning": "A320neo"
+ },
+ {
+  "code": "320",
+  "category": "기종",
+  "meaning": "A320"
+ },
+ {
+  "code": "739",
+  "category": "기종",
+  "meaning": "B737-900"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8 (대한항공 표기 B737-8)"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "경유 연결 구간",
+  "category": "표기 규칙",
+  "meaning": "인천→칭다오→시안처럼 한 편이 중국 안에서 이어질 때는 한국과 맞닿은 구간(인천→칭다오)만 센다. 비고에 '같은 편이 ○○까지 이어짐'으로 적는다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편(예: OZ371Y)은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]

@@ -9,13 +9,17 @@
      POST https://www.airport.kr/dep/ap_ko/getDepPasSchList.do  (도착은 /arr/ap_ko/getArrPasSchList.do)
      — 먼저 /ap_ko/869/subview.do 를 열어 쿠키를 받아야 한다. airport=<현지 공항 코드>, daySel=YYYYMMDD
      — 공동운항은 같은 masterflight 의 다른 fnumber 로 온다. 실제 운항편은 fnumber == masterflight.
+     — 경유편은 p1code(최종 목적지·출발지)와 p2code(중간 기착지)로 온다. 한국과 맞닿은 기착지가 허브 공항이면 그 구간만 세고,
+       뒤로 이어지는 구간은 빼서(요약에 적음) 같은 편을 두 번 세지 않는다.
      — 편명 끝에 영문자가 붙은 편(VN433Y 등)은 전날 편이 지연돼 날짜를 넘긴 것이라 세지 않는다(요약에 적음).
   지방공항(PUS·CJJ·TAE·MWX·YNY·CJU·GMP): 한국공항공사 국제선 운항스케줄 (요일·적용 기간)
      POST https://www.airport.co.kr/gimhae/ajaxf/frFlightSchSvc/getFilghtSchInternational.do
      pAirport=<한국 공항>, pSelType=sel, pFindDate=YYYY-MM-DD, pIotype=ALL  → data.outList / data.inList
      — 공동운항 정보 없음. 같은 편이 여러 행(기간·요일별)으로 나뉘어 올 수 있어 날짜로 합친다.
 
-hub.json 에서 쓰는 값: R, dest[].code/name, focus, kr[].code/name, collect.kac(조회할 지방공항), collect.season_note
+hub.json 에서 쓰는 값: R, dest[].code/name, focus, kr[].code/name, collect.kac(조회할 지방공항), collect.season_note,
+  collect.place_names(허브 밖 공항의 한글 이름 — 경유편 비고에 씀),
+  collect.airline_names(공항 사이트 항공사 표기 → 페이지 표기), collect.airline_code_names(이름이 비어 올 때 편명 코드로 채움)
 결과는 날짜별로 펼쳐 센 뒤 (방향·한국 공항·현지 공항·편명·시각) 단위로 묶는다.
 """
 from __future__ import annotations
@@ -75,9 +79,21 @@ def collect_icn(days: list[dt.date], dests: list[str]) -> list[dict]:
                         continue
                     codes = sorted({x["fnumber"] for x in lst if x.get("masterflight") == s["masterflight"] and x["fnumber"] != s["fnumber"]})
                     via = [c for c in (s.get("p2code"), s.get("p3code")) if c]
+                    # 경유편: p1code 가 최종 목적지(도착편은 출발지), p2code 가 중간 기착지.
+                    # 한국과 맞닿은 기착지가 이 허브의 공항이면 그 공항 행에서 이미 세므로, 이어지는 구간(예: 인천→칭다오→시안의 시안)은 뺀다.
+                    if via:
+                        near = via[0] if kind == "OUT" else via[-1]
+                        if near != ap and near in dests:
+                            SKIPPED.append(f"{kind} {ap} {s['fnumber']} {day.month}/{day.day} ({near} 경유 연결 구간)")
+                            continue
+                        if near == ap:
+                            via = []
+                            beyond = s.get("p1code", "")
+                    else:
+                        beyond = ""
                     out.append({"dir": kind, "kr_code": "ICN", "ph_code": ap, "airline": s.get("airlineNameKo", ""), "flight": s["fnumber"],
                                 "codeshare": ", ".join(codes), "time": s.get("stime", ""), "terminal": s.get("terminal", ""), "date": day,
-                                "via": via, "first_port": s.get("p1code", ""), "source": "인천국제공항공사 여객 출·도착 시간표"})
+                                "via": via, "first_port": s.get("p1code", ""), "beyond": beyond if not via else "", "source": "인천국제공항공사 여객 출·도착 시간표"})
                 time.sleep(0.25)
     return out
 
@@ -124,6 +140,7 @@ def build_rows(recs: list[dict], cfg: dict, all_days: list[dt.date]) -> list[dic
     R = cfg["R"]
     focus = set(cfg.get("focus") or [])
     aname = cfg.get("collect", {}).get("airline_names", {})  # 공항 사이트 표기 → 페이지 표기
+    cnames = cfg.get("collect", {}).get("airline_code_names", {})  # 공항 사이트에 항공사 이름이 비어 올 때 편명 앞 두 글자로 채움
     # 같은 편이 날에 따라 시각만 조금 다르면 한 줄로 합친다 (많은 쪽 시각을 대표로, 나머지는 비고에).
     # 같은 날 같은 편명이 두 번 뜨면(시각이 다른 별개 운항) 시각별로 따로 둔다.
     by_flight: dict[tuple, list[dict]] = {}
@@ -155,10 +172,13 @@ def build_rows(recs: list[dict], cfg: dict, all_days: list[dt.date]) -> list[dic
             notes.append("다른 시각: " + ", ".join(f"{DOW[x.weekday()]}({x.month}/{x.day}) {t} {word}" for x, t in others))
         if g["via"]:
             notes.append(f"경유: {'·'.join(g['via'])}")
+        if g.get("beyond"):
+            b = names.get(g["beyond"]) or cfg.get("collect", {}).get("place_names", {}).get(g["beyond"], g["beyond"])
+            notes.append(f"같은 편이 {b}까지 이어짐(이 구간만 셈)" if d == "OUT" else f"같은 편이 {b}에서 출발(이 구간만 셈)")
         rows.append({
             "id": f"{d}-{kr}-{fl}-{tm.replace(':', '')}", "dir": d, "direction": f"한국→{R}" if d == "OUT" else f"{R}→한국",
             "kr_code": kr, "kr_airport": krn.get(kr, KAC_NAMES.get(kr, kr)), "ph_code": ph, "ph_airport": names.get(ph, ph),
-            "project": "Y" if ph in focus else "", "airline": aname.get(g["airline"], g["airline"]), "flight": fl, "codeshare": ", ".join(sorted(g["codes"])),
+            "project": "Y" if ph in focus else "", "airline": aname.get(g["airline"], g["airline"]) or cnames.get(fl[:2], ""), "flight": fl, "codeshare": ", ".join(sorted(g["codes"])),
             "days": days_label(dates, all_days), "weekly": len(dates), "kr_time": tm, "time_basis": "한국 출발" if d == "OUT" else "한국 도착",
             "terminal": g["terminal"], "dates": "·".join(f"{x.month}/{x.day}" for x in dates), "source": g["source"], "note": "; ".join(notes),
         })
@@ -200,7 +220,7 @@ def main() -> None:
     for r in rows:
         summary.append(f"  {r['dir']:<3} {r['kr_code']}-{r['ph_code']} {r['flight']:<7} {r['kr_time']} {r['days']:<12} x{r['weekly']} {r['airline']} {r['codeshare']} {r['note']}")
     if SKIPPED:
-        summary.append(f"  지연 임시 편명이라 뺀 편: {', '.join(SKIPPED)}")
+        summary.append(f"  세지 않은 편(지연 임시 편명·경유 연결 구간): {', '.join(SKIPPED)}")
     if extra:
         summary.append(f"  ! hub.json kr 에 없는 한국 공항에서 운항 발견: {', '.join(extra)} — kr 목록에 추가 검토")
     no_flight = [d for d in dests if not any(r["ph_code"] == d for r in rows)]

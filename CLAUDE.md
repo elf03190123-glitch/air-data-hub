@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름(예: 세부·보홀 제안의 공항 운영사)을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -32,7 +32,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -53,7 +53,7 @@
 | `detail_hide_cols` | 항공편 상세에서 숨길 열(공식 시간표에 없는 `ph_arr`·`duration`) |
 | `pair_plus1` | 귀국편 짝을 편명+1로 먼저 찾는 항공사(필리핀항공 `PR`). 나머지는 편명−1 우선 |
 | `basis_label` | 기종 근거 이름(`원문` 또는 `조사`) |
-| `collect.kac` | 수집 때 같이 조회할 지방공항. `collect.airline_names`는 공항 사이트 표기를 바꿀 이름. `collect.season_note`는 주간 탭 설명 문구 |
+| `collect.kac` | 수집 때 같이 조회할 지방공항. `collect.airline_names`는 공항 사이트 표기를 바꿀 이름(인천·한국공항공사 표기가 서로 다를 때 맞춤), `collect.airline_code_names`는 이름이 비어 올 때 편명 코드로 채울 이름, `collect.place_names`는 허브 밖 공항(경유편이 이어지는 곳)의 한글 이름. `collect.season_note`는 주간 탭 설명 문구 |
 
 ## 실행
 ```bash
@@ -124,6 +124,12 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 한국 공항은 인천·김포·김해·제주·대구·청주(`kr`). 양양·무안은 이번 주 일본 직항이 없어 `kr`에서 뺐다(수집 대상 `collect.kac`에는 남아 있음).
   - 개요·주간 카드와 요일별 차트는 권역(간토·간사이·규슈·주부·홋카이도·도호쿠·주고쿠·시코쿠·오키나와)으로 묶는다.
   - 편이 많아(272편) 기종 조사는 항공사 묶음별로 나눠 Trip.com 운항기록으로 했다. 대한항공 B737-900(188석)은 737-900ER(173석)과 섞일 수 있고, 대한항공 표기 `B737-8`은 다른 항공사의 `B737 MAX 8`과 같은 기종이다.
+- 2026-12-06 사용자 요청으로 `china` 추가.
+  - 범위: 중국 본토만. 홍콩·마카오·대만은 넣지 않았다. 후보 70곳을 조회해 이번 주 직항이 있는 39곳만 둔다.
+  - 수도 베이징은 공항이 둘이라 `focus`에 서우두 PEK·다싱 PKX를 함께 넣는다. 권역: 화북·동북·상하이·산둥·화동·화남·화중·서부.
+  - 한국 공항은 인천·김포·김해·제주·대구·청주. 양양은 12/21 파라타 상하이 취항 뒤 `kr`에 넣는다.
+  - **경유편 이중 계산 수정**: 인천 시간표는 한 편(예: MU5022 인천→칭다오→시안)을 칭다오와 시안 양쪽에서 돌려준다. 이제 `collect_week.py`는 한국과 맞닿은 기착지가 허브 공항이면 그 구간만 세고, 이어지는 구간은 빼서 요약에 적는다. 비고에는 '같은 편이 ○○까지 이어짐(이 구간만 셈)'으로 남는다. 기착지가 허브 공항이 아니면(예: 아에로멕시코 몬테레이 경유) 예전처럼 센다. 기존 허브에는 해당 사례가 없었다.
+  - **항공사 표기**: 인천과 한국공항공사가 중국 항공사 이름을 다르게 준다(산동/산둥, 사천/쓰촨, 심천/선전 등). 좌석 탭은 항공사 이름으로 편을 찾으므로 `collect.airline_names`로 맞춘다. 창안항공(9H)은 이름이 비어 와 `airline_code_names`로 채운다.
 - 2026-12-06 사용자 요청: 글자 크기 3단계(작게 87.5%·보통 100%·크게 120%) 알약 단추를 목록 페이지와 모든 허브 머리말 오른쪽 위에 넣었다.
   - `html[data-fs]`로 루트 글자 크기만 바꾼다. 그래서 화면 글자는 **px 대신 rem**으로 쓴다(새 CSS·인라인 스타일도 마찬가지). d3 축 눈금도 CSS로 rem에 맞췄다.
   - 고른 값은 브라우저 localStorage `adh-fs`에 저장돼 모든 허브에 같이 적용된다. `<head>`의 짧은 스크립트가 먼저 적용해 깜빡임이 없다. 바꾸면 `hub:fontsize` 이벤트로 차트를 다시 그린다.
