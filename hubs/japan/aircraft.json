@@ -1,0 +1,1362 @@
+{
+ "YP731": {
+  "aircraft": "B787-9",
+  "note": "",
+  "src": "https://us.trip.com/flights/status-yp731/"
+ },
+ "OZ102": {
+  "aircraft": "A380-800",
+  "note": "최근 A330·B777-200ER와 혼용. 12/17부터 A350-900",
+  "src": "https://www.trip.com/flights/status-OZ102/"
+ },
+ "KE703": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE703/"
+ },
+ "KE711": {
+  "aircraft": "B737-8",
+  "note": "B777-300ER·A321neo와 혼용",
+  "src": "https://www.trip.com/flights/status-KE711/"
+ },
+ "KE707": {
+  "aircraft": "A220-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE707/"
+ },
+ "OZ106": {
+  "aircraft": "A321neo",
+  "note": "12/17부터 대한항공 B737-8, 1/1부터 B737-800",
+  "src": "https://www.trip.com/flights/status-OZ106/"
+ },
+ "KE713": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE713/"
+ },
+ "ET672": {
+  "aircraft": "A350-900",
+  "note": "아디스아바바–인천–나리타 연결편",
+  "src": "https://www.trip.com/flights/status-ET672/"
+ },
+ "OZ108": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://us.trip.com/flights/status-oz108/"
+ },
+ "KE705": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE705/"
+ },
+ "KE2129": {
+  "aircraft": "B737-900",
+  "note": "737-900ER(173석)과 혼용 가능",
+  "src": "https://www.trip.com/flights/status-KE2129/"
+ },
+ "KE2125": {
+  "aircraft": "B737-900",
+  "note": "737-900ER(173석)과 혼용 가능",
+  "src": "https://www.trip.com/flights/status-KE2125/"
+ },
+ "KE2131": {
+  "aircraft": "B737-900",
+  "note": "737-900ER(173석)과 혼용 가능",
+  "src": "https://www.trip.com/flights/status-KE2131/"
+ },
+ "KE751": {
+  "aircraft": "A350-900",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE751/"
+ },
+ "OZ178": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ178/"
+ },
+ "NH862": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-NH862/"
+ },
+ "JL90": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-JL090/"
+ },
+ "OZ1085": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ1085/"
+ },
+ "KE2101": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2101/"
+ },
+ "JL92": {
+  "aircraft": "B777-300ER",
+  "note": "최근 3일 기록만 확인",
+  "src": "https://www.trip.com/flights/status-JL092/"
+ },
+ "NH864": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-NH864/"
+ },
+ "OZ1045": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://us.trip.com/flights/status-oz1045/"
+ },
+ "KE2103": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2103/"
+ },
+ "KE2105": {
+  "aircraft": "A330-300 (프레스티지 스위트 272석)",
+  "note": "",
+  "src": "https://www.aerolopa.com/super-schedule/SEL-TYO/business"
+ },
+ "OZ1065": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ1065/"
+ },
+ "JL94": {
+  "aircraft": "B767-300ER",
+  "note": "일부 날 B787-9",
+  "src": "https://www.trip.com/flights/status-JL094/"
+ },
+ "NH868": {
+  "aircraft": "B767-300ER",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-NH868/"
+ },
+ "OZ112": {
+  "aircraft": "A350-900",
+  "note": "일부 날 B777-200ER",
+  "src": "https://www.trip.com/flights/status-OZ112/"
+ },
+ "KE723": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE723/"
+ },
+ "KE727": {
+  "aircraft": "B787-10",
+  "note": "A330·A350·B777-300ER·B737과 혼용",
+  "src": "https://www.trip.com/flights/status-KE727/"
+ },
+ "KE725": {
+  "aircraft": "B737-900",
+  "note": "737-900ER(173석)과 혼용 가능",
+  "src": "https://www.trip.com/flights/status-KE725/"
+ },
+ "OZ114": {
+  "aircraft": "A350-900",
+  "note": "일부 날 A321neo·B777-200ER",
+  "src": "https://www.trip.com/flights/status-OZ114/"
+ },
+ "OZ116": {
+  "aircraft": "A321neo",
+  "note": "A321-200과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-OZ116/"
+ },
+ "KE721": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE721/"
+ },
+ "KE737": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE737/"
+ },
+ "OZ118": {
+  "aircraft": "A321-200",
+  "note": "A321neo와 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-OZ118/"
+ },
+ "OZ1145": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ1145/"
+ },
+ "KE2117": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2117/"
+ },
+ "KE2119": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2119/"
+ },
+ "OZ1165": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://ph.trip.com/flights/status-oz1165"
+ },
+ "KE2171": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2171/"
+ },
+ "OZ1163": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ1163/"
+ },
+ "KE2173": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2173/"
+ },
+ "OZ122": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ122/"
+ },
+ "KE745": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE745/"
+ },
+ "OZ124": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ124/"
+ },
+ "KE749": {
+  "aircraft": "B787-10",
+  "note": "B787-9와 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-KE749/"
+ },
+ "KE2133": {
+  "aircraft": "B737-900",
+  "note": "737-900ER(173석)과 혼용 가능",
+  "src": "https://www.trip.com/flights/status-KE2133/"
+ },
+ "KE2189": {
+  "aircraft": "A220-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2189/"
+ },
+ "KE2197": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2197/"
+ },
+ "OZ132": {
+  "aircraft": "A330-300",
+  "note": "A321neo 편성이었으나 실제 A330-300. 12/17부터 대한항공 A321neo",
+  "src": "https://www.trip.com/flights/status-OZ132/"
+ },
+ "KE787": {
+  "aircraft": "B777-300ER (프레스티지 슬리퍼)",
+  "note": "B787-10·A350과 혼용. 좌석 버전 미확인",
+  "src": "https://www.trip.com/flights/status-KE787/"
+ },
+ "KE791": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "A330 좌석 버전 미확인, 가장 많은 버전으로 계산",
+  "src": "https://www.trip.com/flights/status-KE791/"
+ },
+ "OZ134": {
+  "aircraft": "A330-300",
+  "note": "일부 날 B777-200ER",
+  "src": "https://www.trip.com/flights/status-OZ134/"
+ },
+ "KE781": {
+  "aircraft": "B737-900",
+  "note": "A321neo와 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-KE781/"
+ },
+ "KE2191": {
+  "aircraft": "A220-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2191/"
+ },
+ "KE2155": {
+  "aircraft": "B737-900",
+  "note": "일부 날 B737-8",
+  "src": "https://www.trip.com/flights/status-KE2155/"
+ },
+ "KE2177": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2177/"
+ },
+ "OZ158": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ158/"
+ },
+ "KE2181": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2181/"
+ },
+ "KE2179": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2179/"
+ },
+ "OZ174": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ174/"
+ },
+ "YP751": {
+  "aircraft": "B787-9",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-YP751/"
+ },
+ "KE765": {
+  "aircraft": "B777-300",
+  "note": "동계 B777-300(338석) 정기 투입편",
+  "src": "https://www.aeroroutes.com/eng/261130-kenw26773"
+ },
+ "KE769": {
+  "aircraft": "A321neo",
+  "note": "B737-900·B787과 혼용",
+  "src": "https://www.trip.com/flights/status-KE769/"
+ },
+ "OZ152": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ152/"
+ },
+ "KE2193": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2193/"
+ },
+ "KE2185": {
+  "aircraft": "B737-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2185/"
+ },
+ "KE2147": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2147/"
+ },
+ "OZ172": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ172/"
+ },
+ "ZE605": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE605/"
+ },
+ "7C1181": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1181/"
+ },
+ "LJ211": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-LJ211/"
+ },
+ "LJ235": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ235/"
+ },
+ "7C1101": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1101/"
+ },
+ "7C1125": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1125/"
+ },
+ "7C1187": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1187/"
+ },
+ "ZE601": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE601/"
+ },
+ "7C1183": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-7C1183/"
+ },
+ "7C1103": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1103/"
+ },
+ "7C1129": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1129/"
+ },
+ "7C1107": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1107/"
+ },
+ "LJ263": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ263/"
+ },
+ "ZE603": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE603/"
+ },
+ "ZE607": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE607/"
+ },
+ "7C1109": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1109/"
+ },
+ "LJ271": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ271/"
+ },
+ "7C1151": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1151/"
+ },
+ "LJ719": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ719/"
+ },
+ "7C1155": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1155/"
+ },
+ "LJ721": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ721/"
+ },
+ "7C1301": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1301/"
+ },
+ "7C1391": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1391/"
+ },
+ "LJ313": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ313/"
+ },
+ "ZE611": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE611/"
+ },
+ "7C1303": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1303/"
+ },
+ "ZE615": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE615/"
+ },
+ "7C1315": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1315/"
+ },
+ "LJ329": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-LJ329/"
+ },
+ "7C1393": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1393/"
+ },
+ "LJ355": {
+  "aircraft": "B737-800",
+  "note": "운항기록 미확인, 노선 주력 기종",
+  "src": "https://www.trip.com/flights/status-LJ355/"
+ },
+ "LJ367": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ367/"
+ },
+ "ZE613": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE613/"
+ },
+ "7C1305": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1305/"
+ },
+ "7C1395": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1395/"
+ },
+ "LJ383": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ383/"
+ },
+ "ZE913": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-ZE913/"
+ },
+ "7C1325": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1325/"
+ },
+ "7C1351": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1351/"
+ },
+ "LJ611": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ611/"
+ },
+ "7C1355": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1355/"
+ },
+ "7C1327": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1327/"
+ },
+ "LJ615": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ615/"
+ },
+ "ZE915": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-ZE915/"
+ },
+ "7C1353": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1353/"
+ },
+ "LJ281": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-LJ281/"
+ },
+ "7C1621": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-7C1621/"
+ },
+ "LJ289": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8. 12/25~1/3 B777-200ER 투입 예정",
+  "src": "https://www.trip.com/flights/status-LJ289/"
+ },
+ "7C1201": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1201/"
+ },
+ "7C1203": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1203/"
+ },
+ "LJ293": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-LJ293/"
+ },
+ "LJ291": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항. 12/25~1/3 B777-200ER 투입 예정",
+  "src": "https://www.trip.com/flights/status-LJ291/"
+ },
+ "LJ731": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ731/"
+ },
+ "LJ733": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ733/"
+ },
+ "7C1601": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1601/"
+ },
+ "7C1603": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1603/"
+ },
+ "7C1401": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-7C1401/"
+ },
+ "LJ421": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ421/"
+ },
+ "LJ447": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ447/"
+ },
+ "ZE645": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-ZE645/"
+ },
+ "LJ467": {
+  "aircraft": "B737-800",
+  "note": "운항기록 미확인, 노선 주력 기종",
+  "src": "https://www.trip.com/flights/status-LJ467/"
+ },
+ "7C1403": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1403/"
+ },
+ "LJ455": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-LJ455/"
+ },
+ "ZE647": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE647/"
+ },
+ "7C1405": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1405/"
+ },
+ "7C1407": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1407/"
+ },
+ "LJ461": {
+  "aircraft": "B777-200ER",
+  "note": "12/8까지 B777-200ER, 이후 B737로 바뀔 수 있음",
+  "src": "https://www.trip.com/flights/status-LJ461/"
+ },
+ "LJ437": {
+  "aircraft": "B737-800",
+  "note": "운항기록 2일분만 확인",
+  "src": "https://www.trip.com/flights/status-LJ437/"
+ },
+ "ZE649": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE649/"
+ },
+ "7C1451": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-7C1451/"
+ },
+ "LJ517": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ517/"
+ },
+ "LJ503": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ503/"
+ },
+ "ZE941": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-ZE941/"
+ },
+ "7C1453": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-7C1453/"
+ },
+ "LJ513": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ513/"
+ },
+ "ZE943": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-ZE943/"
+ },
+ "LJ519": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ519/"
+ },
+ "LJ385": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ385/"
+ },
+ "ZE967": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE967/"
+ },
+ "7C1811": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1811/"
+ },
+ "7C1823": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1823/"
+ },
+ "ZE651": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE651/"
+ },
+ "7C1501": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1501/"
+ },
+ "ZE621": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE621/"
+ },
+ "LJ203": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ203/"
+ },
+ "ZE625": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE625/"
+ },
+ "7C1503": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1503/"
+ },
+ "LJ207": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ207/"
+ },
+ "ZE623": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-ZE623/"
+ },
+ "7C1551": {
+  "aircraft": "B737-800",
+  "note": "운항기록 1일분만 확인",
+  "src": "https://www.trip.com/flights/status-7C1551/"
+ },
+ "LJ527": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ527/"
+ },
+ "ZE951": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE951/"
+ },
+ "7C1513": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1513/"
+ },
+ "7C1615": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1615/"
+ },
+ "7C1617": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1617/"
+ },
+ "7C1721": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1721/"
+ },
+ "7C1703": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1703/"
+ },
+ "LJ299": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ299/"
+ },
+ "ZE671": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE671/"
+ },
+ "LJ391": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ391/"
+ },
+ "LJ395": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-LJ395/"
+ },
+ "ZE631": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-ZE631/"
+ },
+ "7C1801": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C1801/"
+ },
+ "LJ705": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ705/"
+ },
+ "ZE963": {
+  "aircraft": "B737 MAX 8",
+  "note": "B737-800과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-ZE963/"
+ },
+ "LJ483": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ483/"
+ },
+ "LJ479": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-LJ479/"
+ },
+ "LJ635": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ635/"
+ },
+ "BX223": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX223/"
+ },
+ "RS247": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS247/"
+ },
+ "TW241": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-TW241/"
+ },
+ "RS259": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS259/"
+ },
+ "WE501": {
+  "aircraft": "A330-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-WE501/"
+ },
+ "TW243": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW243/"
+ },
+ "WE503": {
+  "aircraft": "A330-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-WE503/"
+ },
+ "MM642": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM642/"
+ },
+ "ZG046": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-ZG046/"
+ },
+ "ZG686": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-ZG686/"
+ },
+ "TW245": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-TW245/"
+ },
+ "BX265": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX265/"
+ },
+ "RS267": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS267/"
+ },
+ "ZG044": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-ZG044/"
+ },
+ "TW249": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW249/"
+ },
+ "TW247": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-TW247/"
+ },
+ "RF392": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF392/"
+ },
+ "BX717": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-BX717/"
+ },
+ "RF322": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF322/"
+ },
+ "TW251": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW251/"
+ },
+ "RF324": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF324/"
+ },
+ "MM808": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM808/"
+ },
+ "RS301": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS301/"
+ },
+ "MM712": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM712/"
+ },
+ "TW301": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW301/"
+ },
+ "WE511": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-WE511/"
+ },
+ "BX327": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX327/"
+ },
+ "MM714": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM714/"
+ },
+ "TW303": {
+  "aircraft": "A330-200",
+  "note": "B737 MAX 8과 번갈아 운항, 일부 날 A330-300",
+  "src": "https://www.trip.com/flights/status-TW303/"
+ },
+ "BX331": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A321-200",
+  "src": "https://www.trip.com/flights/status-BX331/"
+ },
+ "RS353": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS353/"
+ },
+ "WE513": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-WE513/"
+ },
+ "BX373": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX373/"
+ },
+ "MM706": {
+  "aircraft": "A321neo",
+  "note": "피치 A321 계열은 A321LR(218석)",
+  "src": "https://www.trip.com/flights/status-MM706/"
+ },
+ "RS381": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS381/"
+ },
+ "TW305": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW305/"
+ },
+ "RS379": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS379/"
+ },
+ "TW307": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-TW307/"
+ },
+ "MM710": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM710/"
+ },
+ "RF312": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF312/"
+ },
+ "BX607": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A321-200",
+  "src": "https://www.trip.com/flights/status-BX607/"
+ },
+ "TW319": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-TW319/"
+ },
+ "TW327": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW327/"
+ },
+ "TW315": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-TW315/"
+ },
+ "MM736": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM736/"
+ },
+ "BX609": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-BX609/"
+ },
+ "MM738": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM738/"
+ },
+ "TW321": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW321/"
+ },
+ "TW331": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-TW331/"
+ },
+ "BX617": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A320·A321neo",
+  "src": "https://www.trip.com/flights/status-BX617/"
+ },
+ "RF318": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF318/"
+ },
+ "TW313": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW313/"
+ },
+ "MM740": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM740/"
+ },
+ "RF306": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF306/"
+ },
+ "MM744": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-MM744/"
+ },
+ "MM764": {
+  "aircraft": "A320neo",
+  "note": "일부 날 A320ceo 가능",
+  "src": "https://www.trip.com/flights/status-MM764/"
+ },
+ "RF342": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF342/"
+ },
+ "MM768": {
+  "aircraft": "A320neo",
+  "note": "일부 날 A320ceo 가능",
+  "src": "https://www.trip.com/flights/status-MM768/"
+ },
+ "BX9631": {
+  "aircraft": "A321-200",
+  "note": "A321neo와 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-BX9631/"
+ },
+ "BX445": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A321-200",
+  "src": "https://www.trip.com/flights/status-BX445/"
+ },
+ "RS433": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS433/"
+ },
+ "TW203": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW203/"
+ },
+ "BX453": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A321-200",
+  "src": "https://www.trip.com/flights/status-BX453/"
+ },
+ "RS457": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS457/"
+ },
+ "TW205": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW205/"
+ },
+ "TW207": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800·A330-200",
+  "src": "https://www.trip.com/flights/status-TW207/"
+ },
+ "RF332": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF332/"
+ },
+ "BX501": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-BX501/"
+ },
+ "TW213": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW213/"
+ },
+ "TW231": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW231/"
+ },
+ "BX505": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX505/"
+ },
+ "TW227": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW227/"
+ },
+ "BX509": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-BX509/"
+ },
+ "TW225": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW225/"
+ },
+ "TW215": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW215/"
+ },
+ "BX515": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX515/"
+ },
+ "TW235": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW235/"
+ },
+ "RF374": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF374/"
+ },
+ "TW285": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-TW285/"
+ },
+ "TW287": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW287/"
+ },
+ "BX9627": {
+  "aircraft": "A321-200",
+  "note": "A321neo·A320 혼용",
+  "src": "https://www.trip.com/flights/status-BX9627/"
+ },
+ "WE531": {
+  "aircraft": "A330-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-WE531/"
+ },
+ "TW263": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW263/"
+ },
+ "RF352": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF352/"
+ },
+ "BX523": {
+  "aircraft": "A321neo",
+  "note": "A321-200과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-BX523/"
+ },
+ "TW269": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW269/"
+ },
+ "RF356": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF356/"
+ },
+ "RF386": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF386/"
+ },
+ "RS471": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS471/"
+ },
+ "BX703": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-BX703/"
+ },
+ "RS297": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RS297/"
+ },
+ "BX9713": {
+  "aircraft": "A321-200",
+  "note": "A321neo와 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-BX9713/"
+ },
+ "TW281": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW281/"
+ },
+ "RF394": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF394/"
+ }
+}

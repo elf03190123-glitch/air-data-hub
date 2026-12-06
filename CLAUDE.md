@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름(예: 세부·보홀 제안의 공항 운영사)을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -32,7 +32,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -118,6 +118,12 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 대한항공 A330-300은 좌석 버전이 셋(272·276·284석)이라 라벨에 좌석 수를 넣었다. 편별 버전은 AeroLOPA 스케줄 기준.
   - 아시아나는 12/17 대한항공으로 통합된다. 통합 전 주간이라 OZ 편을 그대로 셌고, 다음 수집 때 KE 편명으로 바꾼다. 아시아나 자료를 따로 더 조사하지는 않는다.
 - 2026-12-06 `collect_week.py`: 인천 시간표에서 편명 끝에 영문자가 붙은 지연 임시 편명(VN433Y 등)은 전날 편이 날짜를 넘긴 것이라 세지 않고 요약에만 적는다.
+- 2026-12-06 사용자 요청으로 `japan` 추가.
+  - 범위: 이번 주 직항이 있는 29개 공항. 후보 43곳을 조회해 직항이 없는 14곳(이바라키·도야마·오비히로 등)은 공항 목록에서 빼고, 계절·운휴 소식은 신규·추진 노선 표에 둔다. 정기편이 생기면 `dest`에 추가한다.
+  - 수도 도쿄는 공항이 둘이라 `focus`에 하네다 HND·나리타 NRT를 함께 넣는다.
+  - 한국 공항은 인천·김포·김해·제주·대구·청주(`kr`). 양양·무안은 이번 주 일본 직항이 없어 `kr`에서 뺐다(수집 대상 `collect.kac`에는 남아 있음).
+  - 개요·주간 카드와 요일별 차트는 권역(간토·간사이·규슈·주부·홋카이도·도호쿠·주고쿠·시코쿠·오키나와)으로 묶는다.
+  - 편이 많아(272편) 기종 조사는 항공사 묶음별로 나눠 Trip.com 운항기록으로 했다. 대한항공 B737-900(188석)은 737-900ER(173석)과 섞일 수 있고, 대한항공 표기 `B737-8`은 다른 항공사의 `B737 MAX 8`과 같은 기종이다.
 - 2026-12-06 사용자 요청: 글자 크기 3단계(작게 87.5%·보통 100%·크게 120%) 알약 단추를 목록 페이지와 모든 허브 머리말 오른쪽 위에 넣었다.
   - `html[data-fs]`로 루트 글자 크기만 바꾼다. 그래서 화면 글자는 **px 대신 rem**으로 쓴다(새 CSS·인라인 스타일도 마찬가지). d3 축 눈금도 CSS로 rem에 맞췄다.
   - 고른 값은 브라우저 localStorage `adh-fs`에 저장돼 모든 허브에 같이 적용된다. `<head>`의 짧은 스크립트가 먼저 적용해 깜빡임이 없다. 바꾸면 `hub:fontsize` 이벤트로 차트를 다시 그린다.

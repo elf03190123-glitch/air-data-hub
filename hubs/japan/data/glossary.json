@@ -1,0 +1,422 @@
+[
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "JL",
+  "category": "항공사",
+  "meaning": "일본항공"
+ },
+ {
+  "code": "NH",
+  "category": "항공사",
+  "meaning": "전일본공수(ANA)"
+ },
+ {
+  "code": "MM",
+  "category": "항공사",
+  "meaning": "피치항공 (일본 LCC)"
+ },
+ {
+  "code": "ZG",
+  "category": "항공사",
+  "meaning": "집에어 도쿄 (일본항공 계열 LCC)"
+ },
+ {
+  "code": "ET",
+  "category": "항공사",
+  "meaning": "에티오피아항공 (아디스아바바–인천–나리타 연결편)"
+ },
+ {
+  "code": "YP",
+  "category": "항공사",
+  "meaning": "에어프레미아"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "LJ",
+  "category": "항공사",
+  "meaning": "진에어"
+ },
+ {
+  "code": "TW",
+  "category": "항공사",
+  "meaning": "트리니티항공 (옛 티웨이항공)"
+ },
+ {
+  "code": "ZE",
+  "category": "항공사",
+  "meaning": "이스타항공"
+ },
+ {
+  "code": "BX",
+  "category": "항공사",
+  "meaning": "에어부산"
+ },
+ {
+  "code": "RF",
+  "category": "항공사",
+  "meaning": "에어로케이"
+ },
+ {
+  "code": "RS",
+  "category": "항공사",
+  "meaning": "에어서울"
+ },
+ {
+  "code": "WE",
+  "category": "항공사",
+  "meaning": "파라타항공"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "EY",
+  "category": "항공사",
+  "meaning": "에티하드항공 (공동운항)"
+ },
+ {
+  "code": "VS",
+  "category": "항공사",
+  "meaning": "버진애틀랜틱 (공동운항)"
+ },
+ {
+  "code": "WS",
+  "category": "항공사",
+  "meaning": "웨스트젯 (공동운항)"
+ },
+ {
+  "code": "KL",
+  "category": "항공사",
+  "meaning": "KLM네덜란드항공 (공동운항)"
+ },
+ {
+  "code": "AF",
+  "category": "항공사",
+  "meaning": "에어프랑스 (공동운항)"
+ },
+ {
+  "code": "OM",
+  "category": "항공사",
+  "meaning": "몽골항공 (공동운항)"
+ },
+ {
+  "code": "AM",
+  "category": "항공사",
+  "meaning": "아에로멕시코 (공동운항)"
+ },
+ {
+  "code": "UA",
+  "category": "항공사",
+  "meaning": "유나이티드항공 (공동운항)"
+ },
+ {
+  "code": "AC",
+  "category": "항공사",
+  "meaning": "에어캐나다 (공동운항)"
+ },
+ {
+  "code": "NZ",
+  "category": "항공사",
+  "meaning": "에어뉴질랜드 (공동운항)"
+ },
+ {
+  "code": "TN",
+  "category": "항공사",
+  "meaning": "에어타히티누이 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "GMP",
+  "category": "공항",
+  "meaning": "김포국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "CJU",
+  "category": "공항",
+  "meaning": "제주국제공항"
+ },
+ {
+  "code": "TAE",
+  "category": "공항",
+  "meaning": "대구국제공항"
+ },
+ {
+  "code": "CJJ",
+  "category": "공항",
+  "meaning": "청주국제공항"
+ },
+ {
+  "code": "NRT",
+  "category": "공항",
+  "meaning": "도쿄(나리타) (수도)"
+ },
+ {
+  "code": "HND",
+  "category": "공항",
+  "meaning": "도쿄(하네다) (수도)"
+ },
+ {
+  "code": "KIX",
+  "category": "공항",
+  "meaning": "오사카(간사이)"
+ },
+ {
+  "code": "UKB",
+  "category": "공항",
+  "meaning": "고베"
+ },
+ {
+  "code": "NGO",
+  "category": "공항",
+  "meaning": "나고야(주부)"
+ },
+ {
+  "code": "FSZ",
+  "category": "공항",
+  "meaning": "시즈오카"
+ },
+ {
+  "code": "KMQ",
+  "category": "공항",
+  "meaning": "고마쓰"
+ },
+ {
+  "code": "KIJ",
+  "category": "공항",
+  "meaning": "니가타"
+ },
+ {
+  "code": "FUK",
+  "category": "공항",
+  "meaning": "후쿠오카"
+ },
+ {
+  "code": "KKJ",
+  "category": "공항",
+  "meaning": "기타큐슈"
+ },
+ {
+  "code": "HSG",
+  "category": "공항",
+  "meaning": "사가"
+ },
+ {
+  "code": "NGS",
+  "category": "공항",
+  "meaning": "나가사키"
+ },
+ {
+  "code": "KMJ",
+  "category": "공항",
+  "meaning": "구마모토"
+ },
+ {
+  "code": "OIT",
+  "category": "공항",
+  "meaning": "오이타"
+ },
+ {
+  "code": "KMI",
+  "category": "공항",
+  "meaning": "미야자키"
+ },
+ {
+  "code": "KOJ",
+  "category": "공항",
+  "meaning": "가고시마"
+ },
+ {
+  "code": "CTS",
+  "category": "공항",
+  "meaning": "삿포로(신치토세)"
+ },
+ {
+  "code": "HKD",
+  "category": "공항",
+  "meaning": "하코다테"
+ },
+ {
+  "code": "SDJ",
+  "category": "공항",
+  "meaning": "센다이"
+ },
+ {
+  "code": "AOJ",
+  "category": "공항",
+  "meaning": "아오모리"
+ },
+ {
+  "code": "HIJ",
+  "category": "공항",
+  "meaning": "히로시마"
+ },
+ {
+  "code": "OKJ",
+  "category": "공항",
+  "meaning": "오카야마"
+ },
+ {
+  "code": "YGJ",
+  "category": "공항",
+  "meaning": "요나고"
+ },
+ {
+  "code": "MYJ",
+  "category": "공항",
+  "meaning": "마쓰야마"
+ },
+ {
+  "code": "TAK",
+  "category": "공항",
+  "meaning": "다카마쓰"
+ },
+ {
+  "code": "TKS",
+  "category": "공항",
+  "meaning": "도쿠시마"
+ },
+ {
+  "code": "OKA",
+  "category": "공항",
+  "meaning": "오키나와(나하)"
+ },
+ {
+  "code": "ISG",
+  "category": "공항",
+  "meaning": "이시가키"
+ },
+ {
+  "code": "SHI",
+  "category": "공항",
+  "meaning": "미야코(시모지시마)"
+ },
+ {
+  "code": "77W",
+  "category": "기종",
+  "meaning": "B777-300ER"
+ },
+ {
+  "code": "773",
+  "category": "기종",
+  "meaning": "B777-300"
+ },
+ {
+  "code": "772",
+  "category": "기종",
+  "meaning": "B777-200ER"
+ },
+ {
+  "code": "388",
+  "category": "기종",
+  "meaning": "A380-800"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "788",
+  "category": "기종",
+  "meaning": "B787-8"
+ },
+ {
+  "code": "763",
+  "category": "기종",
+  "meaning": "B767-300ER"
+ },
+ {
+  "code": "359",
+  "category": "기종",
+  "meaning": "A350-900"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "332",
+  "category": "기종",
+  "meaning": "A330-200"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "321",
+  "category": "기종",
+  "meaning": "A321-200"
+ },
+ {
+  "code": "32N",
+  "category": "기종",
+  "meaning": "A320neo"
+ },
+ {
+  "code": "320",
+  "category": "기종",
+  "meaning": "A320"
+ },
+ {
+  "code": "223",
+  "category": "기종",
+  "meaning": "A220-300"
+ },
+ {
+  "code": "739",
+  "category": "기종",
+  "meaning": "B737-900"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8 (대한항공 표기 B737-8)"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편(예: VN433Y)은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]
