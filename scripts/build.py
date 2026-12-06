@@ -41,7 +41,7 @@ DEFAULTS = {"supply_tab_label": "항공 공급 (원문)", "supply_issues_title":
             "supply_moved_note": "항공편별 상세(기종·좌석·현지 도착 시각 포함)는 공항 공식 스케줄과 합쳐 '항공편 상세' 탭에 정리했습니다."}
 
 # 공개 사이트에 나오면 안 되는 것
-# - 메일 주소: 특정 주소를 여기 적으면 그 자체가 공개되므로, 메일 주소 형식이면 모두 막는다 (연락처는 "AVIAREPS Korea"로만 표기)
+# - 메일 주소: 특정 주소를 여기 적으면 그 자체가 공개되므로, 메일 주소 형식이면 모두 막는다 (작성자는 "EJ"로만 표기, 회사 표기 없음)
 # - claude.ai 아티팩트 전용 코드(트리거 호출), 개인 이니셜 표기
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
 FORBIDDEN = ["trig_", "claude.use(", "fire_trigger", "Claude Code Remote", "EJ 제공", "EJ가 제공"]
@@ -132,7 +132,7 @@ def render_hub(hub: dict) -> str:
             + f'<script>window.DASH_SOURCES = {json.dumps(DATASETS)};\nwindow.HUB = {json.dumps(hub_js_cfg, ensure_ascii=False)};</script>\n'
             + '<script src="../assets/dash-shim.js"></script>\n</head>\n<body>\n<div id="dash-root">\n'
             + page
-            + f'<footer class="site-foot">\n  <span>AVIAREPS Korea</span>\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
+            + f'<footer class="site-foot">\n  <span>EJ</span>\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
             + '<script src="../assets/hub.js"></script>\n</body>\n</html>\n')
 
 
@@ -151,7 +151,7 @@ def render_index(hubs: list[dict]) -> str:
             + '  <h1 class="ab-title">항공 데이터 허브</h1>\n'
             + '  <p class="ab-lead">관심 나라별로 한국과 오가는 직항의 주간 운항 스케줄, 항공편 상세, 기종별 좌석, 신규·예정 노선을 같은 형식으로 정리합니다.</p>\n'
             + '  <div class="hub-list">\n' + "\n".join(cards) + '\n  </div>\n</main>\n'
-            + '<footer class="site-foot">\n  <span>AVIAREPS Korea</span>\n  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>\n</footer>\n</div>\n</body>\n</html>\n')
+            + '<footer class="site-foot">\n  <span>EJ</span>\n  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>\n</footer>\n</div>\n</body>\n</html>\n')
 
 
 def main() -> None:
