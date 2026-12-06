@@ -9,6 +9,7 @@
      POST https://www.airport.kr/dep/ap_ko/getDepPasSchList.do  (도착은 /arr/ap_ko/getArrPasSchList.do)
      — 먼저 /ap_ko/869/subview.do 를 열어 쿠키를 받아야 한다. airport=<현지 공항 코드>, daySel=YYYYMMDD
      — 공동운항은 같은 masterflight 의 다른 fnumber 로 온다. 실제 운항편은 fnumber == masterflight.
+     — 편명 끝에 영문자가 붙은 편(VN433Y 등)은 전날 편이 지연돼 날짜를 넘긴 것이라 세지 않는다(요약에 적음).
   지방공항(PUS·CJJ·TAE·MWX·YNY·CJU·GMP): 한국공항공사 국제선 운항스케줄 (요일·적용 기간)
      POST https://www.airport.co.kr/gimhae/ajaxf/frFlightSchSvc/getFilghtSchInternational.do
      pAirport=<한국 공항>, pSelType=sel, pFindDate=YYYY-MM-DD, pIotype=ALL  → data.outList / data.inList
@@ -22,6 +23,7 @@ from __future__ import annotations
 import datetime as dt
 import http.cookiejar
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -32,6 +34,8 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "Mozilla/5.0 (air-data-hub schedule collector)"}
 DOW = ["월", "화", "수", "목", "금", "토", "일"]
 KAC_NAMES = {"PUS": "부산(김해)", "CJJ": "청주", "TAE": "대구", "MWX": "무안", "YNY": "양양", "CJU": "제주", "GMP": "김포"}
+DELAYED_RE = re.compile(r"^[A-Z0-9]{2}\d+[A-Z]$")  # 지연으로 날짜를 넘긴 편의 임시 편명 (예: VN433Y)
+SKIPPED: list[str] = []
 KAC_DAY_FIELDS = ["INTERNATIONAL_MON", "INTERNATIONAL_TUE", "INTERNATIONAL_WED", "INTERNATIONAL_THU", "INTERNATIONAL_FRI", "INTERNATIONAL_SAT", "INTERNATIONAL_SUN"]
 
 
@@ -66,6 +70,9 @@ def collect_icn(days: list[dt.date], dests: list[str]) -> list[dict]:
                 lst = d.get("scheduleList") or []
                 ops = [s for s in lst if s.get("fnumber") == s.get("masterflight")]
                 for s in ops:
+                    if DELAYED_RE.match(s["fnumber"]):
+                        SKIPPED.append(f"{kind} {ap} {s['fnumber']} {day.month}/{day.day} {s.get('stime', '')}")
+                        continue
                     codes = sorted({x["fnumber"] for x in lst if x.get("masterflight") == s["masterflight"] and x["fnumber"] != s["fnumber"]})
                     via = [c for c in (s.get("p2code"), s.get("p3code")) if c]
                     out.append({"dir": kind, "kr_code": "ICN", "ph_code": ap, "airline": s.get("airlineNameKo", ""), "flight": s["fnumber"],
@@ -192,6 +199,8 @@ def main() -> None:
     summary = [f"{slug} {label}: 한국 출발 {out_n}회 · 도착 {in_n}회 · {len(rows)}행"]
     for r in rows:
         summary.append(f"  {r['dir']:<3} {r['kr_code']}-{r['ph_code']} {r['flight']:<7} {r['kr_time']} {r['days']:<12} x{r['weekly']} {r['airline']} {r['codeshare']} {r['note']}")
+    if SKIPPED:
+        summary.append(f"  지연 임시 편명이라 뺀 편: {', '.join(SKIPPED)}")
     if extra:
         summary.append(f"  ! hub.json kr 에 없는 한국 공항에서 운항 발견: {', '.join(extra)} — kr 목록에 추가 검토")
     no_flight = [d for d in dests if not any(r["ph_code"] == d for r in rows)]

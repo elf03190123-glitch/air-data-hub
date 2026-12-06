@@ -1,0 +1,247 @@
+[
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "VN",
+  "category": "항공사",
+  "meaning": "베트남항공"
+ },
+ {
+  "code": "VJ",
+  "category": "항공사",
+  "meaning": "비엣젯항공 (베트남)"
+ },
+ {
+  "code": "9G",
+  "category": "항공사",
+  "meaning": "썬푸꾸옥항공 (베트남, 2025-11 운항 시작)"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "TW",
+  "category": "항공사",
+  "meaning": "트리니티항공 (옛 티웨이항공)"
+ },
+ {
+  "code": "ZE",
+  "category": "항공사",
+  "meaning": "이스타항공"
+ },
+ {
+  "code": "RS",
+  "category": "항공사",
+  "meaning": "에어서울"
+ },
+ {
+  "code": "BX",
+  "category": "항공사",
+  "meaning": "에어부산"
+ },
+ {
+  "code": "LJ",
+  "category": "항공사",
+  "meaning": "진에어"
+ },
+ {
+  "code": "RF",
+  "category": "항공사",
+  "meaning": "에어로케이"
+ },
+ {
+  "code": "WE",
+  "category": "항공사",
+  "meaning": "파라타항공"
+ },
+ {
+  "code": "YP",
+  "category": "항공사",
+  "meaning": "에어프레미아"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "AS",
+  "category": "항공사",
+  "meaning": "알래스카항공 (공동운항)"
+ },
+ {
+  "code": "WS",
+  "category": "항공사",
+  "meaning": "웨스트젯 (공동운항)"
+ },
+ {
+  "code": "VS",
+  "category": "항공사",
+  "meaning": "버진애틀랜틱 (공동운항)"
+ },
+ {
+  "code": "AC",
+  "category": "항공사",
+  "meaning": "에어캐나다 (공동운항)"
+ },
+ {
+  "code": "UA",
+  "category": "항공사",
+  "meaning": "유나이티드항공 (공동운항)"
+ },
+ {
+  "code": "EY",
+  "category": "항공사",
+  "meaning": "에티하드항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "CJJ",
+  "category": "공항",
+  "meaning": "청주국제공항"
+ },
+ {
+  "code": "TAE",
+  "category": "공항",
+  "meaning": "대구국제공항"
+ },
+ {
+  "code": "MWX",
+  "category": "공항",
+  "meaning": "무안국제공항 (2024-12부터 폐쇄)"
+ },
+ {
+  "code": "HAN",
+  "category": "공항",
+  "meaning": "하노이 노이바이국제공항 (베트남 수도)"
+ },
+ {
+  "code": "HPH",
+  "category": "공항",
+  "meaning": "하이퐁 깟비국제공항"
+ },
+ {
+  "code": "DAD",
+  "category": "공항",
+  "meaning": "다낭국제공항"
+ },
+ {
+  "code": "CXR",
+  "category": "공항",
+  "meaning": "나트랑 깜라인국제공항"
+ },
+ {
+  "code": "SGN",
+  "category": "공항",
+  "meaning": "호찌민 떤선녓국제공항"
+ },
+ {
+  "code": "PQC",
+  "category": "공항",
+  "meaning": "푸꾸옥국제공항"
+ },
+ {
+  "code": "DLI",
+  "category": "공항",
+  "meaning": "달랏 리엔크엉국제공항 (한국 직항 없음)"
+ },
+ {
+  "code": "UIH",
+  "category": "공항",
+  "meaning": "퀴논 푸깟공항 (한국 직항 없음)"
+ },
+ {
+  "code": "HUI",
+  "category": "공항",
+  "meaning": "후에 푸바이국제공항 (한국 직항 없음)"
+ },
+ {
+  "code": "VDO",
+  "category": "공항",
+  "meaning": "꽝닌 번돈국제공항 (한국 직항 없음)"
+ },
+ {
+  "code": "77W",
+  "category": "기종",
+  "meaning": "B777-300ER"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "359",
+  "category": "기종",
+  "meaning": "A350-900"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "332",
+  "category": "기종",
+  "meaning": "A330-200"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "321",
+  "category": "기종",
+  "meaning": "A321-200"
+ },
+ {
+  "code": "320",
+  "category": "기종",
+  "meaning": "A320"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "VN433Y 등",
+  "category": "표기 규칙",
+  "meaning": "지연으로 날짜를 넘긴 편에 붙는 임시 편명. 운항 횟수에 넣지 않는다"
+ }
+]
