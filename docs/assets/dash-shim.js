@@ -84,6 +84,9 @@
     t = setTimeout(function () { if (loaded) notify(); }, 150);
   });
 
+  // 글자 크기를 바꾸면 다시 그림 (fontsize.js)
+  window.addEventListener('hub:fontsize', function () { if (loaded) notify(); });
+
   // 주소창의 #탭 을 바꾸거나 뒤로 가기를 하면 그 탭을 연다
   window.addEventListener('hashchange', function () {
     var tab = document.querySelector('.ab-tab[data-tab="' + location.hash.slice(1) + '"]');

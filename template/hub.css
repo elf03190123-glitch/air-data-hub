@@ -54,8 +54,8 @@
 .ab-timeline-label { min-width: 10rem; font-weight: var(--cds-font-weight-medium); flex-shrink: 0; }
 .ab-timeline-bar { position: relative; flex: 1; height: 16px; background: var(--color-border-line); border-radius: 2px; }
 .ab-timeline-seg { position: absolute; height: 100%; border-radius: 2px; top: 0; }
-.ab-timeline-seg-label { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 10px; color: var(--color-bg); font-weight: 600; white-space: nowrap; pointer-events: none; }
-.ab-timeline-axis { display: flex; margin-top: var(--cds-gap-xs); font-size: 10px; color: var(--color-fg-muted); }
+.ab-timeline-seg-label { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 0.625rem; color: var(--color-bg); font-weight: 600; white-space: nowrap; pointer-events: none; }
+.ab-timeline-axis { display: flex; margin-top: var(--cds-gap-xs); font-size: 0.625rem; color: var(--color-fg-muted); }
 .ab-timeline-axis span { flex: 1; text-align: center; }
 .ab-seat-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); gap: var(--cds-gap-md); }
 .ab-seat-card { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); background: var(--color-bg); min-width: 0; }
@@ -96,7 +96,7 @@
 .ab-st { display: inline-block; font-size: var(--cds-font-size-caption); border-radius: 999px; padding: 0 var(--cds-pad-sm); border: 1px dashed currentColor; white-space: nowrap; }
 .ab-st-plan { color: var(--color-ok); }
 .ab-st-push { color: var(--color-warn); }
-.ab-fn { font: inherit; font-size: 11px; line-height: 1; min-width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg); cursor: help; font-variant-numeric: tabular-nums; }
+.ab-fn { font: inherit; font-size: 0.6875rem; line-height: 1; min-width: 1.4rem; height: 1.4rem; border-radius: 50%; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg); cursor: help; font-variant-numeric: tabular-nums; }
 .ab-fn:hover, .ab-fn:focus-visible { border-color: var(--color-fg); }
 .ab-tip.ab-tip-wrap { white-space: normal; max-width: 22rem; line-height: 1.45; }
 .ab-tip-wrap .ab-tip-src { margin-top: var(--cds-gap-xs); }
@@ -142,7 +142,7 @@
 .ab-cargo dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px var(--cds-gap-md); margin: 0; }
 .ab-cargo dt { color: var(--color-fg-muted); }
 .ab-cargo dd { margin: 0; }
-.ab-cargo-s { color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); font-size: 11px; }
+.ab-cargo-s { color: var(--color-fg-muted); margin-top: var(--cds-gap-xs); font-size: 0.6875rem; }
 .ab-seat-one-head { display: flex; justify-content: space-between; align-items: center; gap: var(--cds-gap-sm); margin-bottom: var(--cds-gap-sm); }
 .ab-seat-one { min-height: 0; }
 .ab-table tr.ab-row-sel td { background: color-mix(in srgb, var(--color-fg) 7%, transparent); }

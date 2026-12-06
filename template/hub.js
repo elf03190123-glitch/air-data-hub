@@ -469,7 +469,7 @@ function drawScheduleTimeline() {
       <div class="ab-timeline-axis" style="position: relative; height: 18px;">
         ${axisHours}
       </div>
-      <div style="font-size: 11px; color: var(--color-fg-muted); margin-top: 4px;">← 한국 시각 0시 | 자정 넘어 도착은 우측 축으로 표시</div>
+      <div style="font-size: 0.6875rem; color: var(--color-fg-muted); margin-top: 4px;">← 한국 시각 0시 | 자정 넘어 도착은 우측 축으로 표시</div>
     </div>`;
   }).join('');
   container.innerHTML = html;

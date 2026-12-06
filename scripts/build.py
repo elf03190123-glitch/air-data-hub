@@ -35,7 +35,7 @@ DATASETS = ["flights", "glossary", "schedule_timeline", "schedule_week", "seat_c
 D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600"
              "&family=Noto+Serif+KR:wght@400;600&display=swap")
-ASSETS = ["tokens.css", "hub.css", "dash-shim.js", "hub.js"]
+ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js"]
 # hub.json 에 없을 때 쓰는 자리표시 기본값
 DEFAULTS = {"supply_tab_label": "항공 공급 (원문)", "supply_issues_title": "확인이 필요한 항목",
             "supply_moved_note": "항공편별 상세(기종·좌석·현지 도착 시각 포함)는 공항 공식 스케줄과 합쳐 '항공편 상세' 탭에 정리했습니다."}
@@ -63,7 +63,16 @@ def head(title: str, desc: str, prefix: str) -> str:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS_URL}">
 <link rel="stylesheet" href="{prefix}assets/tokens.css">
+<script>try{{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}}catch(e){{}}</script>
+<script src="{prefix}assets/fontsize.js" defer></script>
 '''
+
+
+# 글자 크기 알약 단추 (허브 머리말·목록 페이지 공통). 동작은 template/fontsize.js
+FS_PILL = ('<div class="fs-pill" role="group" aria-label="글자 크기">'
+           '<button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button>'
+           '<button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button>'
+           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div>')
 
 
 def to_csv(rows: list[dict]) -> str:
@@ -116,6 +125,8 @@ def render_hub(hub: dict) -> str:
         k = m.group(1)
         if k == "downloads":
             return downloads
+        if k == "fs_pill":
+            return FS_PILL
         v = cfg.get(k, DEFAULTS.get(k, ""))
         return v if isinstance(v, str) else str(v)
 
@@ -148,6 +159,7 @@ def render_index(hubs: list[dict]) -> str:
     </a>''')
     return (head("항공 데이터 허브", "나라별 한국 직항 운항·기종·좌석 데이터", "")
             + '</head>\n<body>\n<div id="dash-root">\n<main class="hub-index">\n'
+            + f'  <div class="ab-topbar">{FS_PILL}</div>\n'
             + '  <h1 class="ab-title">항공 데이터 허브</h1>\n'
             + '  <p class="ab-lead">관심 나라별로 한국과 오가는 직항의 주간 운항 스케줄, 항공편 상세, 기종별 좌석, 신규·예정 노선을 같은 형식으로 정리합니다.</p>\n'
             + '  <div class="hub-list">\n' + "\n".join(cards) + '\n  </div>\n</main>\n'

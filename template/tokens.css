@@ -93,6 +93,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+/* 글자 크기 3단계: 화면 글자는 모두 rem 이라 html 크기만 바꾼다 (fontsize.js) */
+html[data-fs="s"] { font-size: 87.5%; }
+html[data-fs="l"] { font-size: 120%; }
 body {
   margin: 0;
   background: var(--color-bg);
@@ -155,3 +158,16 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
 .ab-dl li:last-child { border-bottom: 0; }
 .ab-dl a { color: var(--color-fg-muted); margin-left: var(--cds-gap-sm); }
 .ab-dl .ab-dl-m { color: var(--color-fg-muted); }
+
+/* 글자 크기 알약 단추: 단계와 상관없이 같은 크기(px)로 둔다 */
+.ab-topbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 0 0 var(--cds-gap-sm); }
+.ab-topbar .ab-crumb { margin: 0; }
+.fs-pill { display: inline-flex; align-items: center; gap: 2px; margin-left: auto; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-panel); }
+.fs-pill button { font-family: inherit; line-height: 1; min-width: 36px; height: 32px; padding: 0 10px; border: 0; border-radius: 999px; background: none; color: var(--color-fg-muted); cursor: pointer; }
+.fs-pill button[data-fs="s"] { font-size: 12px; }
+.fs-pill button[data-fs="m"] { font-size: 15px; }
+.fs-pill button[data-fs="l"] { font-size: 18px; font-weight: 600; }
+.fs-pill button:hover { color: var(--color-fg); }
+.fs-pill button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+/* d3 축 눈금(기본 10px 속성)도 단계에 맞춰 커지게 */
+#dash-root svg [font-size] { font-size: 0.625rem; }
