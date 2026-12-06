@@ -1,6 +1,6 @@
 /*
  * 항공 데이터 허브 공통 화면 스크립트.
- * 원본: Aboitiz 세부·보홀 데이터 허브(claude.ai Data 아티팩트)의 화면 스크립트를 나라별 설정(window.HUB)으로 돌게 고친 것.
+ * 원본: 세부·보홀 데이터 허브(claude.ai Data 아티팩트)의 화면 스크립트를 나라별 설정(window.HUB)으로 돌게 고친 것.
  * 나라마다 다른 값은 모두 hubs/<slug>/hub.json 에서 온다 — 이 파일에 나라 이름·공항 코드를 직접 쓰지 않는다.
  */
 const HUB = window.HUB;
