@@ -146,6 +146,24 @@ dash.calc('seat_routes', {
   }),
 });
 
+
+/* ===== 출발 공항별 (한국 공항 기준) 집계 — 공항 공식 시간표의 한국 출발편만 ===== */
+dash.calc('origin_by_kr', {
+  inputs: ['flight_detail'],
+  title: '출발 공항별 주간 운항',
+  fn: (flight_detail) => {
+    const out = flight_detail.filter((r) => r.dir === 'OUT' && r.source === '공항 공식');
+    const all = out.reduce((a, r) => a + Number(r.weekly), 0);
+    return KR.map((k) => {
+      const rs = out.filter((r) => r.kr_code === k.code);
+      const weekly = rs.reduce((a, r) => a + Number(r.weekly), 0);
+      return { kr_code: k.code, kr_airport: k.name, weekly, share: all ? Math.round((weekly / all) * 100) : 0,
+        dests: new Set(rs.map((r) => r.ph_code)).size, airlines: new Set(rs.map((r) => r.airline)).size,
+        seats: rs.reduce((a, r) => a + (Number(r.weekly_seats) || 0), 0), seat_missing: rs.filter((r) => r.weekly_seats === null || r.weekly_seats === undefined).length };
+    });
+  },
+});
+
 /* ===== 주간 운항 스케줄 (공항 공식) 집계 ===== */
 const WK_DOW_ALL = ['일', '월', '화', '수', '목', '금', '토'];
 const DAY_SEGS = (HUB.day_segments || PROJECT.map((c) => ({ name: DNAME.get(c) || c, codes: [c] })));
@@ -220,9 +238,13 @@ dash.calc('week_vs_original', {
 
 /* ===== 화면 뼈대: 탭·카드를 설정대로 만든다 ===== */
 const fmt = d3.format(',');
-const TABS = HUB.tabs || ['overview', 'week', 'days', 'routes', 'detail', 'supply', 'seats', 'seatmap', 'glossary'];
+const TABS = (HUB.tabs || ['overview', 'week', 'days', 'routes', 'detail', 'supply', 'seats', 'seatmap', 'glossary']).slice();
+// 한국 출발 공항이 둘 이상인 허브는 '출발 공항별' 탭을 주간 운항 스케줄 바로 뒤에 넣는다 (hub.json 에 따로 적지 않아도 됨)
+if (KR.length > 1 && !TABS.includes('origin')) TABS.splice(TABS.includes('week') ? TABS.indexOf('week') + 1 : 1, 0, 'origin');
+if (KR.length < 2) { const i = TABS.indexOf('origin'); if (i >= 0) TABS.splice(i, 1); }
 document.querySelectorAll('.ab-tab').forEach((t) => { if (!TABS.includes(t.dataset.tab)) t.remove(); });
 document.querySelectorAll('.ab-page').forEach((p) => { if (!TABS.includes(p.id)) p.remove(); });
+{ const nav = document.querySelector('.ab-tabs'); if (nav) TABS.forEach((t) => { const b = nav.querySelector(`[data-tab="${t}"]`); if (b) nav.append(b); }); }
 document.querySelectorAll('[data-go]').forEach((b) => { if (!TABS.includes(b.dataset.go)) (b.closest('.ab-card') || b).remove(); });
 if (!HUB.show_week_diff) { const b = document.getElementById('week-diff-box'); if (b) b.remove(); }
 // 항공편 상세에서 숨길 열 (예: 공식 시간표에 없는 현지 도착·비행시간)
@@ -942,6 +964,97 @@ function drawWinter() {
   }));
 }
 
+
+/* ===== 출발 공항별 ===== */
+let ogKr = null;
+function drawOrigin() {
+  const sum = dash.data('origin_by_kr'), fd = dash.data('flight_detail');
+  const kpis = document.getElementById('origin-kpis');
+  if (sum.status !== 'ok' || fd.status !== 'ok') return;
+  const rowsKr = sum.data.filter((r) => r.weekly > 0);
+  if (!ogKr || !rowsKr.some((r) => r.kr_code === ogKr)) ogKr = rowsKr.length ? rowsKr[0].kr_code : KR[0].code;
+  const pick = (c) => { ogKr = c; drawOrigin(); };
+  // 1) 공항별 요약 카드 (누르면 그 공항 선택)
+  kpis.replaceChildren(...rowsKr.map((r) => {
+    const c = el('button', 'ab-card ab-og-card'); c.type = 'button'; c.setAttribute('aria-pressed', r.kr_code === ogKr ? 'true' : 'false');
+    c.append(el('div', 'ab-k-label', `${r.kr_airport} 출발`), el('div', 'ab-num', fmt(r.weekly)));
+    const s1 = el('div', 'ab-k-sub', `회/주 · ${R} 전체의 ${r.share}%`);
+    const s2 = el('div', 'ab-k-sub', `목적지 ${r.dests}곳 · 항공사 ${r.airlines}곳`);
+    const s3 = el('div', 'ab-k-sub', `공급석 ${fmt(r.seats)}석/주${r.seat_missing ? ` (기종 미확인 ${r.seat_missing}행 제외)` : ''}`);
+    c.append(s1, s2, s3); c.addEventListener('click', () => pick(r.kr_code)); return c;
+  }));
+  const zero = sum.data.filter((r) => !r.weekly).map((r) => r.kr_airport);
+  if (zero.length) kpis.append(el('div', 'ab-note ab-og-zero', `이번 주 출발편 없음: ${zero.join('·')}`));
+  const krName = (KR.find((k) => k.code === ogKr) || {}).name || ogKr;
+  document.getElementById('og-sel-name').textContent = krName;
+  const krBox = document.getElementById('og-kr');
+  krBox.className = 'ab-tools ab-seg';
+  krBox.replaceChildren(...rowsKr.map((r) => { const b = el('button', 'ab-seg-b', `${r.kr_airport} ${fmt(r.weekly)}`); b.type = 'button'; b.setAttribute('aria-pressed', r.kr_code === ogKr ? 'true' : 'false'); b.addEventListener('click', () => pick(r.kr_code)); return b; }));
+  krBox.style.marginBottom = 'var(--cds-gap-sm)';
+
+  const out = fd.data.filter((r) => r.dir === 'OUT' && r.source === '공항 공식');
+  const sel = out.filter((r) => r.kr_code === ogKr);
+  const tot = sel.reduce((a, r) => a + Number(r.weekly), 0) || 1;
+  const group = (rs, key) => { const m = new Map(); rs.forEach((r) => { const a = m.get(r[key]) || []; a.push(r); m.set(r[key], a); }); return m; };
+  const wsum = (rs) => rs.reduce((a, r) => a + Number(r.weekly), 0);
+  const list = (rs, key, nameOf) => [...group(rs, key)].map(([k, v]) => [nameOf ? nameOf(k, v) : k, wsum(v)]).sort((a, b) => b[1] - a[1]).map(([n, w]) => `${n} ${w}`).join(' · ');
+  const base = dash.colors[0];
+  // 2) 항공사별
+  const byAir = [...group(sel, 'airline')].map(([a, rs]) => ({ a, w: wsum(rs), rs, seats: rs.reduce((x, r) => x + (Number(r.weekly_seats) || 0), 0), miss: rs.some((r) => r.weekly_seats === null || r.weekly_seats === undefined) })).sort((x, y) => y.w - x.w);
+  const maxA = d3.max(byAir, (r) => r.w) || 1;
+  document.querySelector('#table-og-airline tbody').replaceChildren(...byAir.map((r) => {
+    const tr = el('tr');
+    const pct = Math.round((r.w / tot) * 100);
+    const bar = el('span', 'ab-og-bar'); bar.style.width = `${Math.max(2, Math.round(48 * r.w / maxA))}px`; bar.style.background = `color-mix(in srgb, ${base} 55%, transparent)`;
+    const tdP = el('td', 'ab-nowrap'); tdP.append(bar, document.createTextNode(`${pct}%`));
+    tr.append(el('td', 'ab-nowrap', r.a), el('td', 'ab-nowrap ab-num-c', fmt(r.w)), tdP,
+      el('td', '', list(r.rs, 'ph_code', (c, v) => v[0].ph_airport)), el('td', 'ab-nowrap ab-num-c', r.seats ? fmt(r.seats) + (r.miss ? '+' : '') : '—'));
+    return tr;
+  }));
+  // 3) 목적지별
+  const byDest = [...group(sel, 'ph_code')].map(([c, rs]) => ({ c, n: rs[0].ph_airport, w: wsum(rs), rs })).sort((x, y) => y.w - x.w);
+  document.querySelector('#table-og-dest tbody').replaceChildren(...byDest.map((r) => {
+    const tr = el('tr'); if (PROJECT.includes(r.c)) tr.className = 'ab-row-proj';
+    const nm = el('td', 'ab-nowrap', r.n); if (PROJECT.includes(r.c)) { nm.append(document.createTextNode(' ')); nm.append(el('span', 'ab-tag', FOCUS_SHORT)); }
+    tr.append(nm, el('td', 'ab-nowrap ab-num-c', fmt(r.w)), el('td', '', list(r.rs, 'airline')));
+    return tr;
+  }));
+  // 4) 요일별 출발 편수
+  const meta = dash.data('week_meta');
+  const days = meta.status === 'ok' && meta.data[0] ? String(meta.data[0].days).split('·').filter(Boolean) : [];
+  const yr = meta.status === 'ok' && meta.data[0] ? Number(String(meta.data[0].start).slice(0, 4)) : new Date().getFullYear();
+  const dow = (day) => { const m = String(day).match(/(\d+)\/(\d+)/); return m ? WK_DOW_ALL[new Date(yr, Number(m[1]) - 1, Number(m[2])).getDay()] : ''; };
+  const cnt = days.map((d) => sel.filter((r) => String(r.dates).split('·').includes(d)).length);
+  const maxD = d3.max(cnt) || 1;
+  document.getElementById('og-day-head').replaceChildren(...days.map((d) => el('th', '', `${d} (${dow(d)})`)));
+  const tr = el('tr');
+  cnt.forEach((v) => { const td = el('td', 'ab-mx-cell', v ? fmt(v) : '–'); if (v) td.style.background = `color-mix(in srgb, ${base} ${Math.round(12 + 48 * v / maxD)}%, transparent)`; else td.classList.add('ab-mx-zero'); tr.append(td); });
+  document.querySelector('#table-og-day tbody').replaceChildren(tr);
+  // 5) 항공사 × 출발 공항
+  const krCols = rowsKr;
+  document.getElementById('og-mx-head').replaceChildren(el('th', 'ab-mx-l', '항공사'), ...krCols.map((k) => el('th', '', `${k.kr_airport} 출발`)), el('th', 'ab-mx-toth', '합계 (주)'), el('th', '', '목적지'));
+  const airAll = [...group(out, 'airline')].map(([a, rs]) => ({ a, rs, w: wsum(rs) })).sort((x, y) => y.w - x.w);
+  const cellMax = d3.max(airAll, (r) => d3.max(krCols, (k) => wsum(r.rs.filter((x) => x.kr_code === k.kr_code)))) || 1;
+  const totMax = d3.max(airAll, (r) => r.w) || 1;
+  document.querySelector('#table-origin-matrix tbody').replaceChildren(...airAll.map((r) => {
+    const tr = el('tr');
+    const nm = el('td', 'ab-mx-name'); nm.append(el('span', 'ab-mx-n', r.a)); tr.append(nm);
+    krCols.forEach((k) => {
+      const v = wsum(r.rs.filter((x) => x.kr_code === k.kr_code));
+      const td = el('td', 'ab-mx-cell');
+      if (!v) { td.classList.add('ab-mx-zero'); td.textContent = '–'; }
+      else { td.textContent = fmt(v); td.style.background = `color-mix(in srgb, ${base} ${Math.round(12 + 48 * v / cellMax)}%, transparent)`; }
+      if (k.kr_code === ogKr) td.style.outline = '2px solid var(--color-fg)';
+      tr.append(td);
+    });
+    const td = el('td', 'ab-mx-tot'); const bar = el('span', 'ab-mx-bar');
+    bar.style.width = `calc((100% - 2 * var(--cds-pad-sm)) * ${(r.w / totMax).toFixed(3)})`; bar.style.background = `color-mix(in srgb, ${base} 35%, transparent)`;
+    td.append(bar, el('span', 'ab-mx-tv', fmt(r.w))); tr.append(td);
+    tr.append(el('td', 'ab-mx-air', `${new Set(r.rs.map((x) => x.ph_code)).size}곳`));
+    return tr;
+  }));
+}
+
 function drawWeek() { drawWeekMatrix(); drawWeekDiff(); }
 
 function draw() {
@@ -949,6 +1062,7 @@ function draw() {
   fillMarks();
   if (current === 'supply') { drawDest(); drawTime(); drawAirline(); drawScheduleTimeline(); drawIssues(); }
   if (current === 'week') drawWeek();
+  if (current === 'origin') drawOrigin();
   if (current === 'days') drawWeekDay();
   if (current === 'routes') drawWinter();
   if (current === 'detail') drawDetail();

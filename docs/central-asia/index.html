@@ -32,6 +32,7 @@ window.HUB = {"slug": "central-asia", "order": 2, "title": "중앙아시아 3국
   <nav class="ab-tabs" role="tablist">
     <button class="ab-tab" role="tab" data-tab="overview" id="tab-overview">개요</button>
     <button class="ab-tab" role="tab" data-tab="week" id="tab-week">주간 운항 스케줄</button>
+    <button class="ab-tab" role="tab" data-tab="origin" id="tab-origin">출발 공항별</button>
     <button class="ab-tab" role="tab" data-tab="days" id="tab-days">요일별 운항</button>
     <button class="ab-tab" role="tab" data-tab="routes" id="tab-routes">신규·추진 노선</button>
     <button class="ab-tab" role="tab" data-tab="detail" id="tab-detail">항공편 상세</button>
@@ -196,6 +197,53 @@ window.HUB = {"slug": "central-asia", "order": 2, "title": "중앙아시아 3국
   </section>
 
   <!-- 요일별 운항 -->
+  <!-- 출발 공항별 (한국 공항이 둘 이상인 허브에만 나온다) -->
+  <section class="ab-page" id="origin" hidden>
+    <p class="ab-lead" style="margin-bottom: var(--cds-gap-md);">한국 출발편(<span data-source="week_meta" data-field="label" data-row="0">—</span>, 공항 공식 시간표)을 출발 공항 기준으로 나눠 봅니다. 카드나 아래 버튼으로 공항을 고르면 그 공항의 항공사·목적지·요일별 출발이 나옵니다.</p>
+    <div class="ab-kpis" id="origin-kpis"></div>
+
+    <div class="ab-card" id="card-origin-detail" style="margin-bottom: var(--cds-gap-md);">
+      <h3><span id="og-sel-name">—</span> 출발 상세</h3>
+      <div class="ab-tools" id="og-kr"></div>
+      <div class="ab-grid ab-og-grid">
+        <div>
+          <h4 class="ab-h4">항공사별 주간 운항</h4>
+          <div class="ab-tablebox">
+            <table class="ab-table" id="table-og-airline">
+              <thead><tr><th><button disabled>항공사</button></th><th><button disabled>주간 운항</button></th><th><button disabled>비중</button></th><th><button disabled>목적지(회/주)</button></th><th><button disabled>주간 공급석</button></th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h4 class="ab-h4">목적지별 주간 운항</h4>
+          <div class="ab-tablebox">
+            <table class="ab-table" id="table-og-dest">
+              <thead><tr><th><button disabled>중앙아시아 공항</button></th><th><button disabled>주간 운항</button></th><th><button disabled>항공사(회/주)</button></th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <h4 class="ab-h4">요일별 출발 편수</h4>
+      <div class="ab-mx-wrap">
+        <table class="ab-mx ab-og-day" id="table-og-day"><thead><tr id="og-day-head"></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="ab-card" id="card-origin-matrix" style="margin-bottom: var(--cds-gap-md);">
+      <h3>항공사 × 출발 공항 (한국 출발, 회/주)</h3>
+      <p class="ab-note">항공사마다 어느 한국 공항에서 몇 번 출발하는지 한눈에 봅니다. 칸 색이 진할수록 운항이 많고, "–"는 그 공항에서 출발편이 없다는 뜻입니다. 공동운항은 실제 운항 항공사로만 셉니다.</p>
+      <div class="ab-mx-wrap">
+        <table class="ab-mx" id="table-origin-matrix"><thead><tr id="og-mx-head"></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="ab-card" style="margin-bottom: var(--cds-gap-md);">
+      <p class="ab-note" style="margin:0;">편별 목록은 '항공편 상세' 탭에서 한국 공항으로 거르면 볼 수 있습니다. <button class="ab-go" data-go="detail">항공편 상세 보기</button></p>
+    </div>
+  </section>
+
   <section class="ab-page" id="days" hidden>
     <div class="ab-card" id="card-week-day" style="margin-bottom: var(--cds-gap-md);">
       <h3>요일별 운항 (<span data-source="week_meta" data-field="label" data-row="0">—</span>)</h3>

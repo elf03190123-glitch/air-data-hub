@@ -46,7 +46,7 @@
 | `dest` | 현지 공항 `[{code, name, group}]`. 표시 순서. `group`은 나라 이름(여러 나라 허브일 때) |
 | `kr` | 표에 열로 나오는 한국 공항 `[{code, name}]` |
 | `focus`, `focus_label`, `focus_short`, `focus_names` | 중점 공항(예: 세부·보홀). 없으면 `[]` |
-| `tabs` | 보일 탭과 순서. 기본: overview·week·days(요일별 운항)·routes(신규·추진 노선)·detail·(supply)·seats·seatmap·glossary. 원문 스케줄이 없으면 `supply`를 뺀다 |
+| `tabs` | 보일 탭과 순서. 기본: overview·week·days(요일별 운항)·routes(신규·추진 노선)·detail·(supply)·seats·seatmap·glossary. 원문 스케줄이 없으면 `supply`를 뺀다. `origin`(출발 공항별)은 `kr`가 둘 이상이면 `hub.js`가 week 뒤에 자동으로 넣고, 하나면 뺀다 — hub.json에 적지 않아도 된다 |
 | `overview_kpis` | 개요 카드 `{label, source, field, row, sub, tag}`. `source`는 `headline`(원문), `week_headline`, `week_groups` 중 하나 |
 | `week_groups`, `day_segments` | 주간 탭의 묶음 카드와 요일별 차트 묶음(중점 공항 또는 나라). `week_card: false`인 묶음은 개요 카드에만 쓰고 주간 탭에는 안 나온다 |
 | `supply_tab_label`, `supply_issues_title`, `supply_moved_note` | 항공 공급 탭 이름, 편별 참고 사항 제목, 안내 문구(없으면 필리핀 원래 문구) |
@@ -135,6 +135,9 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 수도 타이베이는 공항이 둘이라 `focus`에 TPE·TSA를 함께 넣는다. 쑹산은 김포 출발편만 있다.
   - 스쿠트항공 TR873/874는 싱가포르–타이베이–인천 연결편이라 한국–타이베이 구간만 센다(`place_names`에 SIN).
   - 중국 허브와 달리 인천·한국공항공사 항공사 표기가 같아 `airline_names`는 스쿠트 표기만 맞춘다.
+- 2026-12-06 사용자 요청: 한국 출발 공항이 여러 곳인 허브(필리핀·베트남·일본·중국·대만)에 **'출발 공항별' 탭**(`origin`)을 넣었다.
+  - 구성: 한국 공항별 요약 카드(주간 출발·비중·목적지 수·항공사 수·공급석, 누르면 선택) → 고른 공항의 항공사별·목적지별 주간 운항 표와 요일별 출발 편수 → 항공사 × 출발 공항 표(고른 공항 열 테두리).
+  - 데이터는 `flight_detail`의 한국 출발·공항 공식 행만 쓴다(`origin_by_kr` 계산). 별도 데이터 파일은 없다.
 - 2026-12-06 사용자 요청: 글자 크기 3단계(작게 87.5%·보통 100%·크게 120%) 알약 단추를 목록 페이지와 모든 허브 머리말 오른쪽 위에 넣었다.
   - `html[data-fs]`로 루트 글자 크기만 바꾼다. 그래서 화면 글자는 **px 대신 rem**으로 쓴다(새 CSS·인라인 스타일도 마찬가지). d3 축 눈금도 CSS로 rem에 맞췄다.
   - 고른 값은 브라우저 localStorage `adh-fs`에 저장돼 모든 허브에 같이 적용된다. `<head>`의 짧은 스크립트가 먼저 적용해 깜빡임이 없다. 바꾸면 `hub:fontsize` 이벤트로 차트를 다시 그린다.

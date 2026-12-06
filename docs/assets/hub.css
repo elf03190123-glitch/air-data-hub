@@ -147,3 +147,14 @@
 .ab-seat-one { min-height: 0; }
 .ab-table tr.ab-row-sel td { background: color-mix(in srgb, var(--color-fg) 7%, transparent); }
 .ab-xlink-map[aria-pressed="true"] { font-weight: var(--cds-font-weight-medium); }
+
+/* 출발 공항별 탭 */
+.ab-h4 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-md) 0 var(--cds-gap-sm); }
+.ab-og-grid { margin-bottom: 0; grid-template-columns: 1fr; }
+.ab-og-card { cursor: pointer; text-align: left; font: inherit; color: inherit; }
+.ab-og-card:hover { border-color: var(--color-fg-muted); }
+.ab-og-card[aria-pressed="true"] { border-color: var(--color-fg); box-shadow: inset 0 0 0 1px var(--color-fg); }
+.ab-og-bar { display: inline-block; height: .6rem; border-radius: 2px; vertical-align: middle; margin-right: var(--cds-gap-xs); }
+.ab-og-day td { height: 2.6rem; }
+.ab-og-day th { white-space: nowrap; }
+#table-og-airline td:nth-child(4), #table-og-dest td:nth-child(3) { min-width: 12rem; }
