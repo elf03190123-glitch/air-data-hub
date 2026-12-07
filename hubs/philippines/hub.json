@@ -3,8 +3,8 @@
  "order": 1,
  "title": "필리핀 항공 데이터 허브",
  "card_title": "필리핀 — 세부·보홀",
- "card_desc": "한국↔필리핀 직항의 주간 운항, 원문 스케줄, 기종별 좌석. 세부 막탄·보홀 팡라오 중점.",
- "lead": "세부 막탄·보홀 팡라오 공항을 중심으로 한국↔필리핀 직항 데이터를 한곳에 모아, 누구나 읽기 쉬운 형태로 보고 골라서 문서화할 수 있게 정리합니다.",
+ "card_desc": "한국↔필리핀 직항의 주간 운항(공항 공식 시간표), 항공 공급, 기종별 좌석, 신규·추진 노선. 세부 막탄·보홀 팡라오 중점.",
+ "lead": "세부 막탄·보홀 팡라오 공항을 중심으로 한국(인천·김해·청주)과 필리핀을 오가는 직항을 공항 공식 시간표로 모으고, 기종·좌석과 신규·추진 노선을 함께 정리합니다.",
  "R": "필리핀",
  "focus": [
   "CEB",
@@ -49,10 +49,6 @@
    "name": "청주"
   }
  ],
- "supply_kr": [
-  "ICN",
-  "PUS"
- ],
  "tabs": [
   "overview",
   "week",
@@ -66,19 +62,33 @@
  ],
  "overview_kpis": [
   {
-   "label": "세부·보홀 주간 직항",
-   "tag": true,
-   "source": "headline",
-   "field": "project_weekly",
+   "label": "한국 → 필리핀 주간 직항",
+   "source": "week_headline",
+   "field": "out_total",
    "row": 0,
-   "sub": "인천·부산 출발 합계, 회/주"
+   "sub": "한국 출발 합계, 회/주"
   },
   {
-   "label": "필리핀 전체 주간 직항",
-   "source": "headline",
-   "field": "all_weekly",
+   "label": "세부·보홀 주간 직항",
+   "tag": true,
+   "source": "week_groups",
+   "field": "out",
    "row": 0,
-   "sub": "세부·보홀·마닐라·클라크·칼리보, 회/주"
+   "sub": "세부 막탄·보홀 팡라오, 회/주"
+  },
+  {
+   "label": "마닐라",
+   "source": "week_groups",
+   "field": "out",
+   "row": 1,
+   "sub": "니노이아키노, 회/주"
+  },
+  {
+   "label": "클라크·칼리보",
+   "source": "week_groups",
+   "field": "out",
+   "row": 2,
+   "sub": "회/주"
   }
  ],
  "week_groups": [
@@ -88,7 +98,23 @@
     "CEB",
     "TAG"
    ],
-   "tag": true
+   "tag": true,
+   "show_airlines": true
+  },
+  {
+   "label": "마닐라",
+   "codes": [
+    "MNL"
+   ],
+   "show_airlines": true
+  },
+  {
+   "label": "클라크·칼리보",
+   "codes": [
+    "CRK",
+    "KLO"
+   ],
+   "show_airlines": true
   }
  ],
  "day_segments": [
@@ -103,17 +129,53 @@
    "codes": [
     "TAG"
    ]
+  },
+  {
+   "name": "마닐라",
+   "codes": [
+    "MNL"
+   ]
+  },
+  {
+   "name": "클라크",
+   "codes": [
+    "CRK"
+   ]
+  },
+  {
+   "name": "칼리보",
+   "codes": [
+    "KLO"
+   ]
   }
  ],
- "day_seg_desc": "세부·보홀과 기타 필리핀 공항으로",
+ "day_seg_desc": "공항별로",
  "pair_plus1": [
   "PR"
  ],
- "basis_label": "원문",
- "show_week_diff": true,
- "week_diff_title": "기존 원문(10/15 기준)과 다른 점",
- "winter_title": "동계(10/25~) 지방 출발 필리핀편",
- "winter_note": "공항 공식 동계 스케줄이 아직 올라오지 않아(10/16 확인) '주간 운항 스케줄' 표에는 넣지 않았습니다. 뉴스로 확인된 노선만 따로 모았고, 공식 스케줄이 나오면 확인 후 반영합니다. 각주 번호에 마우스를 올리면 근거 기사가 보입니다.",
+ "basis_label": "조사",
+ "show_week_diff": false,
+ "winter_title": "신규·추진 노선",
+ "winter_note": "공항 공식 스케줄에는 아직 없거나 바뀔 예정인 노선입니다. 공식 스케줄에 올라오면 '주간 운항 스케줄' 탭으로 옮깁니다. 각주 번호에 마우스를 올리면 근거 기사가 보입니다.",
  "focus_seats_sub": " · 세부·보홀 <span data-source=\"detail_headline\" data-field=\"proj_seats\" data-row=\"0\">—</span>석",
- "how_note": "세부 막탄·보홀 팡라오 공항 한국 시장 진단에 쓰는 데이터를 한곳에 모은 페이지입니다."
+ "how_note": "한국과 필리핀을 오가는 직항 공급을 세부·보홀 중심으로 진단하는 데 쓰는 데이터를 모은 페이지입니다.",
+ "collect": {
+  "kac": [
+   "PUS",
+   "CJJ",
+   "TAE",
+   "MWX",
+   "YNY",
+   "CJU",
+   "GMP"
+  ],
+  "season_note": "동계 스케줄(2026-10-25~2027-03-27) 기간입니다. 지방공항 7곳(김해·청주·대구·무안·양양·제주·김포)도 같은 기간을 조회했습니다. 12/17부터 아시아나항공 편은 대한항공 편명으로 바뀝니다."
+ },
+ "detail_hide_cols": [
+  "ph_arr",
+  "duration"
+ ],
+ "supply_tab_label": "항공 공급",
+ "supply_issues_title": "편별 참고 사항",
+ "supply_moved_note": "편별 목록(기종·좌석·주간 공급석 포함)은 '항공편 상세' 탭에 있습니다."
 }

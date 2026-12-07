@@ -32,7 +32,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, philippines). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -77,13 +77,13 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
    - "불러오지 못했습니다"가 없다.
    - 숫자 칸에 "—"가 남지 않는다.
    - 페이지 가로 넘침이 없다.
-3. 공통 틀(template/)을 고쳤으면 필리핀 허브의 숫자를 다시 비교한다. 기준값은 아래와 같다.
-   - 개요 39·122
-   - 주간 160·158·46·10 (표 5행)
-   - 요일별 운항 차트 1개, 신규·추진 노선 표 2행
-   - 상세 160·27,935·7
-   - 원문 25·14·54·22·7
-   - 표 행 수: 좌석 11, 코드 29, 상세 28
+3. 공통 틀(template/)을 고쳤으면 필리핀 허브의 숫자를 다시 비교한다. 기준값(2026-12-08 갱신, 주간 12/8~12/14)은 아래와 같다. 필리핀 데이터를 다시 수집하면 이 값도 새로 적는다.
+   - 개요 171·49·80·42
+   - 주간 171·172·49·80·42·10 (표 5행)
+   - 출발 공항별 카드 3개(인천·부산·청주), 요일별 운항 차트 1개, 신규·추진 노선 표 9행
+   - 상세 171·40,161·0
+   - 항공 공급 요약 49회·86%
+   - 표 행 수: 좌석 14, 코드 30, 상세 25
 4. 좌석 데이터 필드: `premium`·`premium_layout`·`premium_name`(프리미엄 이코노미, 없는 허브는 열이 자동으로 숨음), `first_name`(일등석을 다른 이름으로 팔 때, 예: 아시아나 A380 비즈니스 스위트). 다리 공간만 넓은 일반석은 economy에 넣는다.
 
 ## 새 나라 추가 순서
@@ -142,4 +142,5 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
 - 2026-12-06 사용자 요청: 글자 크기 3단계(작게 87.5%·보통 100%·크게 120%) 알약 단추를 목록 페이지와 모든 허브 머리말 오른쪽 위에 넣었다.
   - `html[data-fs]`로 루트 글자 크기만 바꾼다. 그래서 화면 글자는 **px 대신 rem**으로 쓴다(새 CSS·인라인 스타일도 마찬가지). d3 축 눈금도 CSS로 rem에 맞췄다.
   - 고른 값은 브라우저 localStorage `adh-fs`에 저장돼 모든 허브에 같이 적용된다. `<head>`의 짧은 스크립트가 먼저 적용해 깜빡임이 없다. 바꾸면 `hub:fontsize` 이벤트로 차트를 다시 그린다.
+- 2026-12-08 사용자 결정: 필리핀 허브도 다른 허브와 같은 방식으로 바꿨다. 10/15 기준 하계 원문(예약시스템 스케줄)과 그 원문으로 만든 현지 도착 시각·비행시간·운항 시간대 차트·'원문과 다른 점'을 없애고, 주간 스케줄(공항 공식)·기종(운항기록 조사, `aircraft.json`→`make_flights.py`)·신규·추진 노선(뉴스)으로 다시 만들었다. 예전 좌석표의 화물칸 메모는 같은 항공사·기종에 옮겨 두었다. 중점은 계속 세부·보홀.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

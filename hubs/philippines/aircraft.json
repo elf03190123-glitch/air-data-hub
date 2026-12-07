@@ -1,0 +1,127 @@
+{
+ "KE601": {
+  "aircraft": "B777-300ER (코스모 스위트 2.0)",
+  "note": "프레스티지 슬리퍼 버전과 반반 운항. 12/17~1/5 B777-200 예정",
+  "src": "https://www.aerolopa.com/routes/ke/boeing-777-300er"
+ },
+ "7C2113": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7c2113/"
+ },
+ "5J131": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://us.trip.com/flights/status-5J131/"
+ },
+ "BX655": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-BX655/"
+ },
+ "LJ669": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ669/"
+ },
+ "7C2125": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C2125/"
+ },
+ "7C2157": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C2157/"
+ },
+ "5J187": {
+  "aircraft": "A330-900",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-5J187/"
+ },
+ "5J185": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-5J185/"
+ },
+ "OZ701": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-oz701/"
+ },
+ "PR401": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-PR401/"
+ },
+ "KE621": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "일부 날 B787-10",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "PR467": {
+  "aircraft": "A321-200",
+  "note": "일부 날 B777-300ER",
+  "src": "https://www.trip.com/flights/status-PR467/"
+ },
+ "7C2103": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C2103/"
+ },
+ "KE623": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "OZ703": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ703/"
+ },
+ "KE625": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "12월~1월 초 일부 날(약 13일) A321neo",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "PR403": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-PR403/"
+ },
+ "PR463": {
+  "aircraft": "A321-200",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-PR463/"
+ },
+ "LJ045": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ045/"
+ },
+ "7C2107": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.trip.com/flights/status-7C2107/"
+ },
+ "OZ707": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ707/"
+ },
+ "RF521": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-RF521/"
+ },
+ "LJ641": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ641/"
+ },
+ "TW125": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW125/"
+ }
+}
