@@ -37,9 +37,9 @@
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
 | `scripts/make_flights.py` | schedule_week + aircraft.json → flights.json | 직접 |
-| `scripts/outbound_rank.py` | 메인 페이지 목적지 순위 계산(시장 통계 사이트의 한국인 아웃바운드 JSON → `data/outbound_rank.json`) | 직접 |
-| `data/outbound_rank.json` | 메인 순위 데이터(기간·상위 20·전체 순위·뺀 나라) | **`outbound_rank.py`로만** |
-| `scripts/air_rank.py` | 두 번째 인덱스 `air-traffic/` 순위 계산(시장 통계 사이트의 국가·도시별 `region-country.json`, 출발·유임+환승 → `data/air_rank.json`) | 직접 |
+| `scripts/outbound_rank.py` | `outbound/` 한국인 목적지 순위 계산(시장 통계 사이트의 한국인 아웃바운드 JSON → `data/outbound_rank.json`) | 직접 |
+| `data/outbound_rank.json` | `outbound/` 순위 데이터(기간·상위 20·전체 순위·뺀 나라) | **`outbound_rank.py`로만** |
+| `scripts/air_rank.py` | 메인(`/`) 출발 항공 여객 순위 계산(시장 통계 사이트의 국가·도시별 `region-country.json`, 출발·유임+환승 → `data/air_rank.json`) | 직접 |
 | `data/air_rank.json` | 출발 국가별 항공 여객 순위 데이터 | **`air_rank.py`로만** |
 | `docs/` | 빌드 결과(배포됨) | **직접 고치지 않음** |
 
@@ -58,15 +58,15 @@
 | `pair_plus1` | 귀국편 짝을 편명+1로 먼저 찾는 항공사(필리핀항공 `PR`). 나머지는 편명−1 우선 |
 | `basis_label` | 기종 근거 이름(`원문` 또는 `조사`) |
 | `nav_name`, `rank_countries` | 메인 순위표에서 쓰는 허브 짧은 이름(예: 미주)과 이 허브가 맡는 나라 이름(관광공사 통계 표기와 같게, 예: `괌(미국령)`). 여러 나라 허브는 `dest.group`이 나라 이름이어야 나라별 직항 횟수가 나온다 |
-| `air_countries` | `air-traffic/` 순위표용: 항공정보포털 나라 이름(화면 표기, `air_rank.py`의 `DISPLAY`로 고친 뒤) → 공항 선택. `null`=허브 전체, 문자열=`dest.group`, 목록=공항 코드(예: 미주 `하와이: [HNL]`, `미국`은 HNL 뺀 목록) |
+| `air_countries` | 메인(출발 항공 여객) 순위표용: 항공정보포털 나라 이름(화면 표기, `air_rank.py`의 `DISPLAY`로 고친 뒤) → 공항 선택. `null`=허브 전체, 문자열=`dest.group`, 목록=공항 코드(예: 미주 `하와이: [HNL]`, `미국`은 HNL 뺀 목록) |
 | `collect.kac` | 수집 때 같이 조회할 지방공항. `collect.airline_names`는 공항 사이트 표기를 바꿀 이름(인천·한국공항공사 표기가 서로 다를 때 맞춤), `collect.airline_code_names`는 이름이 비어 올 때 편명 코드로 채울 이름, `collect.place_names`는 허브 밖 공항(경유편이 이어지는 곳)의 한글 이름. `collect.season_note`는 주간 탭 설명 문구 |
 
 ## 실행
 ```bash
 python -I scripts/collect_week.py <slug>            # 오늘(KST)부터 7일. --start YYYY-MM-DD, --dry-run
 python -I scripts/make_flights.py <slug>           # aircraft.json 이 있는 허브: 기종표 다시 만들기 (수집 뒤 매번)
-python -I scripts/outbound_rank.py --check|--update  # 메인 순위 (--src <로컬 korea-outbound.json>)
-python -I scripts/air_rank.py --check|--update       # air-traffic/ 순위 (--src <로컬 region-country.json>)
+python -I scripts/outbound_rank.py --check|--update  # outbound/ 순위 (--src <로컬 korea-outbound.json>)
+python -I scripts/air_rank.py --check|--update       # 메인 순위 (--src <로컬 region-country.json>)
 python -I scripts/build.py                          # docs/ 다시 만들기 + 금지 문자열 검사
 python -I -m http.server 8766 --directory docs      # 로컬 확인
 git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
@@ -172,5 +172,6 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 기준: 항공정보포털 국가별, 출발·유임여객+환승여객(국적 무관), 최신월까지 그해 1월부터 누적(2026-12 현재 1~11월). 하와이·괌·사이판은 포털 분류대로 미국과 따로.
   - 메인과 같은 디자인(`render_rank_page(hubs, kind)` 하나로 두 페이지). 두 페이지 머리에 전환 단추(`rk-switch`): 한국인 목적지 순위(관광공사) | 출발 항공 여객 순위(항공정보포털). 메인은 그대로 관광공사 순위.
   - 갱신: 시장 통계 월간 자동화 지침 2-1에서 국가·도시별이 갱신되면 `air_rank.py --update` → 빌드 → 푸시.
+- 2026-12-09 사용자 요청("출발 항공 여객 순위를 먼저"): **메인(`/`)을 출발 항공 여객 순위로, 한국인 목적지 순위를 `outbound/`로** 바꿨다. 전환 단추도 출발 항공 여객 순위가 앞. 처음 만든 `air-traffic/` 주소는 메인으로 넘겨주는 페이지만 남긴다(`build.py`의 `redirect_page`). 페이지 순서·주소는 `build.py`의 `KTO_PAGE`·`RANK_KINDS`·`rank_switch`.
 - 2026-12-09 공통 파일(css·js) 주소에 내용 해시(`?v=`)를 붙인다(`build.py`의 `asset()`). Pages가 10분 캐시를 주는데, 사용자 브라우저가 예전 `tokens.css`를 써서 새 메인 표가 스타일 없이 보인 일이 있었다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

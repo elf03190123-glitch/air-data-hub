@@ -156,7 +156,8 @@ def render_hub(hub: dict) -> str:
 
 RANK_FILE = ROOT / "data" / "outbound_rank.json"
 AIR_RANK_FILE = ROOT / "data" / "air_rank.json"
-AIR_PAGE = "air-traffic"  # 두 번째 인덱스(출발 국가별 항공 여객 순위) 폴더
+KTO_PAGE = "outbound"  # 두 번째 인덱스(한국인 해외여행 목적지 순위) 폴더. 메인(/)은 출발 항공 여객 순위 (2026-12-09 EJ)
+OLD_AIR_PAGE = "air-traffic"  # 처음 만든 주소 — 메인으로 넘겨주는 페이지만 둔다
 
 
 def hub_weekly(h: dict, sel=None, *, all_dest: bool = False) -> int:
@@ -179,8 +180,8 @@ def kto_selectors(c: dict) -> dict:
 
 RANK_KINDS = {
     "kto": {
-        "file": RANK_FILE, "prefix": "", "selectors": kto_selectors,
-        "html_title": "항공 데이터 허브", "desc": "한국인 해외여행 목적지 순위와 나라별 한국 직항 운항·기종·좌석 데이터",
+        "file": RANK_FILE, "prefix": "../", "selectors": kto_selectors,
+        "html_title": "항공 데이터 허브 — 한국인 해외여행 목적지 순위", "desc": "한국인 해외여행 목적지 순위와 나라별 한국 직항 운항·기종·좌석 데이터",
         "lead": "한국인이 많이 가는 나라부터, 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.",
         "h2": "한국인 해외여행 목적지 순위",
         "sub": "이 순위가 허브를 고르는 기준입니다. 나라 이름이나 허브 표시를 누르면 그 허브로 갑니다.",
@@ -188,8 +189,8 @@ RANK_KINDS = {
         "others_title": "순위 밖 · 통계에 없는 나라의 허브",
     },
     "air": {
-        "file": AIR_RANK_FILE, "prefix": "../", "selectors": lambda c: c.get("air_countries", {}),
-        "html_title": "항공 데이터 허브 — 출발 국가별 항공 여객 순위", "desc": "한국 공항 출발 국가별 국제선 여객 순위와 나라별 한국 직항 운항·기종·좌석 데이터",
+        "file": AIR_RANK_FILE, "prefix": "", "selectors": lambda c: c.get("air_countries", {}),
+        "html_title": "항공 데이터 허브", "desc": "한국 공항 출발 국가별 국제선 여객 순위와 나라별 한국 직항 운항·기종·좌석 데이터",
         "lead": "한국 공항에서 많이 떠나는 나라부터, 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.",
         "h2": "출발 국가별 항공 여객 순위",
         "sub": "한국 공항에서 각 나라로 떠난 국제선 여객(유임+환승) 순위입니다. 중국을 포함해 취항하는 모든 나라가 들어갑니다. 나라 이름이나 허브 표시를 누르면 그 허브로 갑니다.",
@@ -199,8 +200,15 @@ RANK_KINDS = {
 }
 
 
+def redirect_page(to: str) -> str:
+    """옛 주소에서 새 주소로 넘겨주는 빈 페이지."""
+    return (f'<!doctype html>\n<html lang="ko"><head><meta charset="utf-8"><title>항공 데이터 허브</title>'
+            f'<meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{to}"></head>'
+            f'<body><p><a href="{to}">항공 데이터 허브로 이동</a></p></body></html>\n')
+
+
 def rank_switch(kind: str, prefix: str) -> str:
-    items = [("kto", f"{prefix}", "한국인 목적지 순위", "관광공사"), ("air", f"{prefix}{AIR_PAGE}/", "출발 항공 여객 순위", "항공정보포털")]
+    items = [("air", prefix or "./", "출발 항공 여객 순위", "항공정보포털"), ("kto", f"{prefix}{KTO_PAGE}/", "한국인 목적지 순위", "관광공사")]
     links = "".join(f'<a href="{href}"{" aria-current=\"page\"" if k == kind else ""}>{label} <small>{src}</small></a>' for k, href, label, src in items)
     return f'  <nav class="rk-switch" aria-label="순위 기준">{links}</nav>'
 
@@ -321,7 +329,8 @@ def render_rank_page(hubs: list[dict], kind: str) -> str:
 def main() -> None:
     check_only = "--check" in sys.argv
     hubs = sorted((load_hub(d) for d in HUBS.iterdir() if (d / "hub.json").exists()), key=lambda h: (h["cfg"].get("order", 99), h["cfg"]["slug"]))
-    files: dict[str, str] = {"index.html": render_rank_page(hubs, "kto"), f"{AIR_PAGE}/index.html": render_rank_page(hubs, "air")}
+    files: dict[str, str] = {"index.html": render_rank_page(hubs, "air"), f"{KTO_PAGE}/index.html": render_rank_page(hubs, "kto"),
+                             f"{OLD_AIR_PAGE}/index.html": redirect_page("../")}
     for a in ASSETS:
         files[f"assets/{a}"] = (TPL / a).read_text(encoding="utf-8")
     for h in hubs:
