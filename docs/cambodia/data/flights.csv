@@ -1,0 +1,4 @@
+﻿id,dest,dest_code,origin,origin_code,airline,flight,days,weekly,dep,arr,duration,aircraft,valid,dep_terminal,arr_terminal,note
+ZA216,프놈펜(테초),KTI,인천,ICN,스카이앙코르항공,ZA216,월·수·금·토,4,11:20,,,A320neo,12/9~12/15 확인,ICN T1,,최근 2주(12/2~12/7) 모두 A320neo(XU-730) 투입. 시간표상 기종은 A320이라 같은 180석 A320ceo로 바뀔 수 있음
+KE689,프놈펜(테초),KTI,인천,ICN,대한항공,KE689,매일,7,18:50,,,A321neo,12/9~12/15 확인,ICN T2,,
+OZ739,프놈펜(테초),KTI,인천,ICN,아시아나항공,OZ739,매일,7,19:55,,,A321neo,12/9~12/15 확인,ICN T2,,12월 17일부터 KE691편(돌아오는 편 KE692)으로 바뀜

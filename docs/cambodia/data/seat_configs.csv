@@ -1,0 +1,4 @@
+﻿id,airline,airline_code,aircraft,aircraft_code,aircraft_label,size,total,first,business,premium,economy,first_layout,business_layout,premium_layout,economy_layout,first_name,business_name,premium_name,note,source_name,source_url,cargo_volume,cargo_uld,cargo_weight,cargo_src
+KE-32Q,대한항공,KE,A321neo,32Q,A321neo,중소형,182,0,8,0,174,,2-2,,3-3,,프레스티지,,,AeroLOPA,https://www.aerolopa.com/ke-32q,,,,
+OZ-32Q,아시아나항공,OZ,A321neo,32Q,A321neo,중소형,188,0,8,0,180,,2-2,,3-3,,비즈니스,,180석(비즈니스 12석) 버전 2대도 있음,AeroLOPA,https://www.aerolopa.com/oz-32q-1,,,,
+ZA-32N,스카이앙코르항공,ZA,A320neo,32N,A320neo,중소형,180,0,0,0,180,,,,3-3,,,,전석 일반석(좌석 간격 28~30인치). 보유 A320ceo 4대도 같은 180석 전석 일반석,seatmaps.com,https://www.seatmaps.com/airlines/za-sky-angkor-airlines/airbus-a320neo/,,,,

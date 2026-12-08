@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). 바닥글은 "Prepared by EJ"(목록·모든 허브, `build.py`, 2026-12-08 사용자 요청). 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -32,7 +32,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, philippines). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, philippines). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -188,5 +188,7 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 묶음: 개요·주간 카드는 호주·뉴질랜드·남태평양 섬지역, 요일별 차트는 호주·뉴질랜드·괌·사이판. 한국 공항은 인천·김해·대구.
   - 트리니티 TW509 대구–괌은 같은 편명으로 오사카(간사이)를 거친다. 한국공항공사 시간표에 대구–괌으로 올라와 이 허브에 센다(일본 허브에는 없음).
 - 2026-12-09 사용자 요청으로 `macau` 추가. 범위: 마카오 국제공항(MFM) 한 곳(홍콩과 같은 단일 공항 구성, 홍콩은 별도 허브). 한국 공항은 인천·제주. 에어마카오는 같은 편에 A320/A321 계열을 섞어 써서 편별 주력 기종(NX825 A321-200 179석, NX821 A320-200 158석)으로 계산.
+- 2026-12-09 사용자 요청으로 `cambodia` 추가. 범위: 프놈펜 테초 국제공항(KTI, 2025-09 옛 PNH 대체) 한 곳. 시엠레아프(SAI)·시아누크빌은 이번 주 직항이 없어 뺐다(트리니티 시엠레아프 12/24~ 소식은 신규·추진 노선 표). 한국 공항은 인천만이라 '출발 공항별' 탭은 자동으로 빠진다.
+- 2026-12-09 이 날 순위표에서 허브가 없던 나라를 차례로 추가했다: 태국 → 인도네시아 → 말레이시아 → 몽골 → 오세아니아 → 마카오 → 캄보디아(모두 주간 12/9~12/15, 같은 날 조회). 기종 조사는 Trip.com 봇 확인 때문에 Flightradar24 편 기록(curl, 브라우저 User-Agent)을 주로 썼다.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

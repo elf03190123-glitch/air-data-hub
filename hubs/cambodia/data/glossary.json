@@ -1,0 +1,67 @@
+[
+ {
+  "code": "ZA",
+  "category": "항공사",
+  "meaning": "스카이앙코르항공"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공 (2026-12-17 아시아나 통합)"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "UA",
+  "category": "항공사",
+  "meaning": "유나이티드항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "KTI",
+  "category": "공항",
+  "meaning": "프놈펜 테초국제공항 (2025년 9월 개항, 수도 관문)"
+ },
+ {
+  "code": "PNH",
+  "category": "공항",
+  "meaning": "프놈펜 옛 국제공항 (2025년 9월 테초공항으로 이전)"
+ },
+ {
+  "code": "SAI",
+  "category": "공항",
+  "meaning": "시엠레아프-앙코르국제공항 (이번 주 한국 직항 없음)"
+ },
+ {
+  "code": "32N",
+  "category": "기종",
+  "meaning": "A320neo"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "ZA216": {
+  "aircraft": "A320neo",
+  "note": "최근 2주(12/2~12/7) 모두 A320neo(XU-730) 투입. 시간표상 기종은 A320이라 같은 180석 A320ceo로 바뀔 수 있음",
+  "src": "https://www.flightradar24.com/data/flights/za216"
+ },
+ "KE689": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ke689"
+ },
+ "OZ739": {
+  "aircraft": "A321neo",
+  "note": "12월 17일부터 KE691편(돌아오는 편 KE692)으로 바뀜",
+  "src": "https://www.flightradar24.com/data/flights/oz739"
+ }
+}
