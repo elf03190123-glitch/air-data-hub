@@ -1,0 +1,212 @@
+[
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공 (2026-12-17 아시아나 통합)"
+ },
+ {
+  "code": "TG",
+  "category": "항공사",
+  "meaning": "타이항공"
+ },
+ {
+  "code": "VZ",
+  "category": "항공사",
+  "meaning": "타이비엣젯항공"
+ },
+ {
+  "code": "ZE",
+  "category": "항공사",
+  "meaning": "이스타항공"
+ },
+ {
+  "code": "YP",
+  "category": "항공사",
+  "meaning": "에어프레미아"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "TW",
+  "category": "항공사",
+  "meaning": "트리니티항공 (옛 티웨이항공, 코드 유지)"
+ },
+ {
+  "code": "BX",
+  "category": "항공사",
+  "meaning": "에어부산"
+ },
+ {
+  "code": "8M",
+  "category": "항공사",
+  "meaning": "미얀마국제항공 (치앙마이를 거쳐 양곤까지 가는 편)"
+ },
+ {
+  "code": "LJ",
+  "category": "항공사",
+  "meaning": "진에어"
+ },
+ {
+  "code": "AC",
+  "category": "항공사",
+  "meaning": "에어캐나다 (공동운항)"
+ },
+ {
+  "code": "AS",
+  "category": "항공사",
+  "meaning": "알래스카항공 (공동운항)"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "ET",
+  "category": "항공사",
+  "meaning": "에티오피아항공 (공동운항)"
+ },
+ {
+  "code": "KQ",
+  "category": "항공사",
+  "meaning": "케냐항공 (공동운항)"
+ },
+ {
+  "code": "KU",
+  "category": "항공사",
+  "meaning": "쿠웨이트항공 (공동운항)"
+ },
+ {
+  "code": "LY",
+  "category": "항공사",
+  "meaning": "엘알 이스라엘항공 (공동운항)"
+ },
+ {
+  "code": "TK",
+  "category": "항공사",
+  "meaning": "터키항공 (공동운항)"
+ },
+ {
+  "code": "WS",
+  "category": "항공사",
+  "meaning": "웨스트젯 (공동운항)"
+ },
+ {
+  "code": "WY",
+  "category": "항공사",
+  "meaning": "오만항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "TAE",
+  "category": "공항",
+  "meaning": "대구국제공항"
+ },
+ {
+  "code": "BKK",
+  "category": "공항",
+  "meaning": "방콕 수완나품국제공항 (수도권 관문)"
+ },
+ {
+  "code": "HKT",
+  "category": "공항",
+  "meaning": "푸껫국제공항"
+ },
+ {
+  "code": "CNX",
+  "category": "공항",
+  "meaning": "치앙마이국제공항"
+ },
+ {
+  "code": "DMK",
+  "category": "공항",
+  "meaning": "방콕 돈므앙국제공항 (이번 주 한국 직항 없음)"
+ },
+ {
+  "code": "RGN",
+  "category": "공항",
+  "meaning": "양곤국제공항 (미얀마, 8M802 이어지는 곳)"
+ },
+ {
+  "code": "319",
+  "category": "기종",
+  "meaning": "A319-100"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "359",
+  "category": "기종",
+  "meaning": "A350-900"
+ },
+ {
+  "code": "388",
+  "category": "기종",
+  "meaning": "A380-800"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "772",
+  "category": "기종",
+  "meaning": "B777-200ER"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "788",
+  "category": "기종",
+  "meaning": "B787-8"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]

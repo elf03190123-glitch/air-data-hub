@@ -1,0 +1,147 @@
+{
+ "7C2503": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c2503"
+ },
+ "7C2515": {
+  "aircraft": "B737-800",
+  "note": "12/1 하루 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/7c2515"
+ },
+ "7C2551": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c2551"
+ },
+ "8M802": {
+  "aircraft": "A319-100",
+  "note": "A319 1대(XY-ALK)가 계속 운항. 같은 편이 양곤까지 이어짐. 기체별 좌석 버전은 미확인",
+  "src": "https://www.flightradar24.com/data/flights/8m802"
+ },
+ "BX537": {
+  "aircraft": "A321neo",
+  "note": "스케줄엔 A321로 올라 있으나 최근 실제 운항은 모두 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/bx537"
+ },
+ "BX545": {
+  "aircraft": "A321neo",
+  "note": "스케줄엔 A321로 올라 있으나 최근 실제 운항은 모두 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/bx545"
+ },
+ "BX9029": {
+  "aircraft": "A321neo",
+  "note": "스케줄엔 A321로 올라 있으나 최근 실제 운항은 모두 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/bx9029"
+ },
+ "KE651": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ke651"
+ },
+ "KE653": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ke653"
+ },
+ "KE657": {
+  "aircraft": "B787-9",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ke657"
+ },
+ "KE659": {
+  "aircraft": "B787-9",
+  "note": "일부 날 B787-10(12/4 운항, 12/11 예정)",
+  "src": "https://www.flightradar24.com/data/flights/ke659"
+ },
+ "KE677": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "AeroLOPA 기준 284석 버전 93%, 일부 날 276석 버전",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "KE683": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "AeroLOPA 기준 284석 버전 92%, 일부 날 276석 버전",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "LJ027": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800(12/7)",
+  "src": "https://www.flightradar24.com/data/flights/lj27"
+ },
+ "OZ7251": {
+  "aircraft": "A350-900",
+  "note": "부정기편으로 보임. 운항 기록 적음(12/2·12/6 A350-900, 12/10·12/14 A350-900 예정)",
+  "src": "https://www.flightradar24.com/data/flights/oz7251"
+ },
+ "OZ741": {
+  "aircraft": "A380-800",
+  "note": "A380과 B777-200ER가 번갈아 들어감. 이번 주 일부 날 B777-200ER·A350-900 예정",
+  "src": "https://www.flightradar24.com/data/flights/oz741"
+ },
+ "OZ743": {
+  "aircraft": "B777-200ER",
+  "note": "12/8 하루 A321neo, 12/15 A321neo 예정",
+  "src": "https://www.flightradar24.com/data/flights/oz743"
+ },
+ "OZ747": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/oz747"
+ },
+ "OZ7473": {
+  "aircraft": "A350-900",
+  "note": "부정기편으로 보임. 운항 기록 적음(12/2·12/6 A350-900, 12/10·12/14 A350-900 예정)",
+  "src": "https://www.flightradar24.com/data/flights/oz7473"
+ },
+ "TG653": {
+  "aircraft": "A350-900",
+  "note": "주로 321석 버전, 일부 날 334석 버전(비즈니스 33석)",
+  "src": "https://www.flightradar24.com/data/flights/tg653"
+ },
+ "TG657": {
+  "aircraft": "B787-8",
+  "note": "256석 버전(AeroLOPA 기준 100%)",
+  "src": "https://www.flightradar24.com/data/flights/tg657"
+ },
+ "TG659": {
+  "aircraft": "A350-900",
+  "note": "321석 버전. 12/19부터 B787-9 예정",
+  "src": "https://www.flightradar24.com/data/flights/tg659"
+ },
+ "TW101": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/tw101"
+ },
+ "TW105": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/tw105"
+ },
+ "VZ851": {
+  "aircraft": "B737 MAX 8",
+  "note": "12/9는 A320으로 표시",
+  "src": "https://www.flightradar24.com/data/flights/vz851"
+ },
+ "YP601": {
+  "aircraft": "B787-9",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/yp601"
+ },
+ "ZE511": {
+  "aircraft": "B737 MAX 8",
+  "note": "스케줄엔 B737-800으로 올라 있으나 최근 실제 운항은 대부분 MAX 8, 일부 날 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/ze511"
+ },
+ "ZE517": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ze517"
+ },
+ "ZE917": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8와 번갈아 운항(12/1~8 각 4회)",
+  "src": "https://www.flightradar24.com/data/flights/ze917"
+ }
+}
