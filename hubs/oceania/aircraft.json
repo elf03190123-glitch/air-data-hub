@@ -1,0 +1,97 @@
+{
+ "KE401": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ke401"
+ },
+ "OZ601": {
+  "aircraft": "A380-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/oz601"
+ },
+ "TW501": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/tw501"
+ },
+ "JQ048": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/jq48"
+ },
+ "KE407": {
+  "aircraft": "B787-9",
+  "note": "일부 날 B787-10",
+  "src": "https://www.flightradar24.com/data/flights/ke407"
+ },
+ "JQ054": {
+  "aircraft": "B787-8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/jq54"
+ },
+ "KE411": {
+  "aircraft": "B787-10",
+  "note": "12/17부터 A350-900 예정",
+  "src": "https://www.flightradar24.com/data/flights/ke411"
+ },
+ "KE415": {
+  "aircraft": "B777-300",
+  "note": "일부 날 B777-300ER",
+  "src": "https://www.flightradar24.com/data/flights/ke415"
+ },
+ "RS913": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/rs913"
+ },
+ "KE417": {
+  "aircraft": "B777-300",
+  "note": "일부 날 B777-300ER",
+  "src": "https://www.flightradar24.com/data/flights/ke417"
+ },
+ "LJ901": {
+  "aircraft": "B737 MAX 8",
+  "note": "일부 날 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/lj901"
+ },
+ "RS905": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/rs905"
+ },
+ "LJ907": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/lj907"
+ },
+ "LJ903": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/lj903"
+ },
+ "TW509": {
+  "aircraft": "B737 MAX 8",
+  "note": "오사카(간사이) 경유 괌행",
+  "src": "https://www.flightradar24.com/data/flights/tw509"
+ },
+ "LJ533": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/lj533"
+ },
+ "LJ531": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/lj531"
+ },
+ "BX593": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A321-200",
+  "src": "https://www.flightradar24.com/data/flights/bx593"
+ },
+ "7C3217": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c3217"
+ }
+}
