@@ -1,0 +1,82 @@
+{
+ "SQ607": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-SQ607/"
+ },
+ "TR843": {
+  "aircraft": "B787-8",
+  "note": "335석·329석 두 버전이 번갈아 들어감",
+  "src": "https://www.trip.com/flights/status-TR843/"
+ },
+ "SQ611": {
+  "aircraft": "A350-900",
+  "note": "중거리형(303석) 고정",
+  "src": "https://www.trip.com/flights/status-SQ611/"
+ },
+ "KE643": {
+  "aircraft": "B777-300ER (프리미엄석)",
+  "note": "프리미엄석 개조기(HL8216) 주로 투입, 일부 날 코스모 스위트 291석(B777-300ER 프레스티지 슬리퍼)",
+  "src": "https://www.trip.com/flights/status-KE643/"
+ },
+ "TW161": {
+  "aircraft": "A330-300",
+  "note": "일부 날 A330-200",
+  "src": "https://www.trip.com/flights/status-TW161/"
+ },
+ "OZ751": {
+  "aircraft": "B777-200ER",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ751/"
+ },
+ "SQ601": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-SQ601/"
+ },
+ "7C2623": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C2623/"
+ },
+ "KE645": {
+  "aircraft": "B777-300ER (코스모 스위트 2.0)",
+  "note": "일부 날 B777-300ER 프레스티지 슬리퍼(291석)",
+  "src": "https://www.trip.com/flights/status-KE645/"
+ },
+ "TR873": {
+  "aircraft": "B787-8",
+  "note": "타이베이(TPE) 경유. 335석·329석 버전 혼용",
+  "src": "https://www.trip.com/flights/status-TR873/"
+ },
+ "KE647": {
+  "aircraft": "B747-8I",
+  "note": "12/16까지 B747-8I, 12/17부터 B777-300ER로 바뀔 예정(AeroLOPA 스케줄)",
+  "src": "https://www.trip.com/flights/status-KE647/"
+ },
+ "SQ605": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-SQ605/"
+ },
+ "SQ615": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-SQ615/"
+ },
+ "7C2641": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C2641/"
+ },
+ "TR839": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TR839/"
+ },
+ "TW165": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW165/"
+ }
+}

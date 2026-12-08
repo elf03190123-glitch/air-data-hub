@@ -1,0 +1,121 @@
+{
+ "slug": "singapore",
+ "order": 11,
+ "title": "싱가포르 항공 데이터 허브",
+ "card_title": "싱가포르 — 창이 국제공항 직항",
+ "card_desc": "한국↔싱가포르(창이 국제공항) 직항의 주간 운항(공항 공식 시간표), 출발 공항별 운항, 항공 공급, 기종별 좌석, 신규·추진 노선.",
+ "lead": "한국(인천·김해·제주)과 싱가포르 창이 국제공항을 오가는 직항을 공항 공식 시간표로만 모으고, 기종·좌석과 신규·추진 노선을 함께 정리합니다.",
+ "R": "싱가포르",
+ "focus": [
+  "SIN"
+ ],
+ "focus_label": "중점 공항",
+ "focus_short": "중점",
+ "focus_names": "싱가포르 창이",
+ "dest": [
+  {
+   "code": "SIN",
+   "name": "싱가포르(창이)",
+   "group": "싱가포르"
+  }
+ ],
+ "kr": [
+  {
+   "code": "ICN",
+   "name": "인천"
+  },
+  {
+   "code": "PUS",
+   "name": "부산(김해)"
+  },
+  {
+   "code": "CJU",
+   "name": "제주"
+  }
+ ],
+ "collect": {
+  "kac": [
+   "PUS",
+   "CJJ",
+   "TAE",
+   "MWX",
+   "YNY",
+   "CJU",
+   "GMP"
+  ],
+  "airline_names": {
+   "스쿠트 항공": "스쿠트항공"
+  },
+  "season_note": "동계 스케줄(2026-10-25~2027-03-27) 기간입니다. 지방공항 7곳(김해·청주·대구·무안·양양·제주·김포)도 같은 기간을 조회했습니다. 12/17부터 아시아나항공 편은 대한항공 편명으로 바뀝니다.",
+  "place_names": {
+   "TPE": "타이베이(타오위안)"
+  },
+  "airline_code_names": {}
+ },
+ "tabs": [
+  "overview",
+  "week",
+  "days",
+  "routes",
+  "detail",
+  "supply",
+  "seats",
+  "seatmap",
+  "glossary"
+ ],
+ "supply_tab_label": "항공 공급",
+ "supply_issues_title": "편별 참고 사항",
+ "supply_moved_note": "편별 목록(기종·좌석·주간 공급석 포함)은 '항공편 상세' 탭에 있습니다.",
+ "overview_kpis": [
+  {
+   "label": "한국 → 싱가포르 주간 직항",
+   "source": "week_headline",
+   "field": "out_total",
+   "row": 0,
+   "sub": "한국 출발 합계, 회/주"
+  },
+  {
+   "label": "싱가포르 → 한국 주간 직항",
+   "source": "week_headline",
+   "field": "in_total",
+   "row": 0,
+   "sub": "한국 도착 합계, 회/주"
+  },
+  {
+   "label": "운항 노선",
+   "source": "week_headline",
+   "field": "routes",
+   "row": 0,
+   "sub": "한국 공항–싱가포르 쌍"
+  },
+  {
+   "label": "운항 항공사",
+   "source": "week_headline",
+   "field": "airlines",
+   "row": 0,
+   "sub": "실제 운항 기준, 곳"
+  }
+ ],
+ "week_groups": [],
+ "day_segments": [
+  {
+   "name": "싱가포르",
+   "codes": [
+    "SIN"
+   ]
+  }
+ ],
+ "day_seg_desc": "방향별로",
+ "detail_hide_cols": [
+  "ph_arr",
+  "duration"
+ ],
+ "pair_plus1": [],
+ "basis_label": "조사",
+ "show_week_diff": false,
+ "week_diff_title": "",
+ "winter_title": "신규·추진 노선",
+ "winter_note": "공항 공식 스케줄에는 아직 없거나 바뀔 예정인 노선입니다. 공식 스케줄에 올라오면 '주간 운항 스케줄' 탭으로 옮깁니다. 각주 번호에 마우스를 올리면 근거 기사가 보입니다.",
+ "focus_seats_sub": "",
+ "how_note": "한국과 싱가포르를 오가는 직항 공급을 진단하는 데 쓰는 데이터를 모은 페이지입니다."
+}

@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -32,7 +32,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, philippines). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, philippines). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -147,4 +147,10 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 범위: 홍콩 첵랍콕 국제공항(HKG) 한 곳. 마카오는 넣지 않았다. 공항이 하나라 `focus`는 HKG, `week_groups`는 비우고 개요 카드는 `week_headline`(한국 출발·귀국·노선 수·항공사 수)으로 만든다. 요일별 차트는 한 묶음(홍콩).
   - 한국 공항은 이번 주 운항이 있는 인천·김해·제주·대구만 `kr`에 넣었다(김포·청주·양양·무안 없음, 수집 대상 `collect.kac`에는 남아 있음).
   - 좌석: 홍콩 항공사(캐세이 A321neo·A330-300·777-300, 홍콩익스프레스 A320neo·A321-200·A321neo, 홍콩항공 A320)는 AeroLOPA 기준으로 새로 만들고, 국적사·LCC 좌석은 다른 허브 것을 그대로 가져왔다. 캐세이 A330-300은 280석(약 절반)·262석 버전이 섞이고, 홍콩항공 HX625는 A320/A321 번갈아 운항해 주 기종 판단 근거가 약하다(비고에 적음).
+- 2026-12-08 사용자 요청으로 `singapore` 추가.
+  - 범위: 창이 국제공항(SIN) 한 곳. 홍콩과 같은 단일 공항 구성(`week_groups` 비움, 개요 카드는 `week_headline`).
+  - 한국 공항은 이번 주 운항이 있는 인천·김해·제주만 `kr`에 넣었다.
+  - 스쿠트항공 TR873/872(인천–타이베이–싱가포르)는 인천 시간표에 인천–싱가포르편으로 올라와, 기착지가 허브 공항이 아닐 때 세는 기존 규칙대로 이 허브에 센다(비고 '경유: 타이베이(타오위안)'). 같은 편의 인천–타이베이 구간은 대만 허브에서 센다.
+  - `collect_week.py`: 비고의 경유지를 공항 코드 대신 `collect.place_names`의 한글 이름으로 적는다(없으면 코드).
+  - 대한항공 777-300ER은 싱가포르에서 버전이 둘 쓰인다: KE645 코스모 스위트 2.0(277석), KE643 프리미엄석 개조기(328석, 라벨 `B777-300ER (프리미엄석)`).
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

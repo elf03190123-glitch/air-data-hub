@@ -171,7 +171,8 @@ def build_rows(recs: list[dict], cfg: dict, all_days: list[dt.date]) -> list[dic
             word = "출발" if d == "OUT" else "도착"
             notes.append("다른 시각: " + ", ".join(f"{DOW[x.weekday()]}({x.month}/{x.day}) {t} {word}" for x, t in others))
         if g["via"]:
-            notes.append(f"경유: {'·'.join(g['via'])}")
+            pn = cfg.get("collect", {}).get("place_names", {})
+            notes.append(f"경유: {'·'.join(names.get(v) or pn.get(v, v) for v in g['via'])}")
         if g.get("beyond"):
             b = names.get(g["beyond"]) or cfg.get("collect", {}).get("place_names", {}).get(g["beyond"], g["beyond"])
             notes.append(f"같은 편이 {b}까지 이어짐(이 구간만 셈)" if d == "OUT" else f"같은 편이 {b}에서 출발(이 구간만 셈)")

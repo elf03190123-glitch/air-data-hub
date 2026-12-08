@@ -1,0 +1,172 @@
+[
+ {
+  "code": "SQ",
+  "category": "항공사",
+  "meaning": "싱가포르항공"
+ },
+ {
+  "code": "TR",
+  "category": "항공사",
+  "meaning": "스쿠트항공 (싱가포르항공 계열 LCC)"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "TW",
+  "category": "항공사",
+  "meaning": "트리니티항공 (옛 티웨이항공)"
+ },
+ {
+  "code": "AC",
+  "category": "항공사",
+  "meaning": "에어캐나다 (공동운항)"
+ },
+ {
+  "code": "AI",
+  "category": "항공사",
+  "meaning": "에어인디아 (공동운항)"
+ },
+ {
+  "code": "AS",
+  "category": "항공사",
+  "meaning": "알래스카항공 (공동운항)"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "OM",
+  "category": "항공사",
+  "meaning": "미앗 몽골항공 (공동운항)"
+ },
+ {
+  "code": "UL",
+  "category": "항공사",
+  "meaning": "스리랑카항공 (공동운항)"
+ },
+ {
+  "code": "VA",
+  "category": "항공사",
+  "meaning": "버진오스트레일리아 (공동운항)"
+ },
+ {
+  "code": "WS",
+  "category": "항공사",
+  "meaning": "웨스트젯 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "CJU",
+  "category": "공항",
+  "meaning": "제주국제공항"
+ },
+ {
+  "code": "GMP",
+  "category": "공항",
+  "meaning": "김포국제공항 (이번 주 싱가포르 직항 없음)"
+ },
+ {
+  "code": "TAE",
+  "category": "공항",
+  "meaning": "대구국제공항 (이번 주 싱가포르 직항 없음)"
+ },
+ {
+  "code": "CJJ",
+  "category": "공항",
+  "meaning": "청주국제공항 (이번 주 싱가포르 직항 없음)"
+ },
+ {
+  "code": "SIN",
+  "category": "공항",
+  "meaning": "싱가포르 창이 국제공항"
+ },
+ {
+  "code": "TPE",
+  "category": "공항",
+  "meaning": "타이베이 타오위안국제공항 (스쿠트 TR873/872 경유지)"
+ },
+ {
+  "code": "74H",
+  "category": "기종",
+  "meaning": "B747-8I"
+ },
+ {
+  "code": "77W",
+  "category": "기종",
+  "meaning": "B777-300ER"
+ },
+ {
+  "code": "772",
+  "category": "기종",
+  "meaning": "B777-200ER"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "788",
+  "category": "기종",
+  "meaning": "B787-8"
+ },
+ {
+  "code": "359",
+  "category": "기종",
+  "meaning": "A350-900"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "32N",
+  "category": "기종",
+  "meaning": "A320neo"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "경유편",
+  "category": "표기 규칙",
+  "meaning": "한 편명이 중간 기착지를 거쳐 한국–싱가포르를 잇는 편(스쿠트 TR873/872, 타이베이 경유). 공항 시간표에 한국–싱가포르편으로 올라와 이 허브에 세고, 비고에 경유지를 적는다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]
