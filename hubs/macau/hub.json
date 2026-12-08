@@ -116,5 +116,6 @@
  ],
  "air_countries": {
   "마카오": null
- }
+ },
+ "route_map": true
 }

@@ -34,9 +34,10 @@ SITE = ROOT / "docs"
 
 DATASETS = ["flights", "glossary", "schedule_timeline", "schedule_week", "seat_configs", "week_meta", "winter_planned"]
 D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
+TOPOJSON_URL = "https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"  # 취항지 지도(route_map)에서만
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600"
              "&family=Noto+Serif+KR:wght@400;600&display=swap")
-ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js"]
+ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js", "land-110m.json"]
 
 
 def asset(name: str, prefix: str) -> str:
@@ -114,6 +115,33 @@ def week_basis(hub: dict) -> str:
     return f'주간 스케줄 {w[0].get("label", "")} · {w[0].get("queried", "")} 조회'
 
 
+def route_map(hub: dict) -> dict:
+    """취항지 지도 데이터(hub.json `route_map: true`일 때만, 2026-12-09 EJ). 한국 출발편을 (한국 공항, 현지 공항)으로 묶는다."""
+    cfg = hub["cfg"]
+    coords = json.loads((ROOT / "data" / "airport_coords.json").read_text(encoding="utf-8"))["coords"]
+    routes: dict = {}
+    for r in hub["data"]["schedule_week"]:
+        if r.get("dir") != "OUT":
+            continue
+        a = routes.setdefault((r["kr_code"], r["ph_code"]), {"kr": r["kr_code"], "dest": r["ph_code"], "weekly": 0, "airlines": set()})
+        a["weekly"] += int(r.get("weekly") or 0)
+        a["airlines"].add(r["airline"])
+    rs = [{**v, "airlines": sorted(v["airlines"])} for v in routes.values()]
+    codes = [k["code"] for k in cfg["kr"]] + [d["code"] for d in cfg["dest"]]
+    missing = [c for c in codes if c not in coords]
+    if missing:
+        raise SystemExit(f"{cfg['slug']}: 공항 좌표 없음 {missing} — data/airport_coords.json에 추가")
+    meta = hub["data"]["week_meta"][0] if hub["data"]["week_meta"] else {}
+    return {
+        "label": meta.get("label", ""),
+        "land_url": asset("land-110m.json", "../"),
+        "kr": [{"code": k["code"], "name": k["name"], "xy": coords[k["code"]]} for k in cfg["kr"]],
+        "dest": [{"code": d["code"], "name": d["name"], "group": d.get("group", ""), "xy": coords[d["code"]], "focus": d["code"] in cfg.get("focus", []),
+                  "weekly": sum(r["weekly"] for r in rs if r["dest"] == d["code"])} for d in cfg["dest"]],
+        "routes": rs,
+    }
+
+
 def render_hub(hub: dict) -> str:
     cfg, data, meta = hub["cfg"], hub["data"], hub["meta"]
     page = (TPL / "hub.html").read_text(encoding="utf-8")
@@ -144,9 +172,12 @@ def render_hub(hub: dict) -> str:
         raise SystemExit(f"{cfg['slug']}: 채우지 못한 자리표시 {left}")
 
     hub_js_cfg = {k: cfg[k] for k in cfg if k not in ("lead", "card_desc", "winter_note", "how_note")}
+    if cfg.get("route_map"):
+        hub_js_cfg["map"] = route_map(hub)
     return (head(cfg["title"], cfg.get("card_desc", cfg["lead"]), "../")
             + f'<link rel="stylesheet" href="{asset("hub.css", "../")}">\n'
             + f'<script src="{D3_URL}"></script>\n'
+            + (f'<script src="{TOPOJSON_URL}"></script>\n' if cfg.get("route_map") else '')
             + f'<script>window.DASH_SOURCES = {json.dumps(DATASETS)};\nwindow.HUB = {json.dumps(hub_js_cfg, ensure_ascii=False)};</script>\n'
             + f'<script src="{asset("dash-shim.js", "../")}"></script>\n</head>\n<body>\n<div id="dash-root">\n'
             + page

@@ -1061,6 +1061,7 @@ function draw() {
   if (current === 'supply') ensureDestCards();
   fillMarks();
   if (current === 'supply') { drawDest(); drawTime(); drawAirline(); drawScheduleTimeline(); drawIssues(); }
+  if (current === 'overview') drawRouteMap();
   if (current === 'week') drawWeek();
   if (current === 'origin') drawOrigin();
   if (current === 'days') drawWeekDay();
@@ -1070,6 +1071,102 @@ function draw() {
   if (current === 'seatmap') drawSeatMaps();
   if (current === 'glossary') drawGlossary();
 }
+
+// ── 취항지 지도 (hub.json `route_map: true`인 허브만, 2026-12-09 EJ) ──────────────────────
+// 개요 탭 핵심 지표 카드 바로 아래. 한국 출발 공항 → 취항지를 직선으로 잇고, 선 굵기·원 크기 = 주간 운항.
+// 데이터는 build.py가 HUB.map에 넣는다(공항 좌표·노선·주간 기간). 해안선은 assets/land-110m.json.
+const RMAP = HUB.map || null;
+let rmLand = null, rmLandP = null, rmKr = '';
+function rmCard() {
+  let card = document.getElementById('route-map-card');
+  if (card || !RMAP) return card;
+  const kpis = document.getElementById('overview-kpis'); if (!kpis) return null;
+  card = el('div', 'ab-card rm-card'); card.id = 'route-map-card';
+  card.append(el('h3', '', `취항지 지도 — 한국 출발 직항`));
+  const sub = el('p', 'ab-note', `공항 공식 시간표(${RMAP.label}) 한국 출발편을 한국 공항에서 취항지까지 직선으로 이었습니다. 선 굵기와 원 크기는 주간 운항 횟수입니다. 선이나 공항에 마우스를 올리면 횟수와 항공사가 보입니다.`);
+  const chips = el('div', 'rm-chips'); chips.id = 'rm-chips'; chips.setAttribute('role', 'group'); chips.setAttribute('aria-label', '한국 출발 공항');
+  const box = el('div', 'rm-box'); box.id = 'rm-box';
+  const legend = el('div', 'rm-legend');
+  const fl = HUB.focus_label || '중점'; const hasFocus = RMAP.dest.some((d) => d.focus); const hasZero = RMAP.dest.some((d) => !d.weekly);
+  [['rm-sw-kr', '한국 출발 공항'], ['rm-sw-dst', '취항지(크기 = 주간 운항)'], hasFocus && ['rm-sw-focus', fl.endsWith('공항') ? fl : `${fl} 공항`], hasZero && ['rm-sw-zero', '이번 주 직항 없음'], ['rm-sw-line', '노선(굵기 = 주간 운항)']]
+    .filter(Boolean).forEach(([c, t]) => { const s = el('span'); s.append(el('i', c), document.createTextNode(t)); legend.append(s); });
+  const note = el('p', 'ab-note rm-foot', '지도는 간소화한 해안선이며, 선은 실제 항로가 아니라 두 공항을 잇는 직선입니다.');
+  card.append(sub, chips, box, legend, note);
+  kpis.after(card);
+  const total = d3.sum(RMAP.routes, (r) => r.weekly);
+  const opts = [{ code: '', label: `전체 ${fmt(total)}회` }].concat(RMAP.kr
+    .map((k) => ({ code: k.code, label: `${k.name} 출발 ${fmt(d3.sum(RMAP.routes.filter((r) => r.kr === k.code), (r) => r.weekly))}회` }))
+    .filter((o) => !o.label.endsWith(' 0회')));
+  if (opts.length > 2) opts.forEach((o) => {
+    const b = el('button', '', o.label); b.type = 'button'; b.setAttribute('aria-pressed', o.code === rmKr ? 'true' : 'false');
+    b.addEventListener('click', () => { rmKr = o.code; chips.querySelectorAll('button').forEach((x, i) => x.setAttribute('aria-pressed', opts[i].code === rmKr ? 'true' : 'false')); drawRouteMap(); });
+    chips.append(b);
+  });
+  return card;
+}
+function drawRouteMap() {
+  if (!RMAP || current !== 'overview') return;
+  const card = rmCard(); if (!card) return;
+  if (!rmLand) {
+    if (!rmLandP) rmLandP = fetch(RMAP.land_url).then((r) => r.json()).then((t) => { rmLand = topojson.feature(t, t.objects.land); drawRouteMap(); }).catch(() => { rmLandP = null; });
+    return;
+  }
+  const box = document.getElementById('rm-box');
+  const W = box.clientWidth; if (!W) return;
+  const rem = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  const H = Math.round(Math.max(16 * rem, Math.min(W * 0.55, 30 * rem)));
+  const pad = 2.2 * rem;
+  const pts = RMAP.kr.map((k) => k.xy).concat(RMAP.dest.map((d) => d.xy));
+  const proj = d3.geoMercator().fitExtent([[pad, pad], [W - pad, H - pad]], { type: 'MultiPoint', coordinates: pts });
+  // 공항이 한 곳에 몰린 허브(홍콩·마카오 등)는 너무 확대되지 않게 축척 상한
+  const maxScale = W * 2.2; if (proj.scale() > maxScale) { const c = d3.geoCentroid({ type: 'MultiPoint', coordinates: pts }); proj.scale(maxScale).center(c).translate([W / 2, H / 2]).rotate([0, 0]); }
+  const path = d3.geoPath(proj);
+  const svg = d3.create('svg').attr('class', 'rm-svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `${R} 취항지 지도`);
+  svg.append('path').datum(rmLand).attr('class', 'rm-land').attr('d', path);
+  const maxW = d3.max(RMAP.routes, (r) => r.weekly) || 1;
+  const wS = d3.scaleSqrt().domain([0, maxW]).range([0.07 * rem, 0.45 * rem]);
+  const rS = d3.scaleSqrt().domain([0, d3.max(RMAP.dest, (d) => d.weekly) || 1]).range([0.2 * rem, 0.7 * rem]);
+  const KXY = Object.fromEntries(RMAP.kr.map((k) => [k.code, proj(k.xy)]));
+  const DXY = Object.fromEntries(RMAP.dest.map((d) => [d.code, proj(d.xy)]));
+  const KN = Object.fromEntries(RMAP.kr.map((k) => [k.code, k.name]));
+  const DN = Object.fromEntries(RMAP.dest.map((d) => [d.code, d.name]));
+  const wrap = box; let tip = box.querySelector('.ab-tip'); if (!tip) { tip = el('div', 'ab-tip'); tip.hidden = true; }
+  const ctx = { wrap, tip };
+  const off = () => { tip.hidden = true; };
+  const live = (r) => !rmKr || r.kr === rmKr;
+  svg.append('g').selectAll('line').data(RMAP.routes.slice().sort((a, b) => b.weekly - a.weekly)).join('line')
+    .attr('class', (r) => 'rm-route' + (live(r) ? '' : ' rm-dim'))
+    .attr('x1', (r) => KXY[r.kr][0]).attr('y1', (r) => KXY[r.kr][1]).attr('x2', (r) => DXY[r.dest][0]).attr('y2', (r) => DXY[r.dest][1])
+    .attr('stroke-width', (r) => wS(r.weekly))
+    .on('mousemove', (ev, r) => showTip(ctx, ev, `${KN[r.kr]} → ${DN[r.dest]}`, [`주 ${fmt(r.weekly)}회`, r.airlines.join('·')])).on('mouseleave', off);
+  const dW = (d) => rmKr ? d3.sum(RMAP.routes.filter((r) => r.dest === d.code && r.kr === rmKr), (r) => r.weekly) : d.weekly;
+  svg.append('g').selectAll('circle').data(RMAP.dest).join('circle')
+    .attr('class', (d) => 'rm-dst' + (d.weekly ? '' : ' rm-zero') + (d.focus ? ' rm-focus' : '') + (rmKr && d.weekly && !dW(d) ? ' rm-dim' : ''))
+    .attr('cx', (d) => DXY[d.code][0]).attr('cy', (d) => DXY[d.code][1]).attr('r', (d) => d.weekly ? rS(d.weekly) : 0.25 * rem)
+    .on('mousemove', (ev, d) => showTip(ctx, ev, `${d.name} ${d.code}`, [d.group && d.group !== R ? d.group : null, d.weekly ? `한국 출발 주 ${fmt(d.weekly)}회` : '이번 주 한국 직항 없음'].filter(Boolean))).on('mouseleave', off);
+  const krUsed = RMAP.kr.filter((k) => RMAP.routes.some((r) => r.kr === k.code));
+  const ks = 0.5 * rem;
+  svg.append('g').selectAll('rect').data(krUsed).join('rect').attr('class', 'rm-kr')
+    .attr('x', (k) => KXY[k.code][0] - ks / 2).attr('y', (k) => KXY[k.code][1] - ks / 2).attr('width', ks).attr('height', ks)
+    .on('mousemove', (ev, k) => showTip(ctx, ev, `${k.name} ${k.code}`, [`출발 주 ${fmt(d3.sum(RMAP.routes.filter((r) => r.kr === k.code), (r) => r.weekly))}회`])).on('mouseleave', off);
+  const fs = 0.68 * rem;
+  const lab = svg.append('g').attr('class', 'rm-labels').style('font-size', `${fs}px`);
+  lab.selectAll('text.rm-lk').data(krUsed).join('text').attr('class', 'rm-lbl rm-lk')
+    .attr('x', (k) => KXY[k.code][0] - 0.45 * rem).attr('y', (k) => KXY[k.code][1] + fs * 0.35).attr('text-anchor', 'end').text((k) => k.name);
+  lab.selectAll('text.rm-ld').data(RMAP.dest).join('text').attr('class', 'rm-lbl rm-ld')
+    .attr('x', (d) => DXY[d.code][0] + 0.5 * rem).attr('y', (d) => DXY[d.code][1] + fs * 0.35).text((d) => d.name);
+  box.replaceChildren(svg.node(), tip);
+  // 이름 겹침 정리: 한국 공항 → 중점 공항 → 운항 많은 순으로 두고, 앞의 이름과 겹치면 숨김
+  const pri = (n) => n.classList.contains('rm-lk') ? 3e9 : ((d) => (d.focus ? 1e9 : 0) + d.weekly)(d3.select(n).datum());
+  const placed = []; const hit = (a, b) => !(a.x + a.width < b.x || b.x + b.width < a.x || a.y + a.height < b.y || b.y + b.height < a.y);
+  lab.selectAll('text').nodes().sort((a, b) => pri(b) - pri(a)).forEach((n) => {
+    let bb = n.getBBox();
+    if (placed.some((p) => hit(p, bb)) && n.classList.contains('rm-lk')) { n.setAttribute('y', +n.getAttribute('y') - fs * 1.05); bb = n.getBBox(); }
+    if (placed.some((p) => hit(p, bb))) n.style.display = 'none'; else placed.push(bb);
+  });
+}
+window.addEventListener('resize', () => { if (RMAP) drawRouteMap(); });
+window.addEventListener('hub:fontsize', () => { if (RMAP) drawRouteMap(); });
 
 const START = window.DASH_START_HASH || location.hash.slice(1);
 const startTab = TABS.includes(START) ? START : TABS[0];

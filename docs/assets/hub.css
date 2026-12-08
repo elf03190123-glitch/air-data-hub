@@ -158,3 +158,31 @@
 .ab-og-day td { height: 2.6rem; }
 .ab-og-day th { white-space: nowrap; }
 #table-og-airline td:nth-child(4), #table-og-dest td:nth-child(3) { min-width: 12rem; }
+
+/* 취항지 지도 (route_map, 2026-12-09) — 개요 탭 핵심 지표 카드 아래 */
+.rm-card { margin-bottom: var(--cds-gap-md); }
+.rm-card h3 { margin: 0 0 var(--cds-gap-xs); }
+.rm-card .ab-note { margin: 0 0 var(--cds-gap-sm); }
+.rm-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: var(--cds-gap-sm); }
+.rm-chips button { font: inherit; font-size: 0.75rem; padding: 0.12rem 0.65rem; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
+.rm-chips button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.rm-box { position: relative; width: 100%; }
+.rm-svg { display: block; width: 100%; height: auto; border-radius: 6px; background: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); }
+.rm-land { fill: color-mix(in srgb, var(--color-fg) 11%, var(--color-panel)); stroke: color-mix(in srgb, var(--color-fg) 16%, var(--color-panel)); stroke-width: 0.5; }
+.rm-route { fill: none; stroke: var(--chart-1); stroke-linecap: round; opacity: 0.55; }
+.rm-route:hover { opacity: 0.95; }
+.rm-dim { opacity: 0.07 !important; }
+.rm-kr { fill: var(--color-fg); }
+.rm-dst { fill: var(--chart-1); stroke: var(--color-panel); stroke-width: 1; }
+.rm-dst.rm-zero { fill: var(--color-panel); stroke: var(--color-fg-muted); stroke-dasharray: 2 1.5; }
+.rm-dst.rm-focus { stroke: var(--color-fg); stroke-width: 1.6; }
+.rm-lbl { fill: var(--color-fg); paint-order: stroke; stroke: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.rm-lk { font-weight: 700; }
+.rm-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; font-size: 0.72rem; color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); align-items: center; }
+.rm-legend i { display: inline-block; vertical-align: middle; margin-right: 0.3rem; }
+.rm-sw-kr { width: 0.5rem; height: 0.5rem; background: var(--color-fg); }
+.rm-sw-dst { width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--chart-1); }
+.rm-sw-focus { width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--chart-1); box-shadow: 0 0 0 1.5px var(--color-fg); }
+.rm-sw-zero { width: 0.65rem; height: 0.65rem; border-radius: 50%; border: 1px dashed var(--color-fg-muted); }
+.rm-sw-line { width: 1.5rem; height: 0.18rem; background: var(--chart-1); opacity: 0.6; }
+.rm-card .rm-foot { margin: var(--cds-gap-xs) 0 0; font-size: 0.72rem; }
