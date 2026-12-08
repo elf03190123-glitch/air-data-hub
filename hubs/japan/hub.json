@@ -400,5 +400,8 @@
  "nav_name": "일본",
  "rank_countries": [
   "일본"
- ]
+ ],
+ "air_countries": {
+  "일본": null
+ }
 }

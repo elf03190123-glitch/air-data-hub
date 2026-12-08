@@ -121,5 +121,8 @@
  "nav_name": "싱가포르",
  "rank_countries": [
   "싱가포르"
- ]
+ ],
+ "air_countries": {
+  "싱가포르": null
+ }
 }

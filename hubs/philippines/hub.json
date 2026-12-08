@@ -181,5 +181,8 @@
  "nav_name": "필리핀",
  "rank_countries": [
   "필리핀"
- ]
+ ],
+ "air_countries": {
+  "필리핀": null
+ }
 }

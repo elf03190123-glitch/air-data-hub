@@ -208,5 +208,8 @@
  "nav_name": "베트남",
  "rank_countries": [
   "베트남"
- ]
+ ],
+ "air_countries": {
+  "베트남": null
+ }
 }

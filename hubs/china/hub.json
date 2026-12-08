@@ -509,5 +509,8 @@
  "nav_name": "중국",
  "rank_countries": [
   "중국"
- ]
+ ],
+ "air_countries": {
+  "중국": null
+ }
 }

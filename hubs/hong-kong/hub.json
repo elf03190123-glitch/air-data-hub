@@ -121,5 +121,8 @@
  "nav_name": "홍콩",
  "rank_countries": [
   "홍콩"
- ]
+ ],
+ "air_countries": {
+  "홍콩": null
+ }
 }

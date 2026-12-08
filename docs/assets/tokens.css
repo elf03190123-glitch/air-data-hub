@@ -142,6 +142,12 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
 .hub-index + .site-foot { max-width: 52rem; margin-inline: auto; }
 .hub-index .ab-title { font-family: var(--font-anthropic-sans); font-weight: 600; font-size: 1.5rem; letter-spacing: -0.01em; margin: 0 0 0.4rem; }
 .hub-index .ab-lead { color: var(--color-fg-muted); font-size: 0.85rem; margin: 0 0 1rem; line-height: 1.55; }
+.rk-switch { display: flex; flex-wrap: wrap; gap: 0; margin: 0 0 0.75rem; border: 1px solid var(--color-border-line); border-radius: 999px; width: fit-content; max-width: 100%; overflow: hidden; background: var(--color-panel); }
+.rk-switch a { font-size: 0.78rem; padding: 0.3rem 0.9rem; color: var(--color-fg-muted); text-decoration: none; white-space: nowrap; }
+.rk-switch a + a { border-left: 1px solid var(--color-border-line); }
+.rk-switch a small { font-size: 0.66rem; opacity: 0.8; margin-left: 0.15rem; }
+.rk-switch a:hover { color: var(--color-fg); }
+.rk-switch a[aria-current="page"] { background: var(--color-fg); color: var(--color-bg); font-weight: 600; }
 .rk-box { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 1rem 1rem 0.75rem; margin-bottom: 0.75rem; }
 .rk-box h2 { font-size: 0.95rem; font-weight: 600; margin: 0 0 0.2rem; }
 .rk-sub { color: var(--color-fg-muted); font-size: 0.76rem; margin: 0 0 0.65rem; line-height: 1.5; }
@@ -182,6 +188,9 @@ a.rk-chip:hover { background: color-mix(in srgb, var(--chart-1) 22%, transparent
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 40rem) {
   .rk-box { padding: var(--cds-pad-md); }
+  .rk-switch a { padding: 0.3rem 0.6rem; }
+  .rk-switch a small { display: none; }
+  .rk-chip { white-space: normal; }
   .rk-bar { display: none; }
   .rk-v { width: auto; }
   .rk-wk { display: block; margin: 0.15rem 0 0; }
