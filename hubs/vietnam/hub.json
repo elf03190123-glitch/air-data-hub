@@ -211,5 +211,6 @@
  ],
  "air_countries": {
   "베트남": null
- }
+ },
+ "route_map": true
 }

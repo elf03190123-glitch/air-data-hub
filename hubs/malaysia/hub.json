@@ -148,5 +148,6 @@
  ],
  "air_countries": {
   "말레이시아": null
- }
+ },
+ "route_map": true
 }

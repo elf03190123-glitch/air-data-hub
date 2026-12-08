@@ -196,5 +196,6 @@
  ],
  "air_countries": {
   "대만": null
- }
+ },
+ "route_map": true
 }

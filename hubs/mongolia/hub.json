@@ -112,5 +112,6 @@
  ],
  "air_countries": {
   "몽골": null
- }
+ },
+ "route_map": true
 }

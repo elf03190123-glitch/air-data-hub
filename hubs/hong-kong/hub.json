@@ -124,5 +124,6 @@
  ],
  "air_countries": {
   "홍콩": null
- }
+ },
+ "route_map": true
 }

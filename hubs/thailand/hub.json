@@ -168,5 +168,6 @@
  ],
  "air_countries": {
   "태국": null
- }
+ },
+ "route_map": true
 }

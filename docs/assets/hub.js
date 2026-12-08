@@ -1117,9 +1117,13 @@ function drawRouteMap() {
   const H = Math.round(Math.max(16 * rem, Math.min(W * 0.55, 30 * rem)));
   const pad = 2.2 * rem;
   const pts = RMAP.kr.map((k) => k.xy).concat(RMAP.dest.map((d) => d.xy));
-  const proj = d3.geoMercator().fitExtent([[pad, pad], [W - pad, H - pad]], { type: 'MultiPoint', coordinates: pts });
+  // 경도 180°를 넘나드는 허브(미주 등)는 한국 쪽에서 동쪽으로 이어지게 경도를 펴고, 그 가운데를 지도 중심으로
+  const lons = pts.map((p) => p[0]); const span = d3.max(lons) - d3.min(lons);
+  const ulon = (x) => (span > 180 && x < 0 ? x + 360 : x);
+  const cLon = (d3.min(pts, (p) => ulon(p[0])) + d3.max(pts, (p) => ulon(p[0]))) / 2;
+  const proj = d3.geoMercator().rotate([-cLon, 0]).fitExtent([[pad, pad], [W - pad, H - pad]], { type: 'MultiPoint', coordinates: pts });
   // 공항이 한 곳에 몰린 허브(홍콩·마카오 등)는 너무 확대되지 않게 축척 상한
-  const maxScale = W * 2.2; if (proj.scale() > maxScale) { const c = d3.geoCentroid({ type: 'MultiPoint', coordinates: pts }); proj.scale(maxScale).center(c).translate([W / 2, H / 2]).rotate([0, 0]); }
+  const maxScale = W * 2.2; if (proj.scale() > maxScale) { const c = d3.geoCentroid({ type: 'MultiPoint', coordinates: pts }); proj.rotate([-c[0], 0]).scale(maxScale).center([0, c[1]]).translate([W / 2, H / 2]); }
   const path = d3.geoPath(proj);
   const svg = d3.create('svg').attr('class', 'rm-svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `${R} 취항지 지도`);
   svg.append('path').datum(rmLand).attr('class', 'rm-land').attr('d', path);
@@ -1157,7 +1161,7 @@ function drawRouteMap() {
     .attr('x', (d) => DXY[d.code][0] + 0.5 * rem).attr('y', (d) => DXY[d.code][1] + fs * 0.35).text((d) => d.name);
   box.replaceChildren(svg.node(), tip);
   // 이름 겹침 정리: 한국 공항 → 중점 공항 → 운항 많은 순으로 두고, 앞의 이름과 겹치면 숨김
-  const pri = (n) => n.classList.contains('rm-lk') ? 3e9 : ((d) => (d.focus ? 1e9 : 0) + d.weekly)(d3.select(n).datum());
+  const pri = (n) => n.classList.contains('rm-lk') ? 3e9 : ((d) => (d.weekly ? (d.focus ? 1e9 : 0) + d.weekly : -1))(d3.select(n).datum());
   const placed = []; const hit = (a, b) => !(a.x + a.width < b.x || b.x + b.width < a.x || a.y + a.height < b.y || b.y + b.height < a.y);
   lab.selectAll('text').nodes().sort((a, b) => pri(b) - pri(a)).forEach((n) => {
     let bb = n.getBBox();

@@ -124,5 +124,6 @@
  ],
  "air_countries": {
   "싱가포르": null
- }
+ },
+ "route_map": true
 }

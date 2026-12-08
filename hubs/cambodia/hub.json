@@ -114,5 +114,6 @@
  ],
  "air_countries": {
   "캄보디아": null
- }
+ },
+ "route_map": true
 }

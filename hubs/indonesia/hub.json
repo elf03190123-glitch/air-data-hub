@@ -164,5 +164,6 @@
  ],
  "air_countries": {
   "인도네시아": null
- }
+ },
+ "route_map": true
 }

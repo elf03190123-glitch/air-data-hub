@@ -403,5 +403,6 @@
  ],
  "air_countries": {
   "일본": null
- }
+ },
+ "route_map": true
 }

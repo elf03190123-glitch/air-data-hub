@@ -184,5 +184,6 @@
  ],
  "air_countries": {
   "필리핀": null
- }
+ },
+ "route_map": true
 }
