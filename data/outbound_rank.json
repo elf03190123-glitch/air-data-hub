@@ -1,0 +1,220 @@
+{
+ "meta": {
+  "source": "한국관광공사 데이터랩 「국민 해외관광객 주요 목적지별 통계」",
+  "source_url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/List.do?cbIdx=1127",
+  "basis": "목적지 국가 입국 통계 기준 한국인 방문객 수 (전체 = 법무부 국민 출국자)",
+  "data_as_of": "2026-10",
+  "period_start": "2026-01",
+  "period_end": "2026-08",
+  "period_label": "2026년 1~8월",
+  "countries_in_source": 41,
+  "data_url": "https://elf03190123-glitch.github.io/market-data/data/korea-outbound.json"
+ },
+ "top": [
+  {
+   "country": "일본",
+   "region": "아시아",
+   "visitors": 7420348,
+   "prev": 6123081,
+   "rank": 1,
+   "yoy": 21.2
+  },
+  {
+   "country": "베트남",
+   "region": "아시아",
+   "visitors": 2759265,
+   "prev": 2909210,
+   "rank": 2,
+   "yoy": -5.2
+  },
+  {
+   "country": "미국",
+   "region": "아메리카",
+   "visitors": 851625,
+   "prev": 1051922,
+   "rank": 3,
+   "yoy": -19.0
+  },
+  {
+   "country": "태국",
+   "region": "아시아",
+   "visitors": 769930,
+   "prev": 1036361,
+   "rank": 4,
+   "yoy": -25.7
+  },
+  {
+   "country": "필리핀",
+   "region": "아시아",
+   "visitors": 744134,
+   "prev": 951749,
+   "rank": 5,
+   "yoy": -21.8
+  },
+  {
+   "country": "대만",
+   "region": "아시아",
+   "visitors": 628158,
+   "prev": 643598,
+   "rank": 6,
+   "yoy": -2.4
+  },
+  {
+   "country": "홍콩",
+   "region": "아시아",
+   "visitors": 548541,
+   "prev": 632770,
+   "rank": 7,
+   "yoy": -13.3
+  },
+  {
+   "country": "싱가포르",
+   "region": "아시아",
+   "visitors": 365027,
+   "prev": 422694,
+   "rank": 8,
+   "yoy": -13.6
+  },
+  {
+   "country": "마카오",
+   "region": "아시아",
+   "visitors": 342527,
+   "prev": 349616,
+   "rank": 9,
+   "yoy": -2.0
+  },
+  {
+   "country": "인도네시아",
+   "region": "아시아",
+   "visitors": 317278,
+   "prev": 331488,
+   "rank": 10,
+   "yoy": -4.3
+  },
+  {
+   "country": "말레이시아",
+   "region": "아시아",
+   "visitors": 268705,
+   "prev": 326996,
+   "rank": 11,
+   "yoy": -17.8
+  },
+  {
+   "country": "호주",
+   "region": "오세아니아",
+   "visitors": 244520,
+   "prev": 245750,
+   "rank": 12,
+   "yoy": -0.5
+  },
+  {
+   "country": "괌(미국령)",
+   "region": "오세아니아",
+   "visitors": 154324,
+   "prev": 232020,
+   "rank": 13,
+   "yoy": -33.5
+  },
+  {
+   "country": "몽골",
+   "region": "아시아",
+   "visitors": 138294,
+   "prev": 142431,
+   "rank": 14,
+   "yoy": -2.9
+  },
+  {
+   "country": "캐나다",
+   "region": "아메리카",
+   "visitors": 137446,
+   "prev": 122024,
+   "rank": 15,
+   "yoy": 12.6
+  },
+  {
+   "country": "독일",
+   "region": "유럽",
+   "visitors": 132297,
+   "prev": 149690,
+   "rank": 16,
+   "yoy": -11.6
+  },
+  {
+   "country": "오스트리아",
+   "region": "유럽",
+   "visitors": 130895,
+   "prev": 145186,
+   "rank": 17,
+   "yoy": -9.8
+  },
+  {
+   "country": "튀르키예",
+   "region": "아시아",
+   "visitors": 117192,
+   "prev": 142508,
+   "rank": 18,
+   "yoy": -17.8
+  },
+  {
+   "country": "멕시코",
+   "region": "아메리카",
+   "visitors": 70225,
+   "prev": 72203,
+   "rank": 19,
+   "yoy": -2.7
+  },
+  {
+   "country": "캄보디아",
+   "region": "아시아",
+   "visitors": 55647,
+   "prev": 119498,
+   "rank": 20,
+   "yoy": -53.4
+  }
+ ],
+ "all_ranks": {
+  "일본": 1,
+  "베트남": 2,
+  "미국": 3,
+  "태국": 4,
+  "필리핀": 5,
+  "대만": 6,
+  "홍콩": 7,
+  "싱가포르": 8,
+  "마카오": 9,
+  "인도네시아": 10,
+  "말레이시아": 11,
+  "호주": 12,
+  "괌(미국령)": 13,
+  "몽골": 14,
+  "캐나다": 15,
+  "독일": 16,
+  "오스트리아": 17,
+  "튀르키예": 18,
+  "멕시코": 19,
+  "캄보디아": 20,
+  "뉴질랜드": 21,
+  "북마리아나(사이판)": 22,
+  "슬로베니아": 23,
+  "몰디브": 24,
+  "네팔": 25,
+  "핀란드": 26,
+  "도미니카공화국": 27,
+  "남아프리카공화국": 28,
+  "스리랑카": 29,
+  "보스니아": 30,
+  "모리셔스": 31,
+  "코스타리카": 32,
+  "피지": 33,
+  "에스와티니": 34,
+  "팔라우": 35,
+  "자메이카": 36,
+  "세르비아": 37
+ },
+ "excluded": [
+  "북마케도니아",
+  "세이쉘",
+  "스페인",
+  "짐바브웨"
+ ]
+}

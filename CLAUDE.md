@@ -37,6 +37,8 @@
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
 | `scripts/make_flights.py` | schedule_week + aircraft.json → flights.json | 직접 |
+| `scripts/outbound_rank.py` | 메인 페이지 목적지 순위 계산(시장 통계 사이트의 한국인 아웃바운드 JSON → `data/outbound_rank.json`) | 직접 |
+| `data/outbound_rank.json` | 메인 순위 데이터(기간·상위 20·전체 순위·뺀 나라) | **`outbound_rank.py`로만** |
 | `docs/` | 빌드 결과(배포됨) | **직접 고치지 않음** |
 
 ### hub.json 주요 키
@@ -53,12 +55,14 @@
 | `detail_hide_cols` | 항공편 상세에서 숨길 열(공식 시간표에 없는 `ph_arr`·`duration`) |
 | `pair_plus1` | 귀국편 짝을 편명+1로 먼저 찾는 항공사(필리핀항공 `PR`). 나머지는 편명−1 우선 |
 | `basis_label` | 기종 근거 이름(`원문` 또는 `조사`) |
+| `nav_name`, `rank_countries` | 메인 순위표에서 쓰는 허브 짧은 이름(예: 미주)과 이 허브가 맡는 나라 이름(관광공사 통계 표기와 같게, 예: `괌(미국령)`). 여러 나라 허브는 `dest.group`이 나라 이름이어야 나라별 직항 횟수가 나온다 |
 | `collect.kac` | 수집 때 같이 조회할 지방공항. `collect.airline_names`는 공항 사이트 표기를 바꿀 이름(인천·한국공항공사 표기가 서로 다를 때 맞춤), `collect.airline_code_names`는 이름이 비어 올 때 편명 코드로 채울 이름, `collect.place_names`는 허브 밖 공항(경유편이 이어지는 곳)의 한글 이름. `collect.season_note`는 주간 탭 설명 문구 |
 
 ## 실행
 ```bash
 python -I scripts/collect_week.py <slug>            # 오늘(KST)부터 7일. --start YYYY-MM-DD, --dry-run
 python -I scripts/make_flights.py <slug>           # aircraft.json 이 있는 허브: 기종표 다시 만들기 (수집 뒤 매번)
+python -I scripts/outbound_rank.py --check|--update  # 메인 순위 (--src <로컬 korea-outbound.json>)
 python -I scripts/build.py                          # docs/ 다시 만들기 + 금지 문자열 검사
 python -I -m http.server 8766 --directory docs      # 로컬 확인
 git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
@@ -153,4 +157,10 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 스쿠트항공 TR873/872(인천–타이베이–싱가포르)는 인천 시간표에 인천–싱가포르편으로 올라와, 기착지가 허브 공항이 아닐 때 세는 기존 규칙대로 이 허브에 센다(비고 '경유: 타이베이(타오위안)'). 같은 편의 인천–타이베이 구간은 대만 허브에서 센다.
   - `collect_week.py`: 비고의 경유지를 공항 코드 대신 `collect.place_names`의 한글 이름으로 적는다(없으면 코드).
   - 대한항공 777-300ER은 싱가포르에서 버전이 둘 쓰인다: KE645 코스모 스위트 2.0(277석), KE643 프리미엄석 개조기(328석, 라벨 `B777-300ER (프리미엄석)`).
+- 2026-12-09 사용자 결정: **메인 페이지를 카드 목록에서 '한국인 해외여행 목적지 순위' 표로 바꿨다.** 이 순위가 허브를 고르는 기준이다.
+  - 표: 순위·목적지·방문객(누적)·전년 대비·허브 링크와 이번 주 한국 출발 직항 횟수(여러 나라 허브는 그 나라 공항만). '전체·허브 있음·허브 없음' 걸러 보기. 상위 20에 든 나라가 없는 허브(중국·중앙아시아·중동·서남아시아)는 아래 '순위 밖 · 통계에 없는 나라의 허브'에 링크로 둔다.
+  - 출처: 관광공사 「국민 해외관광객 주요 목적지별 통계」(시장 통계 사이트 `market-data/data/korea-outbound.json`). 41개국만 있어 중국·프랑스·이탈리아·영국 등은 순위에 없다(페이지에 적음).
+  - **기간 규칙(EJ)**: 대부분 나라 통계가 두 달 늦게 채워지므로, 자료 최신월에서 두 달 전까지 그해 1월부터 누적한다. 2026-12 현재 자료 10월까지 → 1~8월. 다음 달 11월 자료가 쌓이면 1~9월로, 매달 한 달씩 늘리고 제목의 기간만 바뀐다. 기간 안에 값이 빠진 나라는 순위에서 빼고 주석에 적는다.
+  - 갱신: 시장 통계 월간 자동화가 아웃바운드를 갱신할 때 `outbound_rank.py --update` → `build.py` → 푸시까지 한다(`projects/market-data/automations/market-data-monthly.md` 2-1). 직항 횟수는 허브를 다시 빌드할 때 바뀐다.
+  - 좁은 화면(≤40rem)에서는 막대를 숨기고 전년 대비를 방문객 아래로 옮긴다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

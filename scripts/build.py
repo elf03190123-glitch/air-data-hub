@@ -147,23 +147,109 @@ def render_hub(hub: dict) -> str:
             + '<script src="../assets/hub.js"></script>\n</body>\n</html>\n')
 
 
+RANK_FILE = ROOT / "data" / "outbound_rank.json"
+
+
+def hub_weekly(h: dict, country: str | None = None) -> int:
+    """한국 출발 주간 직항. 여러 나라 허브에서 country를 주면 그 나라(dest.group) 공항만 센다."""
+    c = h["cfg"]
+    multi = len(c.get("rank_countries", [])) > 1
+    codes = {d["code"] for d in c["dest"] if country is None or not multi or d.get("group") == country}
+    return sum(int(r.get("weekly") or 0) for r in h["data"]["schedule_week"] if r.get("dir") == "OUT" and r.get("ph_code") in codes)
+
+
 def render_index(hubs: list[dict]) -> str:
-    cards = []
+    """메인 페이지: 한국인 해외여행 목적지 순위(data/outbound_rank.json)가 곧 허브 목록 (2026-12-09 EJ)."""
+    rank = json.loads(RANK_FILE.read_text(encoding="utf-8"))
+    rm = rank["meta"]
+    by_country = {cn: h for h in hubs for cn in h["cfg"].get("rank_countries", [])}
+    top = rank["top"]
+    mx = max(r["visitors"] for r in top)
+    rows, linked = [], set()
+    for r in top:
+        h = by_country.get(r["country"])
+        y = r.get("yoy")
+        ytxt = "—" if y is None else f"{y:+.1f}%"
+        ycls = "" if y is None else (" up" if y >= 0 else " dn")
+        bar = f'<span class="rk-bar"><i style="width:{r["visitors"] / mx * 100:.1f}%"></i></span>'
+        if h:
+            c = h["cfg"]
+            linked.add(c["slug"])
+            href = esc(c["slug"]) + "/"
+            name = f'<a href="{href}">{esc(r["country"])}</a>'
+            hubc = (f'<a class="rk-chip" href="{href}">{esc(c.get("nav_name", c["R"]))} 허브 <span aria-hidden="true">›</span></a>'
+                    f'<span class="rk-wk">한국 출발 주 {hub_weekly(h, r["country"]):,}회</span>')
+        else:
+            name = esc(r["country"])
+            hubc = '<span class="rk-chip off">허브 없음</span>'
+        rows.append(f'      <tr class="{"has" if h else "no"}"><td class="rk-n">{r["rank"]}</td><td class="rk-c">{name}</td>'
+                    f'<td class="rk-v">{bar}<span class="rk-num">{r["visitors"]:,}</span><span class="rk-y2{ycls}">{ytxt}</span></td>'
+                    f'<td class="rk-y{ycls}">{ytxt}</td><td class="rk-h">{hubc}</td></tr>')
+    n_has = sum(1 for r in top if r["country"] in by_country)
+
+    others = []
     for h in hubs:
         c = h["cfg"]
-        out = sum(int(r.get("weekly") or 0) for r in h["data"]["schedule_week"] if r.get("dir") == "OUT")
-        cards.append(f'''    <a class="hub-card" href="{esc(c["slug"])}/">
-      <span class="hub-card-t">{esc(c.get("card_title", c["title"]))}</span>
-      <span class="hub-card-d">{esc(c.get("card_desc", ""))}</span>
-      <span class="hub-card-m">한국 출발 주 {out}회 · {esc(week_basis(h))}</span>
-    </a>''')
-    return (head("항공 데이터 허브", "나라별 한국 직항 운항·기종·좌석 데이터", "")
-            + '</head>\n<body>\n<div id="dash-root">\n<main class="hub-index">\n'
-            + f'  <div class="ab-topbar">{FS_PILL}</div>\n'
-            + '  <h1 class="ab-title">항공 데이터 허브</h1>\n'
-            + '  <p class="ab-lead">관심 나라별로 한국과 오가는 직항의 주간 운항 스케줄, 항공편 상세, 기종별 좌석, 신규·예정 노선을 같은 형식으로 정리합니다.</p>\n'
-            + '  <div class="hub-list">\n' + "\n".join(cards) + '\n  </div>\n</main>\n'
-            + '<footer class="site-foot">\n  <span>Prepared by EJ</span>\n  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>\n</footer>\n</div>\n</body>\n</html>\n')
+        if c["slug"] in linked:
+            continue
+        ranks = sorted(((cn, rank["all_ranks"][cn]) for cn in c.get("rank_countries", []) if cn in rank["all_ranks"]), key=lambda x: x[1])
+        why = "·".join(f"{cn} {k}위" for cn, k in ranks) if ranks else "목적지 통계 없음"
+        others.append(f'    <a class="rk-other" href="{esc(c["slug"])}/">{esc(c.get("nav_name", c["R"]))} 허브 <span aria-hidden="true">›</span>'
+                      f'<small>{esc(why)} · 한국 출발 주 {hub_weekly(h):,}회</small></a>')
+
+    period = rm["period_label"]
+    months_only = period.split(" ")[-1]
+    as_of = rm["data_as_of"]
+    excl = rank.get("excluded", [])
+    excl_txt = f" 기간 중 값이 빠진 나라({'·'.join(excl)})는 순위에서 뺐습니다." if excl else ""
+    note = (f'출처: <a href="{esc(rm["source_url"])}">{esc(rm["source"])}</a>(목적지 국가 입국 통계 기준, {rm["countries_in_source"]}개국, '
+            f'{as_of[:4]}년 {int(as_of[5:])}월 자료까지 공개). 대부분 나라의 통계가 두 달 늦게 채워져, 공개된 최신 달보다 두 달 앞까지만 셉니다. '
+            f'중국·프랑스·이탈리아·영국 등은 이 통계에 없어 순위에 들지 않습니다.{esc(excl_txt)} '
+            f'전년 대비는 전년 같은 기간과 비교합니다. 한국 출발 직항 횟수는 각 허브의 이번 주 공항 공식 시간표 값입니다.')
+    script = ("<script>document.querySelectorAll('.rk-filter button').forEach(function(b){b.addEventListener('click',function(){"
+              "document.querySelectorAll('.rk-filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});"
+              "document.getElementById('rk-table').dataset.f=b.dataset.f;});});</script>")
+
+    parts = [
+        head("항공 데이터 허브", "한국인 해외여행 목적지 순위와 나라별 한국 직항 운항·기종·좌석 데이터", ""),
+        "</head>",
+        "<body>",
+        '<div id="dash-root">',
+        '<main class="hub-index">',
+        f'  <div class="ab-topbar">{FS_PILL}</div>',
+        '  <h1 class="ab-title">항공 데이터 허브</h1>',
+        '  <p class="ab-lead">한국인이 많이 가는 나라부터, 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.</p>',
+        '  <section class="rk-box" aria-labelledby="rk-title">',
+        f'    <h2 id="rk-title">한국인 해외여행 목적지 순위 · {esc(period)} 누적</h2>',
+        '    <p class="rk-sub">이 순위가 허브를 고르는 기준입니다. 나라 이름이나 허브 표시를 누르면 그 허브로 갑니다.</p>',
+        '    <div class="rk-filter" role="group" aria-label="보기">'
+        f'<button type="button" data-f="all" aria-pressed="true">전체 {len(top)}</button>'
+        f'<button type="button" data-f="has" aria-pressed="false">허브 있음 {n_has}</button>'
+        f'<button type="button" data-f="no" aria-pressed="false">허브 없음 {len(top) - n_has}</button></div>',
+        '    <div class="rk-wrap"><table id="rk-table" data-f="all">',
+        f'      <thead><tr><th class="rk-n"><span class="sr">순위</span></th><th>목적지</th><th>방문객({esc(months_only)})</th>'
+        '<th class="rk-y">전년 대비</th><th>항공 데이터 허브</th></tr></thead>',
+        "      <tbody>",
+        *rows,
+        "      </tbody>",
+        "    </table></div>",
+        f'    <p class="rk-note">{note}</p>',
+        "  </section>",
+    ]
+    if others:
+        parts += ['  <section class="rk-box"><h2>순위 밖 · 통계에 없는 나라의 허브</h2>', '  <div class="rk-others">', *others, "  </div></section>"]
+    parts += [
+        "</main>",
+        '<footer class="site-foot">',
+        "  <span>Prepared by EJ</span>",
+        "  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>",
+        "</footer>",
+        "</div>",
+        script,
+        "</body>",
+        "</html>",
+    ]
+    return "\n".join(parts) + "\n"
 
 
 def main() -> None:
