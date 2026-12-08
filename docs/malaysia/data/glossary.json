@@ -1,0 +1,122 @@
+[
+ {
+  "code": "MH",
+  "category": "항공사",
+  "meaning": "말레이시아항공"
+ },
+ {
+  "code": "OD",
+  "category": "항공사",
+  "meaning": "바틱에어 말레이시아"
+ },
+ {
+  "code": "AK",
+  "category": "항공사",
+  "meaning": "에어아시아 (인천~쿠알라룸푸르는 에어아시아엑스 기체로 운항)"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공 (2026-12-17 아시아나 통합)"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "BX",
+  "category": "항공사",
+  "meaning": "에어부산"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (공동운항)"
+ },
+ {
+  "code": "QR",
+  "category": "항공사",
+  "meaning": "카타르항공 (공동운항)"
+ },
+ {
+  "code": "UL",
+  "category": "항공사",
+  "meaning": "스리랑카항공 (공동운항)"
+ },
+ {
+  "code": "WY",
+  "category": "항공사",
+  "meaning": "오만항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "KUL",
+  "category": "공항",
+  "meaning": "쿠알라룸푸르국제공항 (수도권 관문)"
+ },
+ {
+  "code": "BKI",
+  "category": "공항",
+  "meaning": "코타키나발루국제공항 (보르네오 사바주)"
+ },
+ {
+  "code": "321",
+  "category": "기종",
+  "meaning": "A321-200"
+ },
+ {
+  "code": "32N",
+  "category": "기종",
+  "meaning": "A320neo"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "332",
+  "category": "기종",
+  "meaning": "A330-200"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]

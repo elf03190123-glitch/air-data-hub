@@ -1,0 +1,47 @@
+{
+ "MH039": {
+  "aircraft": "A330-200",
+  "note": "일부 날 A330-300(10·11일 배정), 간혹 737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/mh39"
+ },
+ "OD821": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/od821"
+ },
+ "AK621": {
+  "aircraft": "A321neo",
+  "note": "에어아시아엑스(D7) 소속 A321LR(9M-XVE)이 AK 편명으로 운항. 2026-10-25부터 A330-300 대신 투입",
+  "src": "https://www.flightradar24.com/data/flights/ak621"
+ },
+ "MH067": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/mh67"
+ },
+ "KE427": {
+  "aircraft": "A330-300 (프레스티지 스위트 272석)",
+  "note": "",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "MH085": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/mh85"
+ },
+ "AK1624": {
+  "aircraft": "A320neo",
+  "note": "일부 날 A320-200(180석)",
+  "src": "https://www.flightradar24.com/data/flights/ak1624"
+ },
+ "7C2605": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c2605"
+ },
+ "BX673": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/bx673"
+ }
+}
