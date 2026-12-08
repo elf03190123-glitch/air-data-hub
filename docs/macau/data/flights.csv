@@ -1,0 +1,7 @@
+﻿id,dest,dest_code,origin,origin_code,airline,flight,days,weekly,dep,arr,duration,aircraft,valid,dep_terminal,arr_terminal,note
+TW641,마카오,MFM,인천,ICN,트리니티항공,TW641,매일,7,06:50,,,B737-800,12/9~12/15 확인,ICN T1,,
+NX825,마카오,MFM,인천,ICN,에어마카오,NX825,월·화·수·금·토·일,6,08:30,,,A321-200,12/9~12/15 확인,ICN T1,,A320-200·A321neo와 번갈아 운항(12월 초 운항 기록상 세 기종이 비슷한 비율)
+KE2015,마카오,MFM,인천,ICN,대한항공,KE2015,매일,7,10:40,,,A321neo,12/9~12/15 확인,ICN T2,,
+7C6001,마카오,MFM,인천,ICN,제주항공,7C6001,매일,7,11:00,,,B737-800,12/9~12/15 확인,ICN T1,,
+NX821,마카오,MFM,인천,ICN,에어마카오,NX821,화·수·목·일,4,14:05,,,A320-200,12/9~12/15 확인,ICN T1,,일부 날 A321-200·A321neo·A320neo
+TW649,마카오,MFM,제주,CJU,트리니티항공,TW649,매일,7,16:35,,,B737-800,12/9~12/15 확인,CJU,,

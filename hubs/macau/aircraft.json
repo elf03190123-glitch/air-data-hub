@@ -1,0 +1,32 @@
+{
+ "TW641": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/tw641"
+ },
+ "NX825": {
+  "aircraft": "A321-200",
+  "note": "A320-200·A321neo와 번갈아 운항(12월 초 운항 기록상 세 기종이 비슷한 비율)",
+  "src": "https://www.flightradar24.com/data/flights/nx825"
+ },
+ "KE2015": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ke2015"
+ },
+ "7C6001": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c6001"
+ },
+ "NX821": {
+  "aircraft": "A320-200",
+  "note": "일부 날 A321-200·A321neo·A320neo",
+  "src": "https://www.flightradar24.com/data/flights/nx821"
+ },
+ "TW649": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/tw649"
+ }
+}
