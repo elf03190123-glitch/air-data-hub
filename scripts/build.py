@@ -143,7 +143,7 @@ def render_hub(hub: dict) -> str:
             + f'<script>window.DASH_SOURCES = {json.dumps(DATASETS)};\nwindow.HUB = {json.dumps(hub_js_cfg, ensure_ascii=False)};</script>\n'
             + '<script src="../assets/dash-shim.js"></script>\n</head>\n<body>\n<div id="dash-root">\n'
             + page
-            + f'<footer class="site-foot">\n  <span>EJ</span>\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
+            + f'<footer class="site-foot">\n  <span>Prepared by EJ</span>\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
             + '<script src="../assets/hub.js"></script>\n</body>\n</html>\n')
 
 
@@ -163,7 +163,7 @@ def render_index(hubs: list[dict]) -> str:
             + '  <h1 class="ab-title">항공 데이터 허브</h1>\n'
             + '  <p class="ab-lead">관심 나라별로 한국과 오가는 직항의 주간 운항 스케줄, 항공편 상세, 기종별 좌석, 신규·예정 노선을 같은 형식으로 정리합니다.</p>\n'
             + '  <div class="hub-list">\n' + "\n".join(cards) + '\n  </div>\n</main>\n'
-            + '<footer class="site-foot">\n  <span>EJ</span>\n  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>\n</footer>\n</div>\n</body>\n</html>\n')
+            + '<footer class="site-foot">\n  <span>Prepared by EJ</span>\n  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>\n</footer>\n</div>\n</body>\n</html>\n')
 
 
 def main() -> None:
