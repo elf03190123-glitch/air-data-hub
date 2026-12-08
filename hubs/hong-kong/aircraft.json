@@ -1,0 +1,147 @@
+{
+ "CX427": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-CX427/"
+ },
+ "UO615": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-UO615/"
+ },
+ "HX625": {
+  "aircraft": "A320-200",
+  "note": "A321-200과 번갈아 운항",
+  "src": "https://www.trip.com/flights/status-HX625/"
+ },
+ "KE2001": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "일부 날 프레스티지 스위트 272석 버전·A380",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "TW637": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW637/"
+ },
+ "OZ721": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ721/"
+ },
+ "YP801": {
+  "aircraft": "B787-9",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-YP801/"
+ },
+ "CX417": {
+  "aircraft": "A330-300",
+  "note": "같은 A330-300이라도 좌석 버전이 섞임(280석 버전 약 절반)",
+  "src": "https://www.aerolopa.com/routes/cx/airbus-a330-300"
+ },
+ "UO619": {
+  "aircraft": "A321-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-UO619/"
+ },
+ "KE2005": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2005/"
+ },
+ "CX453": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-CX453/"
+ },
+ "HX629": {
+  "aircraft": "A320-200",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-HX629/"
+ },
+ "CX411": {
+  "aircraft": "B777-300",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-CX411/"
+ },
+ "UO631": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-UO631/"
+ },
+ "ZE861": {
+  "aircraft": "B737-800",
+  "note": "B737 MAX 8과 혼용",
+  "src": "https://www.trip.com/flights/status-ZE861/"
+ },
+ "OZ745": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-OZ745/"
+ },
+ "CX419": {
+  "aircraft": "A330-300",
+  "note": "12/14부터 A350-900 예정. 일부 날 A350-1000",
+  "src": "https://www.aerolopa.com/routes/cx/airbus-a330-300"
+ },
+ "KE2011": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-KE2011/"
+ },
+ "7C6013": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-7C6013/"
+ },
+ "UO627": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A321-200",
+  "src": "https://www.trip.com/flights/status-UO627/"
+ },
+ "UO657": {
+  "aircraft": "A320neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-UO657/"
+ },
+ "UO605": {
+  "aircraft": "A320neo",
+  "note": "일부 날 A321neo",
+  "src": "https://www.trip.com/flights/status-UO605/"
+ },
+ "UO675": {
+  "aircraft": "A321neo",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-UO675/"
+ },
+ "UO609": {
+  "aircraft": "A321neo",
+  "note": "운항기록 1건뿐",
+  "src": "https://www.trip.com/flights/status-UO609/"
+ },
+ "ZE921": {
+  "aircraft": "B737-800",
+  "note": "일부 날 B737 MAX 8",
+  "src": "https://www.trip.com/flights/status-ZE921/"
+ },
+ "TW639": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-TW639/"
+ },
+ "UO677": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A320neo",
+  "src": "https://www.trip.com/flights/status-UO677/"
+ },
+ "UO641": {
+  "aircraft": "A321neo",
+  "note": "일부 날 A320neo·A320",
+  "src": "https://www.trip.com/flights/status-UO641/"
+ },
+ "LJ953": {
+  "aircraft": "B737-900",
+  "note": "",
+  "src": "https://www.trip.com/flights/status-LJ953/"
+ }
+}

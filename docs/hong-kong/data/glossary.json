@@ -1,0 +1,202 @@
+[
+ {
+  "code": "CX",
+  "category": "항공사",
+  "meaning": "캐세이퍼시픽항공 (홍콩)"
+ },
+ {
+  "code": "UO",
+  "category": "항공사",
+  "meaning": "홍콩익스프레스 (캐세이퍼시픽 계열 LCC)"
+ },
+ {
+  "code": "HX",
+  "category": "항공사",
+  "meaning": "홍콩항공"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "LJ",
+  "category": "항공사",
+  "meaning": "진에어"
+ },
+ {
+  "code": "TW",
+  "category": "항공사",
+  "meaning": "트리니티항공 (옛 티웨이항공)"
+ },
+ {
+  "code": "ZE",
+  "category": "항공사",
+  "meaning": "이스타항공"
+ },
+ {
+  "code": "YP",
+  "category": "항공사",
+  "meaning": "에어프레미아"
+ },
+ {
+  "code": "AA",
+  "category": "항공사",
+  "meaning": "아메리칸항공 (공동운항)"
+ },
+ {
+  "code": "AC",
+  "category": "항공사",
+  "meaning": "에어캐나다 (공동운항)"
+ },
+ {
+  "code": "AS",
+  "category": "항공사",
+  "meaning": "알래스카항공 (공동운항)"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "QF",
+  "category": "항공사",
+  "meaning": "콴타스항공 (공동운항)"
+ },
+ {
+  "code": "QR",
+  "category": "항공사",
+  "meaning": "카타르항공 (공동운항)"
+ },
+ {
+  "code": "UA",
+  "category": "항공사",
+  "meaning": "유나이티드항공 (공동운항)"
+ },
+ {
+  "code": "VS",
+  "category": "항공사",
+  "meaning": "버진애틀랜틱 (공동운항)"
+ },
+ {
+  "code": "WS",
+  "category": "항공사",
+  "meaning": "웨스트젯 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "PUS",
+  "category": "공항",
+  "meaning": "김해국제공항 (부산)"
+ },
+ {
+  "code": "CJU",
+  "category": "공항",
+  "meaning": "제주국제공항"
+ },
+ {
+  "code": "TAE",
+  "category": "공항",
+  "meaning": "대구국제공항"
+ },
+ {
+  "code": "GMP",
+  "category": "공항",
+  "meaning": "김포국제공항 (이번 주 홍콩 직항 없음)"
+ },
+ {
+  "code": "CJJ",
+  "category": "공항",
+  "meaning": "청주국제공항 (이번 주 홍콩 직항 없음)"
+ },
+ {
+  "code": "HKG",
+  "category": "공항",
+  "meaning": "홍콩 첵랍콕 국제공항"
+ },
+ {
+  "code": "MFM",
+  "category": "공항",
+  "meaning": "마카오 국제공항 (이 허브에 넣지 않음)"
+ },
+ {
+  "code": "773",
+  "category": "기종",
+  "meaning": "B777-300"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "32Q",
+  "category": "기종",
+  "meaning": "A321neo"
+ },
+ {
+  "code": "321",
+  "category": "기종",
+  "meaning": "A321-200"
+ },
+ {
+  "code": "32N",
+  "category": "기종",
+  "meaning": "A320neo"
+ },
+ {
+  "code": "320",
+  "category": "기종",
+  "meaning": "A320-200"
+ },
+ {
+  "code": "739",
+  "category": "기종",
+  "meaning": "B737-900"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]
