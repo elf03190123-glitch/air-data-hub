@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). 바닥글은 "Prepared by EJ"(목록·모든 허브, `build.py`, 2026-12-08 사용자 요청). 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -32,7 +32,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, philippines). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, philippines). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -179,5 +179,6 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 중점은 수도 방콕 수완나품 BKK 하나. 한국 공항은 인천·김해·대구.
   - 미얀마국제항공 8M802는 인천–치앙마이–양곤 편이라 한국–치앙마이 구간만 센다(`place_names`에 RGN).
   - 기종은 Trip.com이 봇 확인을 띄워 Flightradar24 운항기록으로 조사했다. 타이항공 A350-900은 네 버전 중 서울편 주력 321석, 787-8은 256석으로 계산.
+- 2026-12-09 `indonesia` 추가. 범위: 이번 주 직항이 있는 3개 공항(자카르타 수카르노하타·발리·마나도). 후보 10곳 중 할림·롬복·수라바야·족자카르타·바탐·메단·마카사르는 직항이 없어 뺐다(제주항공 바탐 12/23 재개 예정은 신규·추진 노선 표). 중점은 수도 자카르타 CGK. 한국 공항은 인천·김해. 가루다 표기는 `airline_names`로 '가루다인도네시아항공'에 맞춘다. 가루다 A330-300은 287석(주력)·251석 버전 중 287석으로 계산.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

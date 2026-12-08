@@ -1,0 +1,47 @@
+{
+ "KE437": {
+  "aircraft": "B777-300ER (프레스티지 슬리퍼)",
+  "note": "12/16까지 B777-300ER, 12/17부터 B787-10으로 바뀜(AeroLOPA)",
+  "src": "https://www.aerolopa.com/routes/ke/boeing-777-300er"
+ },
+ "GA879": {
+  "aircraft": "A330-300",
+  "note": "일부 날 A330-900neo(이번 주 12/9·12/15 예정), 일부 날 비즈니스 36석 버전(251석)",
+  "src": "https://www.aerolopa.com/routes/ga/airbus-a330-300"
+ },
+ "TW155": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.aerolopa.com/routes/tw/airbus-a330-300"
+ },
+ "OZ761": {
+  "aircraft": "B777-200ER",
+  "note": "일부 날 A350-900(이번 주 12/9·12/13·12/14)",
+  "src": "https://www.flightradar24.com/data/flights/oz761"
+ },
+ "7C5303": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c5303"
+ },
+ "KE431": {
+  "aircraft": "B787-9",
+  "note": "",
+  "src": "https://www.aerolopa.com/routes/ke/boeing-787-9"
+ },
+ "KE433": {
+  "aircraft": "B787-10",
+  "note": "",
+  "src": "https://www.aerolopa.com/routes/ke/boeing-787-10"
+ },
+ "BX569": {
+  "aircraft": "A321neo",
+  "note": "예정 기종은 A321로만 표시, 최근 운항은 모두 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/bx569"
+ },
+ "ZE535": {
+  "aircraft": "B737 MAX 8",
+  "note": "예정 기종은 B737-800으로 표시, 최근 운항은 모두 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/ze535"
+ }
+}
