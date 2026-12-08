@@ -123,10 +123,13 @@ def route_map(hub: dict) -> dict:
     for r in hub["data"]["schedule_week"]:
         if r.get("dir") != "OUT":
             continue
-        a = routes.setdefault((r["kr_code"], r["ph_code"]), {"kr": r["kr_code"], "dest": r["ph_code"], "weekly": 0, "airlines": set()})
-        a["weekly"] += int(r.get("weekly") or 0)
-        a["airlines"].add(r["airline"])
-    rs = [{**v, "airlines": sorted(v["airlines"])} for v in routes.values()]
+        a = routes.setdefault((r["kr_code"], r["ph_code"]), {"kr": r["kr_code"], "dest": r["ph_code"], "weekly": 0, "airlines": {}})
+        n = int(r.get("weekly") or 0)
+        a["weekly"] += n
+        code = r["flight"][:2]  # 운항 항공사 2글자 코드 (편명 앞 두 글자)
+        al = a["airlines"].setdefault(code, {"code": code, "name": r["airline"], "weekly": 0})
+        al["weekly"] += n
+    rs = [{**v, "airlines": sorted(v["airlines"].values(), key=lambda x: (-x["weekly"], x["code"]))} for v in routes.values()]
     codes = [k["code"] for k in cfg["kr"]] + [d["code"] for d in cfg["dest"]]
     missing = [c for c in codes if c not in coords]
     if missing:

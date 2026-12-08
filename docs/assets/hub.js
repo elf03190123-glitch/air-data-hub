@@ -1104,6 +1104,14 @@ function rmCard() {
   });
   return card;
 }
+// 툴팁용 항공사 줄: 'KE 대한항공 주 7회' (2글자 코드 + 이름 + 횟수, 많은 순)
+function rmMerge(routes) {
+  const m = new Map();
+  routes.forEach((r) => r.airlines.forEach((a) => { const x = m.get(a.code) || { code: a.code, name: a.name, weekly: 0 }; x.weekly += a.weekly; m.set(a.code, x); }));
+  return [...m.values()].sort((a, b) => b.weekly - a.weekly || a.code.localeCompare(b.code));
+}
+function rmDestAl(code) { return rmMerge(RMAP.routes.filter((r) => r.dest === code && (!rmKr || r.kr === rmKr))); }
+function rmAl(list) { return list.map((a) => `${a.code} ${a.name} 주 ${fmt(a.weekly)}회`); }
 function drawRouteMap() {
   if (!RMAP || current !== 'overview') return;
   const card = rmCard(); if (!card) return;
@@ -1142,17 +1150,17 @@ function drawRouteMap() {
     .attr('class', (r) => 'rm-route' + (live(r) ? '' : ' rm-dim'))
     .attr('x1', (r) => KXY[r.kr][0]).attr('y1', (r) => KXY[r.kr][1]).attr('x2', (r) => DXY[r.dest][0]).attr('y2', (r) => DXY[r.dest][1])
     .attr('stroke-width', (r) => wS(r.weekly))
-    .on('mousemove', (ev, r) => showTip(ctx, ev, `${KN[r.kr]} → ${DN[r.dest]}`, [`주 ${fmt(r.weekly)}회`, r.airlines.join('·')])).on('mouseleave', off);
+    .on('mousemove', (ev, r) => showTip(ctx, ev, `${KN[r.kr]} → ${DN[r.dest]}`, [`주 ${fmt(r.weekly)}회`].concat(rmAl(r.airlines)))).on('mouseleave', off);
   const dW = (d) => rmKr ? d3.sum(RMAP.routes.filter((r) => r.dest === d.code && r.kr === rmKr), (r) => r.weekly) : d.weekly;
   svg.append('g').selectAll('circle').data(RMAP.dest).join('circle')
     .attr('class', (d) => 'rm-dst' + (d.weekly ? '' : ' rm-zero') + (d.focus ? ' rm-focus' : '') + (rmKr && d.weekly && !dW(d) ? ' rm-dim' : ''))
     .attr('cx', (d) => DXY[d.code][0]).attr('cy', (d) => DXY[d.code][1]).attr('r', (d) => d.weekly ? rS(d.weekly) : 0.25 * rem)
-    .on('mousemove', (ev, d) => showTip(ctx, ev, `${d.name} ${d.code}`, [d.group && d.group !== R ? d.group : null, d.weekly ? `한국 출발 주 ${fmt(d.weekly)}회` : '이번 주 한국 직항 없음'].filter(Boolean))).on('mouseleave', off);
+    .on('mousemove', (ev, d) => showTip(ctx, ev, `${d.name} ${d.code}`, [d.group && d.group !== R ? d.group : null, d.weekly ? `한국 출발 주 ${fmt(d.weekly)}회` : '이번 주 한국 직항 없음'].filter(Boolean).concat(rmAl(rmDestAl(d.code))))).on('mouseleave', off);
   const krUsed = RMAP.kr.filter((k) => RMAP.routes.some((r) => r.kr === k.code));
   const ks = 0.5 * rem;
   svg.append('g').selectAll('rect').data(krUsed).join('rect').attr('class', 'rm-kr')
     .attr('x', (k) => KXY[k.code][0] - ks / 2).attr('y', (k) => KXY[k.code][1] - ks / 2).attr('width', ks).attr('height', ks)
-    .on('mousemove', (ev, k) => showTip(ctx, ev, `${k.name} ${k.code}`, [`출발 주 ${fmt(d3.sum(RMAP.routes.filter((r) => r.kr === k.code), (r) => r.weekly))}회`])).on('mouseleave', off);
+    .on('mousemove', (ev, k) => showTip(ctx, ev, `${k.name} ${k.code}`, [`출발 주 ${fmt(d3.sum(RMAP.routes.filter((r) => r.kr === k.code), (r) => r.weekly))}회`].concat(rmAl(rmMerge(RMAP.routes.filter((r) => r.kr === k.code)))))).on('mouseleave', off);
   const fs = 0.68 * rem;
   const lab = svg.append('g').attr('class', 'rm-labels').style('font-size', `${fs}px`);
   lab.selectAll('text.rm-lk').data(krUsed).join('text').attr('class', 'rm-lbl rm-lk')
