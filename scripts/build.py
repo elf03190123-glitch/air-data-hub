@@ -18,6 +18,7 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import html
 import io
 import json
@@ -36,6 +37,12 @@ D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600"
              "&family=Noto+Serif+KR:wght@400;600&display=swap")
 ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js"]
+
+
+def asset(name: str, prefix: str) -> str:
+    """공통 파일 주소 + 내용 해시(?v=). 파일이 바뀌면 주소가 바뀌어 브라우저가 예전 캐시를 쓰지 않는다 (2026-12-09)."""
+    v = hashlib.sha1((TPL / name).read_bytes()).hexdigest()[:8]
+    return f"{prefix}assets/{name}?v={v}"
 # hub.json 에 없을 때 쓰는 자리표시 기본값
 DEFAULTS = {"supply_tab_label": "항공 공급 (원문)", "supply_issues_title": "확인이 필요한 항목",
             "supply_moved_note": "항공편별 상세(기종·좌석·현지 도착 시각 포함)는 공항 공식 스케줄과 합쳐 '항공편 상세' 탭에 정리했습니다."}
@@ -62,9 +69,9 @@ def head(title: str, desc: str, prefix: str) -> str:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS_URL}">
-<link rel="stylesheet" href="{prefix}assets/tokens.css">
+<link rel="stylesheet" href="{asset("tokens.css", prefix)}">
 <script>try{{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}}catch(e){{}}</script>
-<script src="{prefix}assets/fontsize.js" defer></script>
+<script src="{asset("fontsize.js", prefix)}" defer></script>
 '''
 
 
@@ -138,13 +145,13 @@ def render_hub(hub: dict) -> str:
 
     hub_js_cfg = {k: cfg[k] for k in cfg if k not in ("lead", "card_desc", "winter_note", "how_note")}
     return (head(cfg["title"], cfg.get("card_desc", cfg["lead"]), "../")
-            + f'<link rel="stylesheet" href="../assets/hub.css">\n'
+            + f'<link rel="stylesheet" href="{asset("hub.css", "../")}">\n'
             + f'<script src="{D3_URL}"></script>\n'
             + f'<script>window.DASH_SOURCES = {json.dumps(DATASETS)};\nwindow.HUB = {json.dumps(hub_js_cfg, ensure_ascii=False)};</script>\n'
-            + '<script src="../assets/dash-shim.js"></script>\n</head>\n<body>\n<div id="dash-root">\n'
+            + f'<script src="{asset("dash-shim.js", "../")}"></script>\n</head>\n<body>\n<div id="dash-root">\n'
             + page
             + f'<footer class="site-foot">\n  <span>Prepared by EJ</span>\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
-            + '<script src="../assets/hub.js"></script>\n</body>\n</html>\n')
+            + f'<script src="{asset("hub.js", "../")}"></script>\n</body>\n</html>\n')
 
 
 RANK_FILE = ROOT / "data" / "outbound_rank.json"
@@ -188,7 +195,7 @@ def render_index(hubs: list[dict]) -> str:
     n_has = sum(1 for r in top if r["country"] in by_country)
 
     others = []
-    for h in hubs:
+    for h in sorted(hubs, key=lambda x: -hub_weekly(x)):  # 시안대로 주간 운항이 많은 허브부터
         c = h["cfg"]
         if c["slug"] in linked:
             continue
