@@ -1,0 +1,32 @@
+{
+ "KE2043": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 276석)",
+  "note": "일부 날 A330-300 프레스티지 스위트(272석)",
+  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+ },
+ "7C5203": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/7c5203"
+ },
+ "OM302": {
+  "aircraft": "B737-800",
+  "note": "기재가 날마다 바뀜 — 12/9 B767-300ER, 12/10 B787-9 예정, 나머지 날 B737(-800 또는 MAX 8)",
+  "src": "https://www.flightradar24.com/data/flights/om302"
+ },
+ "M0602": {
+  "aircraft": "A319-100",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/m0602"
+ },
+ "OZ567": {
+  "aircraft": "A330-300",
+  "note": "",
+  "src": "https://www.aerolopa.com/routes/oz/airbus-a330-300"
+ },
+ "OM308": {
+  "aircraft": "B737-800",
+  "note": "12/15 B787-9 예정, 일부 날 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/om308"
+ }
+}

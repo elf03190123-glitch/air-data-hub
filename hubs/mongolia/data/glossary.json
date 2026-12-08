@@ -1,0 +1,82 @@
+[
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공 (2026-12-17 아시아나 통합)"
+ },
+ {
+  "code": "7C",
+  "category": "항공사",
+  "meaning": "제주항공"
+ },
+ {
+  "code": "OM",
+  "category": "항공사",
+  "meaning": "몽골항공 (MIAT)"
+ },
+ {
+  "code": "M0",
+  "category": "항공사",
+  "meaning": "에어로 몽골리아"
+ },
+ {
+  "code": "OZ",
+  "category": "항공사",
+  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "EY",
+  "category": "항공사",
+  "meaning": "에티하드항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "UBN",
+  "category": "공항",
+  "meaning": "울란바토르 칭기즈칸국제공항 (2021년 개항, 수도 관문)"
+ },
+ {
+  "code": "ULN",
+  "category": "공항",
+  "meaning": "울란바토르 옛 칭기즈칸국제공항 (국제선 이전, 이번 주 한국 직항 없음)"
+ },
+ {
+  "code": "319",
+  "category": "기종",
+  "meaning": "A319-100"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "738",
+  "category": "기종",
+  "meaning": "B737-800"
+ },
+ {
+  "code": "7M8",
+  "category": "기종",
+  "meaning": "B737 MAX 8"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]
