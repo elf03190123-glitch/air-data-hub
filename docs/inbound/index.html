@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>항공 데이터 허브 — 방한 외국인 국적별 순위</title>
+<meta name="description" content="방한 외국인 국적별 입국자 순위와 나라별 한국 직항 운항·기종·좌석 데이터">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="../assets/tokens.css?v=f5433b55">
+<script>try{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}catch(e){}</script>
+<script src="../assets/fontsize.js?v=6299d925" defer></script>
+
+</head>
+<body>
+<div id="dash-root">
+<main class="hub-index">
+  <div class="ab-topbar"><div class="fs-pill" role="group" aria-label="글자 크기"><button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button><button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button><button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div>
+  <h1 class="ab-title">항공 데이터 허브</h1>
+  <p class="ab-lead">한국을 많이 찾는 나라부터, 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.</p>
+  <nav class="rk-switch" aria-label="순위 기준"><a href="../">출발 항공 여객 순위 <small>항공정보포털</small></a><a href="../outbound/">한국인 목적지 순위 <small>관광공사</small></a><a href="../inbound/" aria-current="page">방한 외국인 순위 <small>관광공사</small></a></nav>
+  <section class="rk-box" aria-labelledby="rk-title">
+    <h2 id="rk-title">방한 외국인 국적별 순위 · 2026년 1~10월 누적</h2>
+    <p class="rk-sub">한국에 입국한 외국인(교포 제외)을 국적별로 센 순위입니다. 나라 이름이나 허브 표시를 누르면 그 나라와 한국을 잇는 직항 허브로 갑니다.</p>
+    <div class="rk-filter" role="group" aria-label="보기"><button type="button" data-f="all" aria-pressed="true">전체 20</button><button type="button" data-f="has" aria-pressed="false">허브 있음 18</button><button type="button" data-f="no" aria-pressed="false">허브 없음 2</button></div>
+    <div class="rk-wrap"><table id="rk-table" data-f="all">
+      <thead><tr><th class="rk-n"><span class="sr">순위</span></th><th>국적</th><th>입국자(1~10월)</th><th class="rk-y">전년 대비</th><th>항공 데이터 허브</th></tr></thead>
+      <tbody>
+      <tr class="has"><td class="rk-n">1</td><td class="rk-c"><a href="../china/">중국</a></td><td class="rk-v"><span class="rk-bar"><i style="width:100.0%"></i></span><span class="rk-num">6,065,219</span><span class="rk-y2 up">+28.8%</span></td><td class="rk-y up">+28.8%</td><td class="rk-h"><a class="rk-chip" href="../china/">중국 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 1,189회</span></td></tr>
+      <tr class="has"><td class="rk-n">2</td><td class="rk-c"><a href="../japan/">일본</a></td><td class="rk-v"><span class="rk-bar"><i style="width:57.8%"></i></span><span class="rk-num">3,503,886</span><span class="rk-y2 up">+17.4%</span></td><td class="rk-y up">+17.4%</td><td class="rk-h"><a class="rk-chip" href="../japan/">일본 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 1,798회</span></td></tr>
+      <tr class="has"><td class="rk-n">3</td><td class="rk-c"><a href="../taiwan/">대만</a></td><td class="rk-v"><span class="rk-bar"><i style="width:34.0%"></i></span><span class="rk-num">2,060,732</span><span class="rk-y2 up">+31.3%</span></td><td class="rk-y up">+31.3%</td><td class="rk-h"><a class="rk-chip" href="../taiwan/">대만 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 347회</span></td></tr>
+      <tr class="has"><td class="rk-n">4</td><td class="rk-c"><a href="../americas/">미국</a></td><td class="rk-v"><span class="rk-bar"><i style="width:23.1%"></i></span><span class="rk-num">1,398,761</span><span class="rk-y2 up">+12.4%</span></td><td class="rk-y up">+12.4%</td><td class="rk-h"><a class="rk-chip" href="../americas/">미주 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 241회</span></td></tr>
+      <tr class="has"><td class="rk-n">5</td><td class="rk-c"><a href="../hong-kong/">홍콩</a></td><td class="rk-v"><span class="rk-bar"><i style="width:10.0%"></i></span><span class="rk-num">607,870</span><span class="rk-y2 up">+20.3%</span></td><td class="rk-y up">+20.3%</td><td class="rk-h"><a class="rk-chip" href="../hong-kong/">홍콩 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 184회</span></td></tr>
+      <tr class="has"><td class="rk-n">6</td><td class="rk-c"><a href="../philippines/">필리핀</a></td><td class="rk-v"><span class="rk-bar"><i style="width:9.6%"></i></span><span class="rk-num">582,802</span><span class="rk-y2 up">+16.2%</span></td><td class="rk-y up">+16.2%</td><td class="rk-h"><a class="rk-chip" href="../philippines/">필리핀 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 171회</span></td></tr>
+      <tr class="has"><td class="rk-n">7</td><td class="rk-c"><a href="../vietnam/">베트남</a></td><td class="rk-v"><span class="rk-bar"><i style="width:8.4%"></i></span><span class="rk-num">512,169</span><span class="rk-y2 up">+10.2%</span></td><td class="rk-y up">+10.2%</td><td class="rk-h"><a class="rk-chip" href="../vietnam/">베트남 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 470회</span></td></tr>
+      <tr class="has"><td class="rk-n">8</td><td class="rk-c"><a href="../indonesia/">인도네시아</a></td><td class="rk-v"><span class="rk-bar"><i style="width:6.3%"></i></span><span class="rk-num">380,931</span><span class="rk-y2 up">+26.5%</span></td><td class="rk-y up">+26.5%</td><td class="rk-h"><a class="rk-chip" href="../indonesia/">인도네시아 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 58회</span></td></tr>
+      <tr class="has"><td class="rk-n">9</td><td class="rk-c"><a href="../singapore/">싱가포르</a></td><td class="rk-v"><span class="rk-bar"><i style="width:5.3%"></i></span><span class="rk-num">323,319</span><span class="rk-y2 up">+12.6%</span></td><td class="rk-y up">+12.6%</td><td class="rk-h"><a class="rk-chip" href="../singapore/">싱가포르 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 108회</span></td></tr>
+      <tr class="has"><td class="rk-n">10</td><td class="rk-c"><a href="../thailand/">태국</a></td><td class="rk-v"><span class="rk-bar"><i style="width:5.0%"></i></span><span class="rk-num">304,268</span><span class="rk-y2 up">+15.9%</span></td><td class="rk-y up">+15.9%</td><td class="rk-h"><a class="rk-chip" href="../thailand/">태국 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 174회</span></td></tr>
+      <tr class="has"><td class="rk-n">11</td><td class="rk-c"><a href="../americas/">캐나다</a></td><td class="rk-v"><span class="rk-bar"><i style="width:4.6%"></i></span><span class="rk-num">278,235</span><span class="rk-y2 up">+15.4%</span></td><td class="rk-y up">+15.4%</td><td class="rk-h"><a class="rk-chip" href="../americas/">미주 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 37회</span></td></tr>
+      <tr class="has"><td class="rk-n">12</td><td class="rk-c"><a href="../malaysia/">말레이시아</a></td><td class="rk-v"><span class="rk-bar"><i style="width:4.5%"></i></span><span class="rk-num">269,981</span><span class="rk-y2 up">+8.4%</span></td><td class="rk-y up">+8.4%</td><td class="rk-h"><a class="rk-chip" href="../malaysia/">말레이시아 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 52회</span></td></tr>
+      <tr class="has"><td class="rk-n">13</td><td class="rk-c"><a href="../oceania/">호주</a></td><td class="rk-v"><span class="rk-bar"><i style="width:4.1%"></i></span><span class="rk-num">251,180</span><span class="rk-y2 up">+16.3%</span></td><td class="rk-y up">+16.3%</td><td class="rk-h"><a class="rk-chip" href="../oceania/">오세아니아 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 34회</span></td></tr>
+      <tr class="no"><td class="rk-n">14</td><td class="rk-c">러시아</td><td class="rk-v"><span class="rk-bar"><i style="width:3.6%"></i></span><span class="rk-num">219,756</span><span class="rk-y2 up">+12.5%</span></td><td class="rk-y up">+12.5%</td><td class="rk-h"><span class="rk-chip off">허브 없음</span></td></tr>
+      <tr class="has"><td class="rk-n">15</td><td class="rk-c"><a href="../middle-east-south-asia/">인도</a></td><td class="rk-v"><span class="rk-bar"><i style="width:3.5%"></i></span><span class="rk-num">213,336</span><span class="rk-y2 up">+24.7%</span></td><td class="rk-y up">+24.7%</td><td class="rk-h"><a class="rk-chip" href="../middle-east-south-asia/">중동·서남아시아 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 14회</span></td></tr>
+      <tr class="has"><td class="rk-n">16</td><td class="rk-c"><a href="../europe/">영국</a></td><td class="rk-v"><span class="rk-bar"><i style="width:3.1%"></i></span><span class="rk-num">188,590</span><span class="rk-y2 up">+26.5%</span></td><td class="rk-y up">+26.5%</td><td class="rk-h"><a class="rk-chip" href="../europe/">유럽 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 21회</span></td></tr>
+      <tr class="has"><td class="rk-n">17</td><td class="rk-c"><a href="../europe/">독일</a></td><td class="rk-v"><span class="rk-bar"><i style="width:3.0%"></i></span><span class="rk-num">179,754</span><span class="rk-y2 up">+16.8%</span></td><td class="rk-y up">+16.8%</td><td class="rk-h"><a class="rk-chip" href="../europe/">유럽 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 19회</span></td></tr>
+      <tr class="has"><td class="rk-n">18</td><td class="rk-c"><a href="../europe/">프랑스</a></td><td class="rk-v"><span class="rk-bar"><i style="width:3.0%"></i></span><span class="rk-num">179,683</span><span class="rk-y2 up">+15.0%</span></td><td class="rk-y up">+15.0%</td><td class="rk-h"><a class="rk-chip" href="../europe/">유럽 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 21회</span></td></tr>
+      <tr class="has"><td class="rk-n">19</td><td class="rk-c"><a href="../mongolia/">몽골</a></td><td class="rk-v"><span class="rk-bar"><i style="width:2.4%"></i></span><span class="rk-num">147,037</span><span class="rk-y2 up">+4.4%</span></td><td class="rk-y up">+4.4%</td><td class="rk-h"><a class="rk-chip" href="../mongolia/">몽골 허브 <span aria-hidden="true">›</span></a><span class="rk-wk">한국 출발 주 25회</span></td></tr>
+      <tr class="no"><td class="rk-n">20</td><td class="rk-c">미얀마</td><td class="rk-v"><span class="rk-bar"><i style="width:1.9%"></i></span><span class="rk-num">117,132</span><span class="rk-y2 up">+62.6%</span></td><td class="rk-y up">+62.6%</td><td class="rk-h"><span class="rk-chip off">허브 없음</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="rk-note">출처: <a href="https://datalab.visitkorea.or.kr/datalab/portal/ts/getEntcnyFrgnCust2Form.do">한국관광공사 「전체국가통계」(입국)</a>(법무부 출입국 자료 기준 국적별 입국자, 2026년 10월 자료까지). 같은 기간 외래객(교포 제외) 전체 19,252,877명, 전년 같은 기간 대비 +21.9%, 상위 20개국이 92.4%입니다. 관광·업무 등 방문 목적을 가리지 않고, 거주지가 아니라 국적 기준입니다. 중국은 한국계 중국인을 포함합니다. 전년 대비는 전년 같은 기간과 비교합니다. 한국 출발 직항 횟수는 각 허브의 이번 주 공항 공식 시간표 값입니다.</p>
+  </section>
+  <section class="rk-box"><h2>순위 밖 나라의 허브</h2>
+  <div class="rk-others">
+    <a class="rk-other" href="../macau/">마카오 허브 <span aria-hidden="true">›</span><small>마카오 31위 · 한국 출발 주 38회</small></a>
+    <a class="rk-other" href="../cambodia/">캄보디아 허브 <span aria-hidden="true">›</span><small>캄보디아 30위 · 한국 출발 주 18회</small></a>
+    <a class="rk-other" href="../central-asia/">중앙아시아 허브 <span aria-hidden="true">›</span><small>카자흐스탄 24위·키르기스스탄 55위·투르크메니스탄 86위 · 한국 출발 주 14회</small></a>
+  </div></section>
+</main>
+<footer class="site-foot">
+  <span>Prepared by EJ</span>
+  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>
+</footer>
+</div>
+<script>document.querySelectorAll('.rk-filter button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.rk-filter button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});document.getElementById('rk-table').dataset.f=b.dataset.f;});});</script>
+</body>
+</html>

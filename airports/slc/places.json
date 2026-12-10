@@ -1,0 +1,242 @@
+{
+ "SGU": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "세인트조지"
+ },
+ "CDC": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "시더시티"
+ },
+ "CNY": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "모압"
+ },
+ "VEL": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "버널"
+ },
+ "ABQ": {
+  "state_ko": "뉴멕시코",
+  "state": "NM",
+  "city_ko": "앨버커키"
+ },
+ "AUS": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "오스틴"
+ },
+ "BIL": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "빌링스"
+ },
+ "BOI": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "보이시"
+ },
+ "BTM": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "뷰트"
+ },
+ "BUR": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "버뱅크"
+ },
+ "BZN": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "보즈먼"
+ },
+ "COS": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "콜로라도스프링스"
+ },
+ "EKO": {
+  "state_ko": "네바다",
+  "state": "NV",
+  "city_ko": "엘코"
+ },
+ "EUG": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "유진"
+ },
+ "FAT": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "프레즈노"
+ },
+ "FCA": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "캘리스펠(글레이셔 국립공원)"
+ },
+ "GEG": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "스포캔"
+ },
+ "GJT": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "그랜드정크션"
+ },
+ "GTF": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "그레이트폴스"
+ },
+ "HLN": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "헬레나"
+ },
+ "IDA": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "아이다호폴스"
+ },
+ "JAC": {
+  "state_ko": "와이오밍",
+  "state": "WY",
+  "city_ko": "잭슨홀"
+ },
+ "LGB": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "롱비치"
+ },
+ "LIT": {
+  "state_ko": "아칸소",
+  "state": "AR",
+  "city_ko": "리틀록"
+ },
+ "LWS": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "루이스턴"
+ },
+ "MFR": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "메드퍼드"
+ },
+ "MSO": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "미줄라"
+ },
+ "OAK": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "오클랜드"
+ },
+ "OKC": {
+  "state_ko": "오클라호마",
+  "state": "OK",
+  "city_ko": "오클라호마시티"
+ },
+ "OMA": {
+  "state_ko": "네브래스카",
+  "state": "NE",
+  "city_ko": "오마하"
+ },
+ "ONT": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "온타리오"
+ },
+ "PIH": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "포카텔로"
+ },
+ "PSC": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "파스코(트라이시티스)"
+ },
+ "PSP": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "팜스프링스"
+ },
+ "RDM": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "레드먼드(벤드)"
+ },
+ "RNO": {
+  "state_ko": "네바다",
+  "state": "NV",
+  "city_ko": "리노"
+ },
+ "SBA": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌타바버라"
+ },
+ "SJC": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "산호세"
+ },
+ "SNA": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "오렌지카운티(샌타애나)"
+ },
+ "STS": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌타로자(소노마)"
+ },
+ "SUN": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "선밸리(헤일리)"
+ },
+ "TUL": {
+  "state_ko": "오클라호마",
+  "state": "OK",
+  "city_ko": "털사"
+ },
+ "TUS": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "투손"
+ },
+ "TWF": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "트윈폴스"
+ },
+ "XNA": {
+  "state_ko": "아칸소",
+  "state": "AR",
+  "city_ko": "페이엇빌·벤턴빌"
+ },
+ "MRY": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "몬터레이"
+ },
+ "FLG": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "플래그스태프"
+ },
+ "WYS": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "웨스트옐로스톤"
+ }
+}

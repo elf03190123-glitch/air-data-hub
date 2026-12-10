@@ -191,6 +191,8 @@ def render_hub(hub: dict) -> str:
 RANK_FILE = ROOT / "data" / "outbound_rank.json"
 AIR_RANK_FILE = ROOT / "data" / "air_rank.json"
 KTO_PAGE = "outbound"  # 두 번째 인덱스(한국인 해외여행 목적지 순위) 폴더. 메인(/)은 출발 항공 여객 순위 (2026-12-09 EJ)
+INB_RANK_FILE = ROOT / "data" / "inbound_rank.json"
+INB_PAGE = "inbound"  # 세 번째 인덱스(방한 외국인 국적별 순위) 폴더 (2026-12-11 EJ)
 OLD_AIR_PAGE = "air-traffic"  # 처음 만든 주소 — 메인으로 넘겨주는 페이지만 둔다
 
 
@@ -222,6 +224,16 @@ RANK_KINDS = {
         "col": "방문객",
         "others_title": "순위 밖 · 통계에 없는 나라의 허브",
     },
+    "inb": {
+        "file": INB_RANK_FILE, "prefix": "../", "selectors": kto_selectors,
+        "html_title": "항공 데이터 허브 — 방한 외국인 국적별 순위", "desc": "방한 외국인 국적별 입국자 순위와 나라별 한국 직항 운항·기종·좌석 데이터",
+        "lead": "한국을 많이 찾는 나라부터, 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.",
+        "h2": "방한 외국인 국적별 순위",
+        "sub": "한국에 입국한 외국인(교포 제외)을 국적별로 센 순위입니다. 나라 이름이나 허브 표시를 누르면 그 나라와 한국을 잇는 직항 허브로 갑니다.",
+        "col": "입국자",
+        "others_title": "순위 밖 나라의 허브",
+        "country_col": "국적",
+    },
     "air": {
         "file": AIR_RANK_FILE, "prefix": "", "selectors": lambda c: c.get("air_countries", {}),
         "html_title": "항공 데이터 허브", "desc": "한국 공항 출발 국가별 국제선 여객 순위와 나라별 한국 직항 운항·기종·좌석 데이터",
@@ -242,7 +254,8 @@ def redirect_page(to: str) -> str:
 
 
 def rank_switch(kind: str, prefix: str) -> str:
-    items = [("air", prefix or "./", "출발 항공 여객 순위", "항공정보포털"), ("kto", f"{prefix}{KTO_PAGE}/", "한국인 목적지 순위", "관광공사")]
+    items = [("air", prefix or "./", "출발 항공 여객 순위", "항공정보포털"), ("kto", f"{prefix}{KTO_PAGE}/", "한국인 목적지 순위", "관광공사"),
+             ("inb", f"{prefix}{INB_PAGE}/", "방한 외국인 순위", "관광공사")]
     links = "".join(f'<a href="{href}"{" aria-current=\"page\"" if k == kind else ""}>{label} <small>{src}</small></a>' for k, href, label, src in items)
     return f'  <nav class="rk-switch" aria-label="순위 기준">{links}</nav>'
 
@@ -257,6 +270,13 @@ def rank_note(kind: str, rank: dict) -> str:
         return (f'출처: {src}(목적지 국가 입국 통계 기준, {rm["countries_in_source"]}개국, {as_of[:4]}년 {int(as_of[5:])}월 자료까지 공개). '
                 '대부분 나라의 통계가 두 달 늦게 채워져, 공개된 최신 달보다 두 달 앞까지만 셉니다. '
                 f'중국·프랑스·이탈리아·영국 등은 이 통계에 없어 순위에 들지 않습니다.{esc(excl_txt)} '
+                '전년 대비는 전년 같은 기간과 비교합니다. 한국 출발 직항 횟수는 각 허브의 이번 주 공항 공식 시간표 값입니다.')
+    if kind == "inb":
+        yoy = rm.get("foreign_yoy")
+        yoy_txt = f", 전년 같은 기간 대비 {yoy:+.1f}%" if yoy is not None else ""
+        return (f'출처: {src}(법무부 출입국 자료 기준 국적별 입국자, {as_of[:4]}년 {int(as_of[5:])}월 자료까지). '
+                f'같은 기간 외래객(교포 제외) 전체 {rm["foreign_total"]:,}명{yoy_txt}, 상위 20개국이 {rm["top_share"]}%입니다. '
+                '관광·업무 등 방문 목적을 가리지 않고, 거주지가 아니라 국적 기준입니다. 중국은 한국계 중국인을 포함합니다. '
                 '전년 대비는 전년 같은 기간과 비교합니다. 한국 출발 직항 횟수는 각 허브의 이번 주 공항 공식 시간표 값입니다.')
     total = rm.get("total_passengers")
     tot_txt = f" 같은 기간 전체 {total:,}명." if total else ""
@@ -335,7 +355,7 @@ def render_rank_page(hubs: list[dict], kind: str) -> str:
         f'<button type="button" data-f="has" aria-pressed="false">허브 있음 {n_has}</button>'
         f'<button type="button" data-f="no" aria-pressed="false">허브 없음 {len(top) - n_has}</button></div>',
         '    <div class="rk-wrap"><table id="rk-table" data-f="all">',
-        f'      <thead><tr><th class="rk-n"><span class="sr">순위</span></th><th>{"목적지" if kind == "kto" else "도착 국가"}</th><th>{esc(K["col"])}({esc(months_only)})</th>'
+        f'      <thead><tr><th class="rk-n"><span class="sr">순위</span></th><th>{K.get("country_col") or ("목적지" if kind == "kto" else "도착 국가")}</th><th>{esc(K["col"])}({esc(months_only)})</th>'
         '<th class="rk-y">전년 대비</th><th>항공 데이터 허브</th></tr></thead>',
         "      <tbody>",
         *rows,
@@ -364,6 +384,7 @@ def main() -> None:
     check_only = "--check" in sys.argv
     hubs = sorted((load_hub(d) for d in HUBS.iterdir() if (d / "hub.json").exists()), key=lambda h: (h["cfg"].get("order", 99), h["cfg"]["slug"]))
     files: dict[str, str] = {"index.html": render_rank_page(hubs, "air"), f"{KTO_PAGE}/index.html": render_rank_page(hubs, "kto"),
+                             f"{INB_PAGE}/index.html": render_rank_page(hubs, "inb"),
                              f"{OLD_AIR_PAGE}/index.html": redirect_page("../")}
     for a in ASSETS:
         files[f"assets/{a}"] = (TPL / a).read_text(encoding="utf-8")

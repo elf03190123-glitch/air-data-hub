@@ -43,7 +43,10 @@
 | `data/outbound_rank.json` | `outbound/` 순위 데이터(기간·상위 20·전체 순위·뺀 나라) | **`outbound_rank.py`로만** |
 | `scripts/air_rank.py` | 메인(`/`) 출발 항공 여객 순위 계산(시장 통계 사이트의 국가·도시별 `region-country.json`, 출발·유임+환승 → `data/air_rank.json`) | 직접 |
 | `data/air_rank.json` | 출발 국가별 항공 여객 순위 데이터 | **`air_rank.py`로만** |
+| `scripts/inbound_rank.py` | `inbound/` 방한 외국인 국적별 순위 계산(시장 통계 사이트의 `korea-inbound.json` → `data/inbound_rank.json`) | 직접 |
+| `data/inbound_rank.json` | 방한 외국인 국적별 순위 데이터(상위 20·전체 순위·외래객 합계) | **`inbound_rank.py`로만** |
 | `docs/` | 빌드 결과(배포됨) | **직접 고치지 않음** |
+| `research/<주제>/` | 허브에 넣기 전 조사 자료(README·CSV·스크립트). `.gitignore`로 공개 저장소에서 뺌 — 허브 형식이 정해지면 `hubs/`로 옮긴다 | 직접 |
 
 ### hub.json 주요 키
 | 키 | 뜻 |
@@ -59,7 +62,7 @@
 | `detail_hide_cols` | 항공편 상세에서 숨길 열(공식 시간표에 없는 `ph_arr`·`duration`) |
 | `pair_plus1` | 귀국편 짝을 편명+1로 먼저 찾는 항공사(필리핀항공 `PR`). 나머지는 편명−1 우선 |
 | `basis_label` | 기종 근거 이름(`원문` 또는 `조사`) |
-| `nav_name`, `rank_countries` | 메인 순위표에서 쓰는 허브 짧은 이름(예: 미주)과 이 허브가 맡는 나라 이름(관광공사 통계 표기와 같게, 예: `괌(미국령)`). 여러 나라 허브는 `dest.group`이 나라 이름이어야 나라별 직항 횟수가 나온다 |
+| `nav_name`, `rank_countries` | 순위표에서 쓰는 허브 짧은 이름(예: 미주)과 이 허브가 맡는 나라 이름(관광공사 통계 표기와 같게, 예: `괌(미국령)`). `outbound/`·`inbound/` 두 순위가 같이 쓴다(방한 통계 표기가 다른 나라는 `inbound_rank.py`의 `DISPLAY`로 맞춤, 예: 아랍에미리트연합→아랍에미리트). 여러 나라 허브는 `dest.group`이 나라 이름이어야 나라별 직항 횟수가 나온다 |
 | `air_countries` | 메인(출발 항공 여객) 순위표용: 항공정보포털 나라 이름(화면 표기, `air_rank.py`의 `DISPLAY`로 고친 뒤) → 공항 선택. `null`=허브 전체, 문자열=`dest.group`, 목록=공항 코드(예: 미주 `하와이: [HNL]`, `미국`은 HNL 뺀 목록) |
 | `route_map` | `true`면 개요 탭 핵심 지표 카드 바로 아래에 취항지 지도(한국 출발 공항 → 취항지 직선, 굵기·크기 = 주간 운항, 출발 공항 단추). 데이터는 `build.py`의 `route_map()`이 주간 스케줄로 만들어 `HUB.map`에 넣음 |
 | `collect.kac` | 수집 때 같이 조회할 지방공항. `collect.airline_names`는 공항 사이트 표기를 바꿀 이름(인천·한국공항공사 표기가 서로 다를 때 맞춤), `collect.airline_code_names`는 이름이 비어 올 때 편명 코드로 채울 이름, `collect.place_names`는 허브 밖 공항(경유편이 이어지는 곳)의 한글 이름. `collect.season_note`는 주간 탭 설명 문구 |
@@ -70,6 +73,7 @@ python -I scripts/collect_week.py <slug>            # 오늘(KST)부터 7일. --
 python -I scripts/make_flights.py <slug>           # aircraft.json 이 있는 허브: 기종표 다시 만들기 (수집 뒤 매번)
 python -I scripts/outbound_rank.py --check|--update  # outbound/ 순위 (--src <로컬 korea-outbound.json>)
 python -I scripts/air_rank.py --check|--update       # 메인 순위 (--src <로컬 region-country.json>)
+python -I scripts/inbound_rank.py --check|--update   # inbound/ 순위 (--src <로컬 korea-inbound.json>)
 python -I scripts/build.py                          # docs/ 다시 만들기 + 금지 문자열 검사
 python -I -m http.server 8766 --directory docs      # 로컬 확인
 git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
@@ -195,5 +199,14 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
 - 2026-12-09 이 날 순위표에서 허브가 없던 나라를 차례로 추가했다: 태국 → 인도네시아 → 말레이시아 → 몽골 → 오세아니아 → 마카오 → 캄보디아(모두 주간 12/9~12/15, 같은 날 조회). 기종 조사는 Trip.com 봇 확인 때문에 Flightradar24 편 기록(curl, 브라우저 User-Agent)을 주로 썼다.
 - 2026-12-09 사용자 요청: **취항지 지도**(간소화한 해안선 위에 한국 출발 공항 → 취항지 직선). 시안(AS-IS/TO-BE)을 보여 준 뒤 위치는 개요 탭 핵심 지표 카드 바로 아래로 정했고, 먼저 마카오 허브에 샘플로 켠 뒤, 사용자 요청으로 **18개 허브 모두** 켰다(`route_map: true`). 새 허브도 기본으로 켠다.
   - 그리기: `hub.js`의 `drawRouteMap()`(d3 메르카토르, 공항 범위에 맞춤, 너무 확대되지 않게 축척 상한). 해안선은 `assets/land-110m.json`, topojson 라이브러리는 cdnjs(지도 켠 허브만 불러옴). 글자는 rem 기준이라 글자 크기 단추·창 크기에 맞춰 다시 그린다. 이름이 겹치면 운항이 적은 쪽부터 숨긴다(직항 없는 수도 공항 이름이 가장 먼저 숨음). 경도 180°를 넘는 허브(미주)는 한국에서 동쪽으로 이어지게 지도 중심을 돌린다. 공항·노선에 마우스를 올리면 운항 항공사를 2글자 코드와 함께 '코드 이름 주 n회'로 많은 순으로 보여 준다(코드는 편명 앞 두 글자, 출발 공항 단추를 고르면 그 공항 기준, 2026-12-09 EJ).
+- 2026-12-10 사용자 요청: **미주 국내선 허브공항 연계노선 조사**를 시작했다(미주 직항이 닿는 미국 허브공항에서 특정 항공사 국내선으로 이어지는 도시). 첫 대상은 솔트레이크시티 SLC 델타.
+  - 사용자가 말한 '43개 도시' = SLC의 **델타 커넥션(스카이웨스트 운항) 미국 국내 목적지**(2026-12-10 하루 기준 43곳, 유타주 내 2·유타주 외 41). 같은 날 델타 편명 국내 목적지는 86곳(커넥션 43 + 본사 편만 43).
+  - SLC 공항 공식 「항공사별 국내선」 표는 스카이웨스트(OO) 열에 델타 커넥션과 유나이티드 익스프레스가 섞여 있어 목록 확정에 못 쓴다. 편명(DL)·운항사는 FR24 SLC 출발 시간표로 가렸다. FR24는 'Delta Connection' 표기에 다른 항공사 편(예: AA6338)이 섞일 때가 있어 편명 앞 두 글자 DL로 한 번 더 거른다.
+  - 결과·출처·방법: `research/slc-delta-connection/README.md`. 허브에 어떤 형식으로 넣을지는 아직 정하지 않았다(정하면 시안부터).
+- 2026-12-11 사용자 요청("한국인 목적지 순위 페이지처럼, 방한 외국인 정보도 간략히"): **세 번째 인덱스 `inbound/` 「방한 외국인 국적별 순위」**를 추가했다.
+  - 기준: 관광공사 「전체국가통계」 입국(법무부 출입국 자료), 국적별 외래객(교포 제외, 국제연합 여권 제외), 최신월까지 그해 1월부터 누적(시차 없음, 2026-12 현재 1~10월). 중국은 한국계 중국인 포함 국가 합계. 출처 JSON은 시장 통계 사이트 `korea-inbound.json`.
+  - 같은 디자인·같은 함수(`render_rank_page(hubs, "inb")`). 열 이름은 국적·입국자. 허브 연결은 `rank_countries`(관광공사 목적지 순위와 같음), 직항 횟수는 한국 출발 주간 값. 주석에 외래객 전체·전년 대비·상위 20개국 비중.
+  - 전환 단추가 세 개(출발 항공 여객 | 한국인 목적지 | 방한 외국인)가 되어, 좁은 화면(≤40rem)에서는 알약 대신 세 칸 격자로 바꿨다(`tokens.css`, 단어 단위 줄바꿈).
+  - 갱신: 방한 외래객 원자료 xlsx는 EJ가 넣는 달만 갱신된다 → 시장 통계 월간 자동화 2-1에서 `inbound_rank.py --update` → 빌드 → 푸시.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.
