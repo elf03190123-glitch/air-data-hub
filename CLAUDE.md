@@ -29,7 +29,7 @@
 | `template/land-110m.json` | 취항지 지도 해안선(world-atlas 110m, 공개 데이터). `assets/`로 복사 | 그대로 |
 | `data/airport_coords.json` | 공항 좌표 [경도, 위도] (OurAirports, 공개). 새 허브·공항을 추가하면 여기에 좌표를 넣는다 — 없으면 `route_map` 허브 빌드가 멈춤 | 직접 |
 | `template/fontsize.js` | 글자 크기 3단계 알약 단추(목록·허브 공통). 단추 HTML은 `build.py`의 `FS_PILL` | 직접 |
-| `template/lang.js` | 언어 알약 단추 「한 · EN · 繁 · 简」(Google 자동 번역·중국어 글꼴). 단추 HTML은 `build.py`의 `LANG_PILL`(`FS_PILL`과 한 묶음 `.ab-tools`) | 직접 |
+| `template/lang.js` | 언어 알약 단추 「EN · 한 · 繁 · 简」(**기본 영어**, 두 번째 한국어 — 2026-12-11 EJ. Google 자동 번역·중국어 글꼴). 단추 HTML은 `build.py`의 `LANG_PILL`(`FS_PILL`과 한 묶음 `.ab-tools`) | 직접 |
 | `hubs/<slug>/hub.json` | 나라별 설정(아래 표) | 직접 |
 | `hubs/<slug>/text/*.html` | 나라별 문구 조각(데이터 목록, 읽는 법, 탭 설명) | 직접 |
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
@@ -220,7 +220,8 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 새 공항 추가: `airports/<slug>/airport.json`·`places.json`을 만들고 `collect_airport.py <slug>` → 빌드. `research/slc-delta-connection/`은 이 페이지의 원조사 기록이다.
   - 다른 세션이 같은 저장소에서 `git add -A`로 작업 중 파일을 커밋한 일이 있었다(12/11, 곧바로 되돌림). 커밋 전 `git status`로 남의 작업 파일이 섞이지 않았는지 본다.
 - 2026-12-11 사용자 요청: **언어 알약 단추**(한국어·영어·번체·간체)를 시장 통계 사이트와 같은 방식으로 모든 페이지 머리말(글자 크기 단추 왼쪽)에 넣었다.
-  - 한국어가 원문, 나머지는 Google 웹사이트 번역기 자동 번역(품질 손보지 않음). 한국어일 때는 Google 스크립트를 불러오지 않는다. 고른 값은 localStorage `mdLang` — 시장 통계 사이트와 같은 키·같은 주소(github.io)라 두 사이트에 함께 적용된다. 번역 적용은 `googtrans` 쿠키.
+  - 한국어가 원문, 나머지는 Google 웹사이트 번역기 자동 번역(품질 손보지 않음).
+  - 같은 날 EJ: **기본 보기는 영어, 알약 순서는 EN · 한 · 繁 · 简**(시장 통계 사이트도 같은 날 기본 영어로 바꿈). 알약을 누른 적 없으면 영어. 기본이 한국어이던 때 저장된 `ko`는 한 번 무시하고, 알약을 누르면 `mdLangV` '2'를 함께 저장해 그 뒤로는 고른 값을 따른다(두 사이트 같은 규칙·같은 키). 한국어일 때는 Google 스크립트를 불러오지 않는다. 고른 값은 localStorage `mdLang` — 시장 통계 사이트와 같은 키·같은 주소(github.io)라 두 사이트에 함께 적용된다. 번역 적용은 `googtrans` 쿠키.
   - 중국어 글꼴은 시장 통계와 같은 Google Fonts **Noto Sans TC(번체)·SC(간체)**: 중국어일 때만 `html.adh-zh-tw`/`adh-zh-cn`을 붙여 본문 전체(SVG 제외)에 `!important`. Google 띠·말풍선은 `tokens.css`에서 숨김.
   - 한계: 지도·차트(SVG) 안 글자는 번역되지 않는다. JS가 같은 자리 글자를 다시 쓰면 한국어로 돌아갈 수 있다(시장 통계와 같음). 단추 묶음은 `notranslate`.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
