@@ -212,9 +212,23 @@ a.rk-chip:hover { background: color-mix(in srgb, var(--chart-1) 22%, transparent
 .ab-dl .ab-dl-m { color: var(--color-fg-muted); }
 
 /* 글자 크기 알약 단추: 단계와 상관없이 같은 크기(px)로 둔다 */
-.ab-topbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 0 0 var(--cds-gap-sm); }
+.ab-topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin: 0 0 var(--cds-gap-sm); }
+.ab-tools { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px; margin-left: auto; }
+/* 언어 알약 단추 (lang.js) — 글자 크기 단추와 같은 모양, 단계와 상관없이 같은 크기(px) */
+.lang-pill { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-panel); }
+.lang-pill button { font-family: inherit; font-size: 13px; font-weight: 600; line-height: 1; min-width: 34px; height: 32px; padding: 0 8px; border: 0; border-radius: 999px; background: none; color: var(--color-fg-muted); cursor: pointer; }
+.lang-pill button:hover { color: var(--color-fg); }
+.lang-pill button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+@media (max-width: 40rem) { .lang-pill button { min-width: 30px; padding: 0 6px; } .fs-pill button { min-width: 32px; padding: 0 8px; } }
+/* Google 번역의 위쪽 띠·말풍선·마우스 강조를 숨긴다 */
+iframe.skiptranslate, .goog-te-banner-frame, #goog-gt-tt, .goog-te-balloon-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display: none !important; visibility: hidden !important; }
+body { top: 0 !important; }
+.goog-text-highlight, .VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q { background: none !important; box-shadow: none !important; }
+/* 중국어 글꼴: 시장 통계 사이트와 같은 Noto Sans TC(번체)·SC(간체). 그래프(SVG) 글자는 건드리지 않는다 */
+html.adh-zh-tw body *:not(svg):not(svg *) { font-family: "Noto Sans TC", "Noto Sans KR", "Microsoft JhengHei", "PingFang TC", sans-serif !important; }
+html.adh-zh-cn body *:not(svg):not(svg *) { font-family: "Noto Sans SC", "Noto Sans KR", "Microsoft YaHei", "PingFang SC", sans-serif !important; }
 .ab-topbar .ab-crumb { margin: 0; }
-.fs-pill { display: inline-flex; align-items: center; gap: 2px; margin-left: auto; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-panel); }
+.fs-pill { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-panel); }
 .fs-pill button { font-family: inherit; line-height: 1; min-width: 36px; height: 32px; padding: 0 10px; border: 0; border-radius: 999px; background: none; color: var(--color-fg-muted); cursor: pointer; }
 .fs-pill button[data-fs="s"] { font-size: 12px; }
 .fs-pill button[data-fs="m"] { font-size: 15px; }

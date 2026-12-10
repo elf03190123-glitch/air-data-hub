@@ -37,7 +37,7 @@ D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
 TOPOJSON_URL = "https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"  # 취항지 지도(route_map)에서만
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600"
              "&family=Noto+Serif+KR:wght@400;600&display=swap")
-ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js", "land-110m.json", "airport.css", "airport.js"]
+ASSETS = ["fontsize.js", "lang.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js", "land-110m.json", "airport.css", "airport.js"]
 AIRPORTS = ROOT / "airports"  # 허브공항 모니터링 (2026-12-11 EJ): airports/<slug>/airport.json + data/ → docs/airports/<slug>/
 
 
@@ -74,14 +74,20 @@ def head(title: str, desc: str, prefix: str) -> str:
 <link rel="stylesheet" href="{asset("tokens.css", prefix)}">
 <script>try{{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}}catch(e){{}}</script>
 <script src="{asset("fontsize.js", prefix)}" defer></script>
+<script src="{asset("lang.js", prefix)}"></script>
 '''
 
 
-# 글자 크기 알약 단추 (허브 머리말·목록 페이지 공통). 동작은 template/fontsize.js
-FS_PILL = ('<div class="fs-pill" role="group" aria-label="글자 크기">'
+# 언어 알약 단추 「한 · EN · 繁 · 简」 (2026-12-11 EJ, 시장 통계 사이트와 같은 Google 자동 번역). 동작은 template/lang.js
+LANG_PILL = ('<div class="lang-pill" role="group" aria-label="언어 Language">'
+             + "".join(f'<button type="button" data-lang="{k}" aria-pressed="{str(k == "ko").lower()}" lang="{k}" title="{n}" aria-label="{n}">{t}</button>'
+                       for k, t, n in [("ko", "한", "한국어"), ("en", "EN", "English"), ("zh-TW", "繁", "繁體中文"), ("zh-CN", "简", "简体中文")])
+             + '</div>')
+# 글자 크기 알약 단추 (허브 머리말·목록 페이지 공통). 동작은 template/fontsize.js. 언어 단추와 한 묶음(번역하지 않음)
+FS_PILL = ('<div class="ab-tools notranslate" translate="no">' + LANG_PILL + '<div class="fs-pill" role="group" aria-label="글자 크기">'
            '<button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button>'
            '<button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button>'
-           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div>')
+           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div>')
 
 
 def to_csv(rows: list[dict]) -> str:
