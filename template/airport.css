@@ -1,0 +1,59 @@
+/* 허브공항 모니터링 페이지 (airports/<slug>/) — 목록 페이지(.hub-index·.rk-*)와 같은 틀에 지도·표만 더한다 */
+.ap-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; margin: 0 0 0.75rem; }
+.ap-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 0.6rem 0.75rem; min-width: 0; }
+.ap-kpi span { display: block; font-size: 0.7rem; color: var(--color-fg-muted); }
+.ap-kpi b { display: block; font-size: 1.35rem; font-weight: 600; line-height: 1.25; margin: 0.1rem 0; font-variant-numeric: tabular-nums; }
+.ap-kpi b small { font-size: 0.75rem; font-weight: 500; color: var(--color-fg-muted); margin-left: 0.15rem; }
+.ap-kpi i { display: block; font-style: normal; font-size: 0.68rem; color: var(--color-fg-muted); line-height: 1.45; }
+
+.ap-map { position: relative; width: 100%; min-height: 12rem; }
+.ap-svg { display: block; width: 100%; height: auto; border-radius: 6px; background: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); }
+.ap-land { fill: color-mix(in srgb, var(--color-fg) 11%, var(--color-panel)); stroke: color-mix(in srgb, var(--color-fg) 16%, var(--color-panel)); stroke-width: 0.5; }
+.ap-route { stroke: var(--chart-1); stroke-linecap: round; opacity: 0.5; }
+.ap-route.home { stroke: var(--chart-2); opacity: 0.85; }
+.ap-route:hover { opacity: 1; }
+.ap-dst { fill: var(--chart-1); stroke: var(--color-panel); stroke-width: 1; }
+.ap-dst.home { fill: var(--chart-2); }
+.ap-route.dim, .ap-dst.dim { opacity: 0.08; }
+.ap-hub { fill: var(--color-fg); }
+.ap-lbl { fill: var(--color-fg); paint-order: stroke; stroke: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.ap-lbl.hub { font-weight: 700; }
+.ap-tip { position: absolute; z-index: 5; max-width: 16rem; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 6px; padding: 0.4rem 0.55rem; font-size: 0.72rem; line-height: 1.45; }
+.ap-tip b { display: block; font-weight: 600; margin-bottom: 0.1rem; }
+.ap-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; font-size: 0.7rem; color: var(--color-fg-muted); margin-top: 0.5rem; align-items: center; }
+.ap-legend i { display: inline-block; vertical-align: middle; margin-right: 0.3rem; }
+.ap-sw-hub { width: 0.55rem; height: 0.55rem; background: var(--color-fg); }
+.ap-sw-home { width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--chart-2); }
+.ap-sw-out { width: 0.65rem; height: 0.65rem; border-radius: 50%; background: var(--chart-1); }
+
+.ap-states { font-size: 0.72rem; color: var(--color-fg-muted); margin: 0 0 0.5rem; line-height: 1.6; }
+.ap-filter { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
+.ap-filter button { font: inherit; font-size: 0.72rem; line-height: 1.4; padding: 0.12rem 0.6rem; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; }
+.ap-filter button[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.ap-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+.ap-table th { text-align: left; font-weight: 600; font-size: 0.7rem; color: var(--color-fg-muted); padding: 0.25rem 0.4rem; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.ap-table td { padding: 0.3rem 0.4rem; border-bottom: 1px solid var(--cds-chart-grid); vertical-align: top; }
+.ap-table tr.grp td { background: color-mix(in srgb, var(--color-fg) 4%, var(--color-panel)); font-weight: 600; font-size: 0.74rem; padding-top: 0.4rem; }
+.ap-table tr.grp.home td { box-shadow: inset 3px 0 0 var(--chart-2); }
+.ap-table tr.grp.out td { box-shadow: inset 3px 0 0 var(--chart-1); }
+.ap-table tr.grp small { font-weight: 400; color: var(--color-fg-muted); margin-left: 0.3rem; }
+#ap-table[data-f="home"] tr.out, #ap-table[data-f="out"] tr.home { display: none; }
+.ap-city { font-weight: 600; }
+.ap-city small { display: block; font-weight: 400; font-size: 0.68rem; color: var(--color-fg-muted); }
+.ap-n { text-align: right; white-space: nowrap; }
+.ap-times { white-space: nowrap; color: var(--color-fg-muted); }
+.ap-times b { color: var(--color-fg); font-weight: 600; }
+.ap-ac, .ap-st { white-space: nowrap; }
+.ap-muted { color: var(--color-fg-muted); }
+.ap-badge { display: inline-block; font-size: 0.68rem; line-height: 1.4; padding: 0.05rem 0.45rem; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+.ap-badge.new { border-color: color-mix(in srgb, var(--color-ok) 45%, transparent); color: var(--color-ok); }
+.ap-badge.pause { border-color: color-mix(in srgb, var(--color-warn) 45%, transparent); color: var(--color-warn); }
+.ap-table a { color: inherit; }
+
+@media (max-width: 40rem) {
+  .ap-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ap-kpi b { font-size: 1.15rem; }
+  .ap-hide-sm { display: none; }
+  .ap-times { white-space: normal; }
+  .ap-table td, .ap-table th { padding-inline: 0.3rem; }
+}

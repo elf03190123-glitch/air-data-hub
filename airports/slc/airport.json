@@ -1,0 +1,41 @@
+{
+ "slug": "slc",
+ "order": 1,
+ "code": "SLC",
+ "xy": [-111.978, 40.7884],
+ "name": "솔트레이크시티 국제공항",
+ "short": "솔트레이크시티 SLC",
+ "state_ko": "유타",
+ "airline": "델타항공",
+ "connection_label": "델타 커넥션",
+ "connection_desc": "스카이웨스트항공이 델타 편명(DL)으로 운항하는 지역 노선",
+ "index_sub": "델타항공 · 국내선 연계 {cities}개 도시 · 인천 직항 매일",
+ "lead": "델타항공의 미국 서부 허브입니다. 인천 직항(델타 매일)에서 이어지는 미국 국내선 가운데, 스카이웨스트항공이 델타 편명으로 운항하는 델타 커넥션 노선을 유타주 안과 밖으로 나눠 정리합니다.",
+ "collect": {
+  "code": "SLC",
+  "airline_prefix": "DL",
+  "connection_name": "Delta Connection",
+  "home_state": "UT",
+  "utc_offset": -7,
+  "exclude_flights": ["DL8953"]
+ },
+ "intl": {
+  "hub": "americas",
+  "out": {"flight": "DL172", "kr_time": "18:40", "local_time": "13:52", "local_note": "SLC 도착(현지, 운항 편명 기록의 예정 시각)"},
+  "in": {"flight": "DL173", "kr_time": "16:20", "local_time": "10:50", "local_note": "SLC 출발(현지, 운항 편명 기록의 예정 시각)"},
+  "connect_after": "15:30",
+  "connect_note": "인천편 도착 1시간 38분 뒤(15:30)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 국제선→국내선 최소 연결 시간(입국 심사·짐 다시 부치기)은 항공사·날짜마다 달라 참고용입니다."
+ },
+ "watch": [
+  {"code": "CNY", "city_ko": "모압(캐니언랜즈)", "state_ko": "유타", "status": "겨울 운휴", "detail": "2026-10-01 재개(스카이웨스트·CRJ550, 하루 1왕복). 추수감사절 뒤 운휴, 2027년 3월 재개 예정(정확한 날짜 미정)", "source": "AirlineGeeks", "url": "https://airlinegeeks.com/2026/10/05/eas-switch-restores-service-at-utah-airport/"},
+  {"code": "VEL", "city_ko": "버널", "state_ko": "유타", "status": "델타 운항 없음", "detail": "SLC 출발은 화물기만 있음", "source": "운항 편명 기록", "url": ""},
+  {"code": "MRY", "city_ko": "몬터레이", "state_ko": "캘리포니아", "status": "신규 2026-12-19", "detail": "SLC–몬터레이 신규 취항", "source": "KSL", "url": "https://www.ksl.com/article/51632527/delta-skywest-add-4-new-routes-out-of-salt-lake-city-airport"},
+  {"code": "FLG", "city_ko": "플래그스태프", "state_ko": "애리조나", "status": "신규 2027-06-07", "detail": "하루 2회, 연중 운항, 스카이웨스트 CRJ-550", "source": "Delta News Hub", "url": "https://news.delta.com/delta-adds-new-nonstop-service-salt-lake-city-flagstaff-gateway-arizonas-iconic-outdoor"},
+  {"code": "WYS", "city_ko": "웨스트옐로스톤", "state_ko": "몬태나", "status": "여름 계절편", "detail": "여름철에만 운항(기간 확인 필요)", "source": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Salt_Lake_City_International_Airport"}
+ ],
+ "sources": [
+  {"name": "Flightradar24 SLC 출발 시간표", "what": "편명·운항 항공사·기종·예정 출발 시각(하루치)", "url": "https://www.flightradar24.com/data/airports/slc/departures"},
+  {"name": "솔트레이크시티 공항 「Domestic Flights by Airline」", "what": "항공사별 국내선 하루 출발 편수(월 단위, 교차 확인)", "url": "https://slcairport.com/airlines-flights/flight-schedule/domestic-flights-by-airline/"},
+  {"name": "인천국제공항공사 여객 출·도착 시간표", "what": "인천 출발·도착 시각(미주 허브)", "url": ""}
+ ]
+}

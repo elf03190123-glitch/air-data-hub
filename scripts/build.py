@@ -37,7 +37,8 @@ D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
 TOPOJSON_URL = "https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"  # 취항지 지도(route_map)에서만
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600"
              "&family=Noto+Serif+KR:wght@400;600&display=swap")
-ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js", "land-110m.json"]
+ASSETS = ["fontsize.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js", "land-110m.json", "airport.css", "airport.js"]
+AIRPORTS = ROOT / "airports"  # 허브공항 모니터링 (2026-12-11 EJ): airports/<slug>/airport.json + data/ → docs/airports/<slug>/
 
 
 def asset(name: str, prefix: str) -> str:
@@ -286,7 +287,155 @@ def rank_note(kind: str, rank: dict) -> str:
             '전년 대비는 전년 같은 기간과 비교합니다. 한국 출발 직항 횟수는 각 허브의 이번 주 공항 공식 시간표 값입니다.')
 
 
-def render_rank_page(hubs: list[dict], kind: str) -> str:
+def airport_box(airports: list[dict], pre: str) -> list[str]:
+    """목록 페이지의 '주요 허브공항 모니터링' 상자 — '순위 밖 나라의 허브' 상자와 같은 모양 (2026-12-11 EJ)."""
+    if not airports:
+        return []
+    links = []
+    for a in airports:
+        c, m = a["cfg"], a["meta"]
+        sub = c["index_sub"].format(cities=m["connection_cities"], flights=m["connection_flights"])
+        links.append(f'    <a class="rk-other" href="{pre}airports/{esc(c["slug"])}/">{esc(c["short"])} <span aria-hidden="true">›</span>'
+                     f'<small>{esc(sub)}</small></a>')
+    return ['  <section class="rk-box"><h2>주요 허브공항 모니터링</h2>',
+            '    <p class="rk-sub">미국 허브공항에서 한 항공사의 국내선으로 이어지는 도시를 정리합니다.</p>',
+            '  <div class="rk-others">', *links, "  </div></section>"]
+
+
+def load_airport(d: Path) -> dict:
+    cfg = json.loads((d / "airport.json").read_text(encoding="utf-8"))
+    conn = json.loads((d / "data" / "connections.json").read_text(encoding="utf-8"))
+    meta = json.loads((d / "data" / "meta.json").read_text(encoding="utf-8"))
+    return {"cfg": cfg, "conn": conn, "meta": meta}
+
+
+def intl_times(a: dict, hubs: list[dict]) -> dict:
+    """인천 직항 시각: 한국 쪽은 해당 허브의 공항 공식 시간표(schedule_week)에서, 현지 쪽은 airport.json 값."""
+    it = a["cfg"]["intl"]
+    out = {k: dict(it[k]) for k in ("out", "in")}
+    hub = next((h for h in hubs if h["cfg"]["slug"] == it["hub"]), None)
+    for k, d in (("out", "OUT"), ("in", "IN")):
+        if hub:
+            r = next((r for r in hub["data"]["schedule_week"] if r.get("dir") == d and r.get("flight") == out[k]["flight"]), None)
+            if r:
+                out[k]["kr_time"], out[k]["days"] = r["kr_time"], r.get("days", "")
+    return out
+
+
+def hhmm_bold(times: list[str], after: str) -> str:
+    return " ".join(f"<b>{t}</b>" if t >= after else t for t in times)
+
+
+def render_airport_page(a: dict, hubs: list[dict]) -> str:
+    """허브공항 모니터링 페이지: 핵심 지표 → 연계노선 지도 → 도시 표(같은 주/다른 주) → 목록 밖 노선 → 기준·출처."""
+    c, conn, m = a["cfg"], a["conn"], a["meta"]
+    pre = "../../"
+    it = intl_times(a, hubs)
+    after = c["intl"]["connect_after"]
+    st = c["state_ko"]
+    home = [r for r in conn if r["in_home"]]
+    away = [r for r in conn if not r["in_home"]]
+    states: dict = {}
+    for r in away:
+        states[r["state_ko"]] = states.get(r["state_ko"], 0) + 1
+    state_txt = " · ".join(f"{k} {v}" for k, v in sorted(states.items(), key=lambda x: (-x[1], x[0])))
+    day = f'{int(m["date"][5:7])}/{int(m["date"][8:])}({m["weekday"]})'
+    lab = c["connection_label"]
+
+    def row(r: dict) -> str:
+        cls = "home" if r["in_home"] else "out"
+        ml = f'{r["mainline_flights"]}편' if r["mainline_flights"] else '<span class="ap-muted">없음</span>'
+        return (f'      <tr class="{cls}"><td class="ap-city">{esc(r["city_ko"])}<small>{esc(r["airport_en"])}</small></td>'
+                f'<td class="ap-st">{esc(r["state_ko"])}</td><td>{esc(r["code"])}</td><td class="ap-n">{r["flights"]}</td>'
+                f'<td class="ap-times">{hhmm_bold(r["times"], after)}</td><td class="ap-ac ap-hide-sm">{esc(r["aircraft"])}</td>'
+                f'<td class="ap-n ap-hide-sm">{ml}</td></tr>')
+
+    def grp(rows: list[dict], cls: str, title: str) -> list[str]:
+        n = sum(r["flights"] for r in rows)
+        return [f'      <tr class="grp {cls}"><td colspan="7">{esc(title)} · {len(rows)}곳<small>하루 {n}편</small></td></tr>'] + [row(r) for r in rows]
+
+    def badge(s: str) -> str:
+        k = "new" if s.startswith("신규") else ("pause" if "운휴" in s or "계절" in s else "")
+        return f'<span class="ap-badge {k}">{esc(s)}</span>'
+
+    watch = [f'      <tr><td class="ap-city">{esc(w["city_ko"])}<small>{esc(w["code"])}</small></td><td class="ap-st">{esc(w["state_ko"])}</td>'
+             f'<td>{badge(w["status"])}</td><td>{esc(w["detail"])}</td>'
+             f'<td class="ap-hide-sm">{f"<a href=\"{esc(w["url"])}\">{esc(w["source"])}</a>" if w["url"] else esc(w["source"])}</td></tr>' for w in c["watch"]]
+    src = "".join(f'<li><span>{esc(s["name"])} <span class="ab-dl-m">· {esc(s["what"])}</span></span>'
+                  f'<span>{f"<a href=\"{esc(s["url"])}\">열기</a>" if s["url"] else ""}</span></li>' for s in c["sources"])
+    hub_short = c["short"].split()[0]
+    ap_data = {"hub": {"code": c["code"], "name": c["name"], "short": hub_short, "xy": c["xy"]}, "label": lab,
+               "land_url": asset("land-110m.json", pre),
+               "rows": [{k: r[k] for k in ("code", "city_ko", "state_ko", "in_home", "lat", "lon", "flights", "times", "aircraft", "mainline_flights")} for r in conn]}
+    o, i = it["out"], it["in"]
+    parts = [
+        head(f'{c["short"]} 허브공항 모니터링 — 항공 데이터 허브', f'{c["name"]} {c["airline"]} {lab} 국내선 연계 도시', pre),
+        f'<link rel="stylesheet" href="{asset("airport.css", pre)}">',
+        f'<script src="{D3_URL}"></script>',
+        f'<script src="{TOPOJSON_URL}"></script>',
+        "</head>", "<body>", '<div id="dash-root">', '<main class="hub-index ap-page">',
+        f'  <div class="ab-topbar"><p class="ab-crumb"><a href="{pre}">‹ 항공 데이터 허브</a></p>{FS_PILL}</div>',
+        f'  <h1 class="ab-title">{esc(c["short"])} 허브공항 모니터링</h1>',
+        f'  <p class="ab-lead">{esc(c["lead"])}</p>',
+        '  <div class="ap-kpis">',
+        f'    <div class="ap-kpi"><span>{esc(lab)} 국내 도시</span><b>{m["connection_cities"]}<small>곳</small></b><i>{esc(day)} 하루 운항 기준</i></div>',
+        f'    <div class="ap-kpi"><span>{esc(st)}주 안 · 밖</span><b>{len(home)} · {len(away)}</b><i>{esc(st)}주 밖은 {len(states)}개 주</i></div>',
+        f'    <div class="ap-kpi"><span>하루 출발</span><b>{m["connection_flights"]}<small>편</small></b><i>{esc(lab)}만, 본사 편 제외</i></div>',
+        f'    <div class="ap-kpi"><span>인천 직항</span><b>{esc(o["flight"])}<small>{esc(o.get("days", "매일"))}</small></b>'
+        f'<i>인천 {esc(o["kr_time"])} → {esc(c["code"])} {esc(o["local_time"])}<br>귀국 {esc(i["flight"])} {esc(c["code"])} {esc(i["local_time"])} → 인천 {esc(i["kr_time"])}(다음 날)</i></div>',
+        "  </div>",
+        '  <section class="rk-box">',
+        f'    <h2>{esc(lab)} 연계노선 지도</h2>',
+        f'    <p class="rk-sub">{esc(c["code"])}에서 출발하는 {esc(lab)} 국내선입니다. 선이 굵을수록 하루 편수가 많습니다. 점이나 선에 마우스를 올리면 편수·출발 시각·기종이 나옵니다.</p>',
+        '    <div id="ap-map" class="ap-map"></div>',
+        f'    <div class="ap-legend"><span><i class="ap-sw-hub"></i>{esc(c["short"])}</span><span><i class="ap-sw-home"></i>{esc(st)}주 안</span>'
+        f'<span><i class="ap-sw-out"></i>{esc(st)}주 밖</span></div>',
+        "  </section>",
+        '  <section class="rk-box">',
+        f'    <h2>{esc(lab)} 국내선 {m["connection_cities"]}개 도시</h2>',
+        f'    <p class="rk-sub">{esc(c["connection_desc"])}입니다. 출발 시각은 {esc(c["code"])} 현지 시각, 편수는 {esc(day)} 하루 기준입니다. '
+        f'<b>굵은 시각</b>은 인천편 당일 연결 후보입니다.</p>',
+        '    <div class="ap-filter" role="group" aria-label="보기">'
+        f'<button type="button" data-f="all" aria-pressed="true">전체 {len(conn)}</button>'
+        f'<button type="button" data-f="home" aria-pressed="false">{esc(st)}주 안 {len(home)}</button>'
+        f'<button type="button" data-f="out" aria-pressed="false">{esc(st)}주 밖 {len(away)}</button></div>',
+        f'    <p class="ap-states">{esc(st)}주 밖 {len(states)}개 주: {esc(state_txt)}</p>',
+        '    <div class="rk-wrap"><table id="ap-table" class="ap-table" data-f="all">',
+        '      <thead><tr><th>도시</th><th>주</th><th>공항</th><th class="ap-n">하루</th><th>출발 시각(현지)</th>'
+        '<th class="ap-hide-sm">기종</th><th class="ap-n ap-hide-sm">델타 본사 편</th></tr></thead>',
+        "      <tbody>",
+        *grp(home, "home", f"{st}주 안"), *grp(away, "out", f"{st}주 밖"),
+        "      </tbody>", "    </table></div>",
+        f'    <p class="rk-note">{esc(c["intl"]["connect_note"])} 같은 날 델타 편명으로 가는 미국 국내 도시는 모두 {m["domestic_cities_all"]}곳으로, '
+        f'{esc(lab)} {m["connection_cities"]}곳(그중 {m["both_cities"]}곳은 델타 본사 편도 운항)과 델타 본사 편만 가는 {m["mainline_only_cities"]}곳입니다.</p>',
+        "  </section>",
+        '  <section class="rk-box">',
+        f'    <h2>목록 밖 {esc(st)}주 공항 · 신규·계절 노선</h2>',
+        f'    <p class="rk-sub">{esc(day)} 하루 운항에 없어 위 {m["connection_cities"]}곳에 들지 않은 곳입니다.</p>',
+        '    <div class="rk-wrap"><table class="ap-table">',
+        '      <thead><tr><th>도시</th><th>주</th><th>상태</th><th>내용</th><th class="ap-hide-sm">출처</th></tr></thead>',
+        "      <tbody>", *watch, "      </tbody>", "    </table></div>",
+        "  </section>",
+        '  <section class="rk-box">',
+        "    <h2>기준 · 출처 · 내려받기</h2>",
+        f'    <p class="rk-sub">편명이 {esc(c["collect"]["airline_prefix"])}로 시작하고 {esc(lab)}로 운항하는 미국 국내선만 셉니다. '
+        f'공항이 공개하는 항공사별 표는 지역 항공사가 여러 항공사 이름으로 운항하는 편을 합쳐 보여 줘, 노선 목록은 편명 기록으로 정했습니다. '
+        f'인천 쪽 시각은 인천국제공항공사 시간표, {esc(c["code"])} 쪽 시각은 편명 기록의 예정 시각입니다. {esc(m["collected_at"][:10])} 조회.</p>',
+        f'    <ul class="ab-dl">{src}'
+        f'<li><span>{esc(lab)} 도시 목록 <span class="ab-dl-m">· {len(conn)}행 · {esc(m["date"])}</span></span>'
+        '<span><a href="data/connections.csv" download>CSV</a><a href="data/connections.json">JSON</a></span></li></ul>',
+        "  </section>",
+        "</main>",
+        '<footer class="site-foot">', "  <span>Prepared by EJ</span>", f'  <span>{esc(lab)} 운항 기준 {esc(m["date"])}</span>', "</footer>",
+        "</div>",
+        f"<script>window.AP={json.dumps(ap_data, ensure_ascii=False)};</script>",
+        f'<script src="{asset("airport.js", pre)}"></script>',
+        "</body>", "</html>",
+    ]
+    return "\n".join(parts) + "\n"
+
+
+def render_rank_page(hubs: list[dict], kind: str, airports: list[dict] | None = None) -> str:
     """인덱스 페이지: 순위표가 곧 허브 목록. kind = kto(한국인 목적지, 메인) | air(출발 국가별 항공 여객) — 2026-12-09 EJ."""
     K = RANK_KINDS[kind]
     pre = K["prefix"]
@@ -366,6 +515,7 @@ def render_rank_page(hubs: list[dict], kind: str) -> str:
     ]
     if others:
         parts += [f'  <section class="rk-box"><h2>{esc(K["others_title"])}</h2>', '  <div class="rk-others">', *others, "  </div></section>"]
+    parts += airport_box(airports or [], pre)
     parts += [
         "</main>",
         '<footer class="site-foot">',
@@ -383,9 +533,15 @@ def render_rank_page(hubs: list[dict], kind: str) -> str:
 def main() -> None:
     check_only = "--check" in sys.argv
     hubs = sorted((load_hub(d) for d in HUBS.iterdir() if (d / "hub.json").exists()), key=lambda h: (h["cfg"].get("order", 99), h["cfg"]["slug"]))
-    files: dict[str, str] = {"index.html": render_rank_page(hubs, "air"), f"{KTO_PAGE}/index.html": render_rank_page(hubs, "kto"),
-                             f"{INB_PAGE}/index.html": render_rank_page(hubs, "inb"),
+    airports = sorted((load_airport(d) for d in AIRPORTS.iterdir() if (d / "airport.json").exists()), key=lambda a: (a["cfg"].get("order", 99), a["cfg"]["slug"])) if AIRPORTS.exists() else []
+    files: dict[str, str] = {"index.html": render_rank_page(hubs, "air", airports), f"{KTO_PAGE}/index.html": render_rank_page(hubs, "kto", airports),
+                             f"{INB_PAGE}/index.html": render_rank_page(hubs, "inb", airports),
                              f"{OLD_AIR_PAGE}/index.html": redirect_page("../")}
+    for a in airports:
+        slug = a["cfg"]["slug"]
+        files[f"airports/{slug}/index.html"] = render_airport_page(a, hubs)
+        files[f"airports/{slug}/data/connections.json"] = json.dumps(a["conn"], ensure_ascii=False, indent=1) + "\n"
+        files[f"airports/{slug}/data/connections.csv"] = to_csv([{**r, "times": " ".join(r["times"])} for r in a["conn"]])
     for a in ASSETS:
         files[f"assets/{a}"] = (TPL / a).read_text(encoding="utf-8")
     for h in hubs:

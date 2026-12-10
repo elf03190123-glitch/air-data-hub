@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-10",
+ "weekday": "목",
+ "collected_at": "2026-12-10 08:20",
+ "connection_cities": 43,
+ "home_cities": 2,
+ "connection_flights": 84,
+ "domestic_cities_all": 86,
+ "mainline_only_cities": 43,
+ "both_cities": 16,
+ "skipped_count": 1,
+ "source": "Flightradar24 공항 출발 시간표"
+}

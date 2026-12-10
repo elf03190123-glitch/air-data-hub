@@ -1,0 +1,44 @@
+﻿code,city_ko,state_ko,state,in_home,airport_en,lat,lon,flights,times,aircraft,operator,mainline_flights
+SGU,세인트조지,유타,UT,True,St. George Regional Airport,37.03,-113.51,5,11:10 13:30 15:35 17:15 20:45,CRJ-550/700/E175,SkyWest Airlines,0
+CDC,시더시티,유타,UT,True,Cedar City Regional Airport,37.701,-113.098,2,07:49 17:15,CRJ-550/700,SkyWest Airlines,0
+RNO,리노,네바다,NV,False,Reno Tahoe International Airport,39.4991,-119.768,2,08:15 16:00,E175,SkyWest Airlines,2
+EKO,엘코,네바다,NV,False,Elko Regional Airport,40.8249,-115.791,2,13:30 21:30,CRJ-550/700,SkyWest Airlines,0
+OMA,오마하,네브래스카,NE,False,Omaha Eppley Airfield,41.3032,-95.894,2,13:40 20:40,E175,SkyWest Airlines,0
+ABQ,앨버커키,뉴멕시코,NM,False,Albuquerque International Airport,35.0402,-106.609,3,10:00 16:05 20:58,E175,SkyWest Airlines,0
+GTF,그레이트폴스,몬태나,MT,False,Great Falls International Airport,47.4827,-111.37,3,10:55 15:57 20:46,E175,SkyWest Airlines,0
+MSO,미줄라,몬태나,MT,False,Missoula International Airport,46.9163,-114.09,2,10:50 16:00,E175,SkyWest Airlines,1
+BIL,빌링스,몬태나,MT,False,Billings Logan International Airport,45.8086,-108.5399,2,10:45 16:12,E175,SkyWest Airlines,1
+HLN,헬레나,몬태나,MT,False,Helena Regional Airport,46.6068,-111.982,2,10:50 20:59,E175,SkyWest Airlines,0
+BZN,보즈먼,몬태나,MT,False,Bozeman Yellowstone International Airport,45.7784,-111.153,1,16:20,E175,SkyWest Airlines,2
+BTM,뷰트,몬태나,MT,False,Butte Bert Mooney Airport,45.9511,-112.4939,1,15:40,CRJ-550/700,SkyWest Airlines,0
+FCA,캘리스펠(글레이셔 국립공원),몬태나,MT,False,Kalispell Glacier Park International Airport,48.3106,-114.2561,1,15:41,E175,SkyWest Airlines,2
+SUN,선밸리(헤일리),아이다호,ID,False,Hailey Friedman Memorial Airport,43.5058,-114.2976,3,10:59 13:32 21:05,E175,SkyWest Airlines,0
+IDA,아이다호폴스,아이다호,ID,False,Idaho Falls Regional Airport,43.5137,-112.07,2,11:04 17:10,E175,SkyWest Airlines,1
+TWF,트윈폴스,아이다호,ID,False,Twin Falls Magic Valley Regional Airport,42.4818,-114.487,2,11:20 21:20,CRJ-550/700,SkyWest Airlines,0
+PIH,포카텔로,아이다호,ID,False,Pocatello Regional Airport,42.9098,-112.595,2,09:30 20:45,CRJ-550/700,SkyWest Airlines,0
+LWS,루이스턴,아이다호,ID,False,Lewiston Nez Perce County Airport,46.3745,-117.015,1,10:50,E175,SkyWest Airlines,0
+BOI,보이시,아이다호,ID,False,Boise Airport,43.5644,-116.222,1,20:40,E175,SkyWest Airlines,4
+XNA,페이엇빌·벤턴빌,아칸소,AR,False,Bentonville Northwest Arkansas National Airport,36.2819,-94.3068,2,13:44 20:44,E175,SkyWest Airlines,0
+LIT,리틀록,아칸소,AR,False,Little Rock Clinton National Airport,34.7294,-92.2243,1,13:20,E175,SkyWest Airlines,0
+TUS,투손,애리조나,AZ,False,Tucson International Airport,32.1161,-110.941,3,09:30 15:00 20:40,E175,SkyWest Airlines,0
+EUG,유진,오리건,OR,False,Eugene Airport,44.1246,-123.211,3,10:45 15:00 22:51,E175,SkyWest Airlines,0
+RDM,레드먼드(벤드),오리건,OR,False,Redmond Municipal Airport,44.2541,-121.1505,2,10:45 22:55,E175,SkyWest Airlines,0
+MFR,메드퍼드,오리건,OR,False,Medford Rogue Valley International Airport,42.3742,-122.873,2,10:45 22:52,E175,SkyWest Airlines,0
+OKC,오클라호마시티,오클라호마,OK,False,Oklahoma City Will Rogers World Airport,35.3922,-97.598,2,09:25 20:40,E175,SkyWest Airlines,0
+TUL,털사,오클라호마,OK,False,Tulsa International Airport,36.1955,-95.8861,1,20:55,E175,SkyWest Airlines,0
+JAC,잭슨홀,와이오밍,WY,False,Jackson Hole Airport,43.6073,-110.737,1,18:15,E175,SkyWest Airlines,2
+PSC,파스코(트라이시티스),워싱턴,WA,False,Pasco Tri-Cities Airport,46.2647,-119.119,2,10:50 15:39,E175,SkyWest Airlines,1
+GEG,스포캔,워싱턴,WA,False,Spokane International Airport,47.6169,-117.5398,1,08:00,E175,SkyWest Airlines,4
+FAT,프레즈노,캘리포니아,CA,False,Fresno Yosemite International Airport,36.7762,-119.718,4,08:00 10:55 15:50 20:40,E175,SkyWest Airlines,0
+SBA,샌타바버라,캘리포니아,CA,False,Santa Barbara Municipal Airport,34.4262,-119.841,3,10:55 15:00 21:05,E175,SkyWest Airlines,0
+OAK,오클랜드,캘리포니아,CA,False,Oakland International Airport,37.7213,-122.22,3,10:45 15:20 22:50,E175,SkyWest Airlines,0
+PSP,팜스프링스,캘리포니아,CA,False,Palm Springs International Airport,33.8297,-116.506,3,10:45 15:40 20:40,E175,SkyWest Airlines,0
+BUR,버뱅크,캘리포니아,CA,False,Burbank Bob Hope Airport,34.2007,-118.358,2,07:45 15:14,E175,SkyWest Airlines,2
+STS,샌타로자(소노마),캘리포니아,CA,False,Santa Rosa Sonoma County Airport,38.5089,-122.8117,2,09:25 15:00,E175,SkyWest Airlines,0
+LGB,롱비치,캘리포니아,CA,False,Long Beach Airport,33.8177,-118.151,1,15:12,E175,SkyWest Airlines,2
+SJC,산호세,캘리포니아,CA,False,San Jose International Airport,37.3627,-121.929,1,07:54,E175,SkyWest Airlines,3
+SNA,오렌지카운티(샌타애나),캘리포니아,CA,False,Santa Ana John Wayne Airport,33.6757,-117.868,1,17:16,E175,SkyWest Airlines,4
+ONT,온타리오,캘리포니아,CA,False,Ontario International Airport,34.056,-117.601,1,15:29,E175,SkyWest Airlines,2
+COS,콜로라도스프링스,콜로라도,CO,False,Colorado Springs Airport,38.8058,-104.7,2,15:41 20:40,E175,SkyWest Airlines,0
+GJT,그랜드정크션,콜로라도,CO,False,Grand Junction Regional Airport,39.1224,-108.526,1,11:30,CRJ-550/700,SkyWest Airlines,0
+AUS,오스틴,텍사스,TX,False,Austin Bergstrom International Airport,30.1945,-97.6698,1,10:55,E175,SkyWest Airlines,3

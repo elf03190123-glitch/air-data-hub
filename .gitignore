@@ -3,3 +3,4 @@ __pycache__/
 hubs/*/collect_last.txt
 hubs/*/make_flights_last.txt
 research/
+airports/*/collect_last.txt

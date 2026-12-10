@@ -46,6 +46,10 @@
 | `scripts/inbound_rank.py` | `inbound/` 방한 외국인 국적별 순위 계산(시장 통계 사이트의 `korea-inbound.json` → `data/inbound_rank.json`) | 직접 |
 | `data/inbound_rank.json` | 방한 외국인 국적별 순위 데이터(상위 20·전체 순위·외래객 합계) | **`inbound_rank.py`로만** |
 | `docs/` | 빌드 결과(배포됨) | **직접 고치지 않음** |
+| `airports/<slug>/airport.json`, `places.json` | 허브공항 모니터링 설정(공항·항공사·문구·인천 직항·목록 밖 노선 `watch`·출처)과 공항 코드 → 주·도시 한글 이름 | 직접 |
+| `airports/<slug>/data/connections.json`, `meta.json` | 연계노선 도시·하루 편수·출발 시각·기종 | **`collect_airport.py`로만** |
+| `scripts/collect_airport.py` | 허브공항 하루치 연계노선 수집(FR24 출발 시간표, 편명 앞 두 글자로 항공사 확인) | 직접 |
+| `template/airport.css`, `airport.js` | 허브공항 모니터링 페이지 스타일·지도·표 걸러 보기 | 직접 |
 | `research/<주제>/` | 허브에 넣기 전 조사 자료(README·CSV·스크립트). `.gitignore`로 공개 저장소에서 뺌 — 허브 형식이 정해지면 `hubs/`로 옮긴다 | 직접 |
 
 ### hub.json 주요 키
@@ -74,6 +78,7 @@ python -I scripts/make_flights.py <slug>           # aircraft.json 이 있는 �
 python -I scripts/outbound_rank.py --check|--update  # outbound/ 순위 (--src <로컬 korea-outbound.json>)
 python -I scripts/air_rank.py --check|--update       # 메인 순위 (--src <로컬 region-country.json>)
 python -I scripts/inbound_rank.py --check|--update   # inbound/ 순위 (--src <로컬 korea-inbound.json>)
+python -I scripts/collect_airport.py <slug>         # 허브공항 모니터링: 어제(현지) 하루 연계노선. --date YYYY-MM-DD, --src <json 폴더>
 python -I scripts/build.py                          # docs/ 다시 만들기 + 금지 문자열 검사
 python -I -m http.server 8766 --directory docs      # 로컬 확인
 git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
@@ -201,12 +206,17 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 그리기: `hub.js`의 `drawRouteMap()`(d3 메르카토르, 공항 범위에 맞춤, 너무 확대되지 않게 축척 상한). 해안선은 `assets/land-110m.json`, topojson 라이브러리는 cdnjs(지도 켠 허브만 불러옴). 글자는 rem 기준이라 글자 크기 단추·창 크기에 맞춰 다시 그린다. 이름이 겹치면 운항이 적은 쪽부터 숨긴다(직항 없는 수도 공항 이름이 가장 먼저 숨음). 경도 180°를 넘는 허브(미주)는 한국에서 동쪽으로 이어지게 지도 중심을 돌린다. 공항·노선에 마우스를 올리면 운항 항공사를 2글자 코드와 함께 '코드 이름 주 n회'로 많은 순으로 보여 준다(코드는 편명 앞 두 글자, 출발 공항 단추를 고르면 그 공항 기준, 2026-12-09 EJ).
 - 2026-12-10 사용자 요청: **미주 국내선 허브공항 연계노선 조사**를 시작했다(미주 직항이 닿는 미국 허브공항에서 특정 항공사 국내선으로 이어지는 도시). 첫 대상은 솔트레이크시티 SLC 델타.
   - 사용자가 말한 '43개 도시' = SLC의 **델타 커넥션(스카이웨스트 운항) 미국 국내 목적지**(2026-12-10 하루 기준 43곳, 유타주 내 2·유타주 외 41). 같은 날 델타 편명 국내 목적지는 86곳(커넥션 43 + 본사 편만 43).
-  - SLC 공항 공식 「항공사별 국내선」 표는 스카이웨스트(OO) 열에 델타 커넥션과 유나이티드 익스프레스가 섞여 있어 목록 확정에 못 쓴다. 편명(DL)·운항사는 FR24 SLC 출발 시간표로 가렸다. FR24는 'Delta Connection' 표기에 다른 항공사 편(예: AA6338)이 섞일 때가 있어 편명 앞 두 글자 DL로 한 번 더 거른다.
+  - SLC 공항 공식 「항공사별 국내선」 표는 스카이웨스트(OO) 열에 델타 커넥션과 유나이티드 익스프레스가 섞여 있어 목록 확정에 못 쓴다. 편명(DL)·운항사는 FR24 SLC 출발 시간표로 가렸다. FR24는 'Delta Connection' 표기에 다른 항공사 편명이 섞일 때가 있어 편명 앞 두 글자 DL로 한 번 더 거른다.
   - 결과·출처·방법: `research/slc-delta-connection/README.md`. 허브에 어떤 형식으로 넣을지는 아직 정하지 않았다(정하면 시안부터).
 - 2026-12-11 사용자 요청("한국인 목적지 순위 페이지처럼, 방한 외국인 정보도 간략히"): **세 번째 인덱스 `inbound/` 「방한 외국인 국적별 순위」**를 추가했다.
   - 기준: 관광공사 「전체국가통계」 입국(법무부 출입국 자료), 국적별 외래객(교포 제외, 국제연합 여권 제외), 최신월까지 그해 1월부터 누적(시차 없음, 2026-12 현재 1~10월). 중국은 한국계 중국인 포함 국가 합계. 출처 JSON은 시장 통계 사이트 `korea-inbound.json`.
   - 같은 디자인·같은 함수(`render_rank_page(hubs, "inb")`). 열 이름은 국적·입국자. 허브 연결은 `rank_countries`(관광공사 목적지 순위와 같음), 직항 횟수는 한국 출발 주간 값. 주석에 외래객 전체·전년 대비·상위 20개국 비중.
   - 전환 단추가 세 개(출발 항공 여객 | 한국인 목적지 | 방한 외국인)가 되어, 좁은 화면(≤40rem)에서는 알약 대신 세 칸 격자로 바꿨다(`tokens.css`, 단어 단위 줄바꿈).
   - 갱신: 방한 외래객 원자료 xlsx는 EJ가 넣는 달만 갱신된다 → 시장 통계 월간 자동화 2-1에서 `inbound_rank.py --update` → 빌드 → 푸시.
+- 2026-12-11 사용자 요청: 메인 세 순위 페이지 맨 아래에 **'주요 허브공항 모니터링'** 상자('순위 밖 나라의 허브'와 같은 모양)를 두고, 공항별 페이지 `docs/airports/<slug>/`를 만든다(`build.py`의 `airport_box`·`render_airport_page`). 첫 공항은 SLC(델타 커넥션 43개 도시, 12/10 기준).
+  - 페이지: 핵심 지표 4개(연계 도시·주 안/밖·하루 편수·인천 직항) → 연계노선 지도(같은 주 주황, 다른 주 파랑) → 도시 표(전체/주 안/주 밖 걸러 보기, 인천편 도착 뒤 `connect_after` 이후 출발 시각 굵게) → 목록 밖 노선(`watch`) → 기준·출처·내려받기.
+  - 이 페이지의 현지 출발 시각은 공항 공식 시간표가 아니라 편명 기록(FR24)이다. 공항이 항공사별 시각표를 내지 않아서이며, 페이지에 기준을 적어 둔다. 인천 쪽 시각은 미주 허브의 공항 공식 시간표에서 읽는다(`intl.hub`).
+  - 새 공항 추가: `airports/<slug>/airport.json`·`places.json`을 만들고 `collect_airport.py <slug>` → 빌드. `research/slc-delta-connection/`은 이 페이지의 원조사 기록이다.
+  - 다른 세션이 같은 저장소에서 `git add -A`로 작업 중 파일을 커밋한 일이 있었다(12/11, 곧바로 되돌림). 커밋 전 `git status`로 남의 작업 파일이 섞이지 않았는지 본다.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.
