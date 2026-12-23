@@ -185,10 +185,30 @@ a.rk-chip:hover { background: color-mix(in srgb, var(--chart-1) 22%, transparent
 .rk-other:hover { border-color: var(--color-fg-muted); }
 .rk-other small { display: block; color: var(--color-fg-muted); font-size: 0.68rem; margin-top: 0.1rem; }
 .hub-index + .site-foot { font-size: 0.68rem; }
+/* 지역별 허브 표 (regions/, 2026-12-23) */
+.rg-table tr.rg-row td { background: color-mix(in srgb, var(--color-fg) 5%, transparent); font-weight: 600; font-size: 0.78rem; padding: 0.35rem 0.5rem; border-bottom: 0; }
+.rg-table tr.rg-row td span { font-weight: 400; color: var(--color-fg-muted); margin-left: 0.45rem; font-size: 0.72rem; }
+.rg-table .rk-h { white-space: nowrap; }
+.rg-ct { color: var(--color-fg-muted); font-size: 0.72rem; line-height: 1.4; }
+.rg-w { white-space: nowrap; width: 24%; }
+.rg-w .rk-bar { width: 55%; }
+.rg-n { text-align: right; white-space: nowrap; }
+#rk-table th.rg-n { text-align: right; }
+.rg-ct2 { display: none; }
+.rg-wk { font-size: 0.72rem; color: var(--color-fg-muted); white-space: nowrap; }
+.rg-wk.stale, .rg-stale-key { color: #b45309; }
+
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 40rem) {
   .rk-box { padding: var(--cds-pad-md); }
-  .rk-switch { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; border-radius: 0.6rem; }
+  .rk-switch { display: grid; grid-template-columns: repeat(2, 1fr); width: 100%; border-radius: 0.6rem; }
+  .rk-switch a:nth-child(3) { border-left: 0; }
+  .rk-switch a:nth-child(n+3) { border-top: 1px solid var(--color-border-line); }
+  .rg-hs { display: none; }
+  .rg-table .rk-chip { white-space: nowrap; }
+  .rg-ct2 { display: block; color: var(--color-fg-muted); font-size: 0.68rem; line-height: 1.35; margin-top: 0.2rem; white-space: normal; }
+  .rg-table .rk-h { white-space: normal; }
+  .rg-table .rk-bar { display: none; }
   .rk-switch a { padding: 0.4rem 0.3rem; white-space: normal; word-break: keep-all; text-align: center; line-height: 1.3; display: flex; align-items: center; justify-content: center; }
   .rk-switch a small { display: none; }
   .rk-chip { white-space: normal; }

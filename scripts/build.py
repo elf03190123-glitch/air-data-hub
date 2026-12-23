@@ -25,6 +25,7 @@ import json
 import re
 import shutil
 import sys
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -201,6 +202,16 @@ KTO_PAGE = "outbound"  # 두 번째 인덱스(한국인 해외여행 목적지 �
 INB_RANK_FILE = ROOT / "data" / "inbound_rank.json"
 INB_PAGE = "inbound"  # 세 번째 인덱스(방한 외국인 국적별 순위) 폴더 (2026-12-11 EJ)
 OLD_AIR_PAGE = "air-traffic"  # 처음 만든 주소 — 메인으로 넘겨주는 페이지만 둔다
+REG_PAGE = "regions"  # 네 번째 인덱스(지역별 허브 표) 폴더 (2026-12-23 EJ)
+REGIONS = [  # 지역별 허브 묶음과 순서 (2026-12-23 EJ 확인). 여기 없는 새 허브는 '기타'로 나온다
+    ("동북아시아", ["japan", "china", "taiwan", "hong-kong", "macau", "mongolia"]),
+    ("동남아시아", ["vietnam", "thailand", "philippines", "singapore", "indonesia", "malaysia", "cambodia"]),
+    ("유럽·중동", ["europe"]),
+    ("미주", ["americas"]),
+    ("대양주", ["oceania"]),
+    ("중앙·서남아시아", ["south-asia", "central-asia"]),
+]
+STALE_DAYS = 21  # 기준 주간 시작일이 이보다 오래되면 주황으로 표시
 OLD_HUB_PAGES = {"middle-east-south-asia": "south-asia"}  # 옛 허브 주소 → 새 허브 (2026-12-23 EJ: 중동 3곳은 유럽·중동 허브로, 남은 허브는 서남아시아)
 
 
@@ -264,9 +275,9 @@ def redirect_page(to: str) -> str:
 
 def rank_switch(kind: str, prefix: str) -> str:
     items = [("air", prefix or "./", "출발 항공 여객 순위", "항공정보포털"), ("kto", f"{prefix}{KTO_PAGE}/", "한국인 목적지 순위", "관광공사"),
-             ("inb", f"{prefix}{INB_PAGE}/", "방한 외국인 순위", "관광공사")]
-    links = "".join(f'<a href="{href}"{" aria-current=\"page\"" if k == kind else ""}>{label} <small>{src}</small></a>' for k, href, label, src in items)
-    return f'  <nav class="rk-switch" aria-label="순위 기준">{links}</nav>'
+             ("inb", f"{prefix}{INB_PAGE}/", "방한 외국인 순위", "관광공사"), ("reg", f"{prefix}{REG_PAGE}/", "지역별 허브", "")]
+    links = "".join(f'<a href="{href}"{" aria-current=\"page\"" if k == kind else ""}>{label}{f" <small>{src}</small>" if src else ""}</a>' for k, href, label, src in items)
+    return f'  <nav class="rk-switch" aria-label="보기 기준">{links}</nav>'
 
 
 def rank_note(kind: str, rank: dict) -> str:
@@ -538,6 +549,66 @@ def render_rank_page(hubs: list[dict], kind: str, airports: list[dict] | None = 
     return "\n".join(parts) + "\n"
 
 
+def render_region_page(hubs: list[dict], airports: list[dict] | None = None) -> str:
+    """네 번째 인덱스: 지역별로 묶은 허브 표 (2026-12-23 EJ가 시안 ①을 고름)."""
+    pre = "../"
+    today = datetime.now(timezone(timedelta(hours=9))).date()
+    by_slug = {h["cfg"]["slug"]: h for h in hubs}
+    groups = [(name, [by_slug[s] for s in slugs if s in by_slug]) for name, slugs in REGIONS]
+    placed = {s for _, slugs in REGIONS for s in slugs}
+    rest = [h for h in hubs if h["cfg"]["slug"] not in placed]
+    if rest:
+        groups.append(("기타", rest))
+    stat = {}
+    for h in hubs:
+        out = [r for r in h["data"]["schedule_week"] if r.get("dir") == "OUT"]
+        wm = (h["data"]["week_meta"] or [{}])[0]
+        start = wm.get("start", "")
+        stale = bool(start) and (today - date.fromisoformat(start)).days > STALE_DAYS
+        stat[h["cfg"]["slug"]] = {"w": hub_weekly(h, all_dest=True), "ap": len({r["ph_code"] for r in out}),
+                                  "al": len({r["airline"] for r in out}), "week": wm.get("label", ""), "stale": stale}
+    mx = max(s["w"] for s in stat.values()) or 1
+    rows = []
+    for name, hs in groups:
+        if not hs:
+            continue
+        hs = sorted(hs, key=lambda h: -stat[h["cfg"]["slug"]]["w"])
+        tot = sum(stat[h["cfg"]["slug"]]["w"] for h in hs)
+        rows.append(f'      <tr class="rg-row"><td colspan="6">{esc(name)}<span>허브 {len(hs)} · 한국 출발 주 {tot:,}회</span></td></tr>')
+        for h in hs:
+            c, s = h["cfg"], stat[h["cfg"]["slug"]]
+            cs = c.get("rank_countries", [])
+            ctry = "·".join(cs) if len(cs) > 1 else ""
+            rows.append(f'      <tr class="has"><td class="rk-h"><a class="rk-chip" href="{pre}{esc(c["slug"])}/">{esc(c.get("nav_name", c["R"]))} 허브 <span aria-hidden="true">›</span></a>'
+                        f'{f"<small class=\"rg-ct2\">{esc(ctry)}</small>" if ctry else ""}</td>'
+                        f'<td class="rg-ct rg-hs">{esc(ctry)}</td>'
+                        f'<td class="rg-w"><span class="rk-bar"><i style="width:{s["w"] / mx * 100:.1f}%"></i></span><span class="rk-num">{s["w"]:,}</span></td>'
+                        f'<td class="rg-n rg-hs">{s["ap"]}</td><td class="rg-n rg-hs">{s["al"]}</td>'
+                        f'<td class="rg-wk rg-hs{" stale" if s["stale"] else ""}">{esc(s["week"])}</td></tr>')
+    n_hubs = sum(len(hs) for _, hs in groups)
+    parts = [
+        head("항공 데이터 허브 — 지역별 허브", "지역별로 묶은 나라별 한국 직항 운항·기종·좌석 데이터 허브", pre),
+        "</head>", "<body>", '<div id="dash-root">', '<main class="hub-index">',
+        f'  <div class="ab-topbar">{FS_PILL}</div>',
+        '  <h1 class="ab-title">항공 데이터 허브</h1>',
+        '  <p class="ab-lead">지역을 골라 나라별 허브로 바로 들어갑니다. 각 허브는 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.</p>',
+        rank_switch("reg", pre),
+        '  <section class="rk-box" aria-labelledby="rk-title">',
+        f'    <h2 id="rk-title">지역별 항공 데이터 허브 · 허브 {n_hubs}곳</h2>',
+        '    <p class="rk-sub">허브 이름을 누르면 그 허브로 갑니다. 숫자는 각 허브의 기준 주간(공항 공식 시간표) 한국 출발 직항 횟수입니다.</p>',
+        '    <div class="rk-wrap"><table id="rk-table" class="rg-table" data-f="all">',
+        '      <thead><tr><th>허브</th><th class="rg-hs">나라·지역</th><th>한국 출발 직항(주)</th><th class="rg-n rg-hs">취항 공항</th><th class="rg-n rg-hs">항공사</th><th class="rg-hs">기준 주간</th></tr></thead>',
+        "      <tbody>", *rows, "      </tbody>", "    </table></div>",
+        f'    <p class="rk-note">취항 공항·항공사는 한국 출발편 기준입니다. 공동운항은 실제 운항 항공사로만 셉니다. '
+        f'<span class="rg-stale-key">주황</span> 기준 주간은 스케줄을 받은 지 {STALE_DAYS}일이 넘은 허브입니다.</p>',
+        "  </section>",
+    ]
+    parts += airport_box(airports or [], pre)
+    parts += ["</main>", '<footer class="site-foot">', "  <span>Prepared by EJ</span>",
+              "  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>", "</footer>", "</div>", "</body>", "</html>"]
+    return "\n".join(parts) + "\n"
+
+
 def main() -> None:
     check_only = "--check" in sys.argv
     hubs = sorted((load_hub(d) for d in HUBS.iterdir() if (d / "hub.json").exists()), key=lambda h: (h["cfg"].get("order", 99), h["cfg"]["slug"]))
@@ -545,6 +616,7 @@ def main() -> None:
     files: dict[str, str] = {"index.html": render_rank_page(hubs, "air", airports), f"{KTO_PAGE}/index.html": render_rank_page(hubs, "kto", airports),
                              f"{INB_PAGE}/index.html": render_rank_page(hubs, "inb", airports),
                              f"{OLD_AIR_PAGE}/index.html": redirect_page("../")}
+    files[f"{REG_PAGE}/index.html"] = render_region_page(hubs, airports)
     files.update({f"{old}/index.html": redirect_page(f"../{new}/") for old, new in OLD_HUB_PAGES.items()})
     for a in airports:
         slug = a["cfg"]["slug"]

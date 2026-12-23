@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>항공 데이터 허브 — 지역별 허브</title>
+<meta name="description" content="지역별로 묶은 나라별 한국 직항 운항·기종·좌석 데이터 허브">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="../assets/tokens.css?v=3014ef37">
+<script>try{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}catch(e){}</script>
+<script src="../assets/fontsize.js?v=6299d925" defer></script>
+<script src="../assets/lang.js?v=baa79b06"></script>
+
+</head>
+<body>
+<div id="dash-root">
+<main class="hub-index">
+  <div class="ab-topbar"><div class="ab-tools notranslate" translate="no"><div class="lang-pill" role="group" aria-label="언어 Language"><button type="button" data-lang="en" aria-pressed="true" lang="en" title="English" aria-label="English">EN</button><button type="button" data-lang="ko" aria-pressed="false" lang="ko" title="한국어" aria-label="한국어">한</button><button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-TW" title="繁體中文" aria-label="繁體中文">繁</button><button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-CN" title="简体中文" aria-label="简体中文">简</button></div><div class="fs-pill" role="group" aria-label="글자 크기"><button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button><button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button><button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>
+  <h1 class="ab-title">항공 데이터 허브</h1>
+  <p class="ab-lead">지역을 골라 나라별 허브로 바로 들어갑니다. 각 허브는 한국과 오가는 직항의 주간 운항·항공편 상세·기종별 좌석·신규 노선을 같은 형식으로 정리합니다.</p>
+  <nav class="rk-switch" aria-label="보기 기준"><a href="../">출발 항공 여객 순위 <small>항공정보포털</small></a><a href="../outbound/">한국인 목적지 순위 <small>관광공사</small></a><a href="../inbound/">방한 외국인 순위 <small>관광공사</small></a><a href="../regions/" aria-current="page">지역별 허브</a></nav>
+  <section class="rk-box" aria-labelledby="rk-title">
+    <h2 id="rk-title">지역별 항공 데이터 허브 · 허브 18곳</h2>
+    <p class="rk-sub">허브 이름을 누르면 그 허브로 갑니다. 숫자는 각 허브의 기준 주간(공항 공식 시간표) 한국 출발 직항 횟수입니다.</p>
+    <div class="rk-wrap"><table id="rk-table" class="rg-table" data-f="all">
+      <thead><tr><th>허브</th><th class="rg-hs">나라·지역</th><th>한국 출발 직항(주)</th><th class="rg-n rg-hs">취항 공항</th><th class="rg-n rg-hs">항공사</th><th class="rg-hs">기준 주간</th></tr></thead>
+      <tbody>
+      <tr class="rg-row"><td colspan="6">동북아시아<span>허브 6 · 한국 출발 주 3,581회</span></td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../japan/">일본 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:100.0%"></i></span><span class="rk-num">1,798</span></td><td class="rg-n rg-hs">29</td><td class="rg-n rg-hs">16</td><td class="rg-wk rg-hs">12/6~12/12</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../china/">중국 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:66.1%"></i></span><span class="rk-num">1,189</span></td><td class="rg-n rg-hs">39</td><td class="rg-n rg-hs">27</td><td class="rg-wk rg-hs">12/6~12/12</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../taiwan/">대만 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:19.3%"></i></span><span class="rk-num">347</span></td><td class="rg-n rg-hs">4</td><td class="rg-n rg-hs">13</td><td class="rg-wk rg-hs">12/6~12/12</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../hong-kong/">홍콩 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:10.2%"></i></span><span class="rk-num">184</span></td><td class="rg-n rg-hs">1</td><td class="rg-n rg-hs">10</td><td class="rg-wk rg-hs">12/8~12/14</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../macau/">마카오 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:2.1%"></i></span><span class="rk-num">38</span></td><td class="rg-n rg-hs">1</td><td class="rg-n rg-hs">4</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../mongolia/">몽골 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:1.4%"></i></span><span class="rk-num">25</span></td><td class="rg-n rg-hs">1</td><td class="rg-n rg-hs">5</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="rg-row"><td colspan="6">동남아시아<span>허브 7 · 한국 출발 주 1,051회</span></td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../vietnam/">베트남 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:26.1%"></i></span><span class="rk-num">470</span></td><td class="rg-n rg-hs">6</td><td class="rg-n rg-hs">14</td><td class="rg-wk rg-hs">12/6~12/12</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../thailand/">태국 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:9.7%"></i></span><span class="rk-num">174</span></td><td class="rg-n rg-hs">3</td><td class="rg-n rg-hs">11</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../philippines/">필리핀 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:9.5%"></i></span><span class="rk-num">171</span></td><td class="rg-n rg-hs">5</td><td class="rg-n rg-hs">9</td><td class="rg-wk rg-hs">12/8~12/14</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../singapore/">싱가포르 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:6.0%"></i></span><span class="rk-num">108</span></td><td class="rg-n rg-hs">1</td><td class="rg-n rg-hs">6</td><td class="rg-wk rg-hs">12/8~12/14</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../indonesia/">인도네시아 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:3.2%"></i></span><span class="rk-num">58</span></td><td class="rg-n rg-hs">3</td><td class="rg-n rg-hs">7</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../malaysia/">말레이시아 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:2.9%"></i></span><span class="rk-num">52</span></td><td class="rg-n rg-hs">2</td><td class="rg-n rg-hs">6</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../cambodia/">캄보디아 허브 <span aria-hidden="true">›</span></a></td><td class="rg-ct rg-hs"></td><td class="rg-w"><span class="rk-bar"><i style="width:1.0%"></i></span><span class="rk-num">18</span></td><td class="rg-n rg-hs">1</td><td class="rg-n rg-hs">3</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="rg-row"><td colspan="6">유럽·중동<span>허브 1 · 한국 출발 주 175회</span></td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../europe/">유럽·중동 허브 <span aria-hidden="true">›</span></a><small class="rg-ct2">영국·프랑스·독일·네덜란드·이탈리아·스페인·포르투갈·체코·오스트리아·헝가리·폴란드·핀란드·덴마크·튀르키예·아랍에미리트·카타르</small></td><td class="rg-ct rg-hs">영국·프랑스·독일·네덜란드·이탈리아·스페인·포르투갈·체코·오스트리아·헝가리·폴란드·핀란드·덴마크·튀르키예·아랍에미리트·카타르</td><td class="rg-w"><span class="rk-bar"><i style="width:9.7%"></i></span><span class="rk-num">175</span></td><td class="rg-n rg-hs">21</td><td class="rg-n rg-hs">13</td><td class="rg-wk rg-hs">12/23~12/29</td></tr>
+      <tr class="rg-row"><td colspan="6">미주<span>허브 1 · 한국 출발 주 285회</span></td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../americas/">미주 허브 <span aria-hidden="true">›</span></a><small class="rg-ct2">미국·캐나다·멕시코</small></td><td class="rg-ct rg-hs">미국·캐나다·멕시코</td><td class="rg-w"><span class="rk-bar"><i style="width:15.9%"></i></span><span class="rk-num">285</span></td><td class="rg-n rg-hs">18</td><td class="rg-n rg-hs">10</td><td class="rg-wk rg-hs stale">11/17~11/23</td></tr>
+      <tr class="rg-row"><td colspan="6">대양주<span>허브 1 · 한국 출발 주 118회</span></td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../oceania/">오세아니아 허브 <span aria-hidden="true">›</span></a><small class="rg-ct2">호주·뉴질랜드·괌(미국령)·북마리아나(사이판)·팔라우·피지</small></td><td class="rg-ct rg-hs">호주·뉴질랜드·괌(미국령)·북마리아나(사이판)·팔라우·피지</td><td class="rg-w"><span class="rk-bar"><i style="width:6.6%"></i></span><span class="rk-num">118</span></td><td class="rg-n rg-hs">5</td><td class="rg-n rg-hs">8</td><td class="rg-wk rg-hs">12/9~12/15</td></tr>
+      <tr class="rg-row"><td colspan="6">중앙·서남아시아<span>허브 2 · 한국 출발 주 32회</span></td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../south-asia/">서남아시아 허브 <span aria-hidden="true">›</span></a><small class="rg-ct2">인도·네팔·스리랑카</small></td><td class="rg-ct rg-hs">인도·네팔·스리랑카</td><td class="rg-w"><span class="rk-bar"><i style="width:1.0%"></i></span><span class="rk-num">18</span></td><td class="rg-n rg-hs">3</td><td class="rg-n rg-hs">3</td><td class="rg-wk rg-hs">12/23~12/29</td></tr>
+      <tr class="has"><td class="rk-h"><a class="rk-chip" href="../central-asia/">중앙아시아 허브 <span aria-hidden="true">›</span></a><small class="rg-ct2">카자흐스탄·키르기스스탄·투르크메니스탄</small></td><td class="rg-ct rg-hs">카자흐스탄·키르기스스탄·투르크메니스탄</td><td class="rg-w"><span class="rk-bar"><i style="width:0.8%"></i></span><span class="rk-num">14</span></td><td class="rg-n rg-hs">4</td><td class="rg-n rg-hs">3</td><td class="rg-wk rg-hs stale">11/15~11/21</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rk-note">취항 공항·항공사는 한국 출발편 기준입니다. 공동운항은 실제 운항 항공사로만 셉니다. <span class="rg-stale-key">주황</span> 기준 주간은 스케줄을 받은 지 21일이 넘은 허브입니다.</p>
+  </section>
+  <section class="rk-box"><h2>주요 허브공항 모니터링</h2>
+    <p class="rk-sub">미국 허브공항에서 한 항공사의 국내선으로 이어지는 도시를 정리합니다.</p>
+  <div class="rk-others">
+    <a class="rk-other" href="../airports/slc/">솔트레이크시티 SLC <span aria-hidden="true">›</span><small>델타항공 · 국내선 연계 43개 도시 · 인천 직항 매일</small></a>
+  </div></section>
+</main>
+<footer class="site-foot">
+  <span>Prepared by EJ</span>
+  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>
+</footer>
+</div>
+</body>
+</html>
