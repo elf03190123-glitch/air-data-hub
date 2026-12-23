@@ -85,10 +85,12 @@ LANG_PILL = ('<div class="lang-pill" role="group" aria-label="언어 Language">'
                        for k, t, n in [("en", "EN", "English"), ("ko", "한", "한국어"), ("zh-TW", "繁", "繁體中文"), ("zh-CN", "简", "简体中文")])
              + '</div>')
 # 글자 크기 알약 단추 (허브 머리말·목록 페이지 공통). 동작은 template/fontsize.js. 언어 단추와 한 묶음(번역하지 않음)
-FS_PILL = ('<div class="ab-tools notranslate" translate="no">' + LANG_PILL + '<div class="fs-pill" role="group" aria-label="글자 크기">'
+# 작성자 표기는 바닥글이 아니라 알약 단추 바로 위에 둔다 (2026-12-24 EJ)
+FS_PILL = ('<div class="ab-side"><p class="ab-by notranslate" translate="no">Prepared by EJ</p>'
+           '<div class="ab-tools notranslate" translate="no">' + LANG_PILL + '<div class="fs-pill" role="group" aria-label="글자 크기">'
            '<button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button>'
            '<button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button>'
-           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div>')
+           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>')
 
 
 def to_csv(rows: list[dict]) -> str:
@@ -192,7 +194,7 @@ def render_hub(hub: dict) -> str:
             + f'<script>window.DASH_SOURCES = {json.dumps(DATASETS)};\nwindow.HUB = {json.dumps(hub_js_cfg, ensure_ascii=False)};</script>\n'
             + f'<script src="{asset("dash-shim.js", "../")}"></script>\n</head>\n<body>\n<div id="dash-root">\n'
             + page
-            + f'<footer class="site-foot">\n  <span>Prepared by EJ</span>\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
+            + f'<footer class="site-foot">\n  <span>{esc(week_basis(hub))}</span>\n</footer>\n</div>\n'
             + f'<script src="{asset("hub.js", "../")}"></script>\n</body>\n</html>\n')
 
 
@@ -445,7 +447,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         '<span><a href="data/connections.csv" download>CSV</a><a href="data/connections.json">JSON</a></span></li></ul>',
         "  </section>",
         "</main>",
-        '<footer class="site-foot">', "  <span>Prepared by EJ</span>", f'  <span>{esc(lab)} 운항 기준 {esc(m["date"])}</span>', "</footer>",
+        '<footer class="site-foot">', f'  <span>{esc(lab)} 운항 기준 {esc(m["date"])}</span>', "</footer>",
         "</div>",
         f"<script>window.AP={json.dumps(ap_data, ensure_ascii=False)};</script>",
         f'<script src="{asset("airport.js", pre)}"></script>',
@@ -538,7 +540,6 @@ def render_rank_page(hubs: list[dict], kind: str, airports: list[dict] | None = 
     parts += [
         "</main>",
         '<footer class="site-foot">',
-        "  <span>Prepared by EJ</span>",
         "  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>",
         "</footer>",
         "</div>",
@@ -604,7 +605,7 @@ def render_region_page(hubs: list[dict], airports: list[dict] | None = None) -> 
         "  </section>",
     ]
     parts += airport_box(airports or [], pre)
-    parts += ["</main>", '<footer class="site-foot">', "  <span>Prepared by EJ</span>",
+    parts += ["</main>", '<footer class="site-foot">',
               "  <span>공항 공식 시간표(인천국제공항공사·한국공항공사) 기준</span>", "</footer>", "</div>", "</body>", "</html>"]
     return "\n".join(parts) + "\n"
 
