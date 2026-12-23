@@ -75,6 +75,76 @@
   "meaning": "스위스국제항공 (서울 노선 확인 필요)"
  },
  {
+  "code": "EY",
+  "category": "항공사",
+  "meaning": "에티하드항공 (아랍에미리트)"
+ },
+ {
+  "code": "EK",
+  "category": "항공사",
+  "meaning": "에미레이트항공 (아랍에미리트)"
+ },
+ {
+  "code": "QR",
+  "category": "항공사",
+  "meaning": "카타르항공"
+ },
+ {
+  "code": "LY",
+  "category": "항공사",
+  "meaning": "엘알 이스라엘항공 (2027 취항 예정)"
+ },
+ {
+  "code": "SV",
+  "category": "항공사",
+  "meaning": "사우디아 (2024 단항)"
+ },
+ {
+  "code": "MS",
+  "category": "항공사",
+  "meaning": "이집트항공 (공동운항)"
+ },
+ {
+  "code": "RJ",
+  "category": "항공사",
+  "meaning": "로열요르단항공 (공동운항)"
+ },
+ {
+  "code": "WY",
+  "category": "항공사",
+  "meaning": "오만항공 (공동운항)"
+ },
+ {
+  "code": "XY",
+  "category": "항공사",
+  "meaning": "플라이나스 (공동운항)"
+ },
+ {
+  "code": "AH",
+  "category": "항공사",
+  "meaning": "에어알제리 (공동운항)"
+ },
+ {
+  "code": "AT",
+  "category": "항공사",
+  "meaning": "로열에어모로코 (공동운항)"
+ },
+ {
+  "code": "BA",
+  "category": "항공사",
+  "meaning": "영국항공 (공동운항)"
+ },
+ {
+  "code": "IB",
+  "category": "항공사",
+  "meaning": "이베리아항공 (공동운항)"
+ },
+ {
+  "code": "LA",
+  "category": "항공사",
+  "meaning": "라탐항공 (공동운항)"
+ },
+ {
   "code": "ICN",
   "category": "공항",
   "meaning": "인천국제공항"
@@ -190,6 +260,31 @@
   "meaning": "자그레브"
  },
  {
+  "code": "AUH",
+  "category": "공항",
+  "meaning": "아부다비 자이드국제공항 (아랍에미리트 수도)"
+ },
+ {
+  "code": "DXB",
+  "category": "공항",
+  "meaning": "두바이국제공항"
+ },
+ {
+  "code": "DOH",
+  "category": "공항",
+  "meaning": "도하 하마드국제공항 (카타르 수도)"
+ },
+ {
+  "code": "RUH",
+  "category": "공항",
+  "meaning": "리야드 킹칼리드국제공항 (사우디 수도, 직항 없음)"
+ },
+ {
+  "code": "TLV",
+  "category": "공항",
+  "meaning": "텔아비브 벤구리온국제공항"
+ },
+ {
   "code": "77W",
   "category": "기종",
   "meaning": "B777-300ER"
@@ -228,6 +323,16 @@
   "code": "339",
   "category": "기종",
   "meaning": "A330-900neo"
+ },
+ {
+  "code": "388",
+  "category": "기종",
+  "meaning": "A380-800"
+ },
+ {
+  "code": "351",
+  "category": "기종",
+  "meaning": "A350-1000"
  },
  {
   "code": "(+1)",

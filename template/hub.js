@@ -965,6 +965,87 @@ function drawWinter() {
 }
 
 
+/* ===== 항공사별 (항공사 × 취항지 표, 2026-12-23 EJ) ===== */
+let alSel = null;
+function drawAirlines() {
+  const fd = dash.data('flight_detail');
+  if (fd.status !== 'ok') return;
+  const out = fd.data.filter((r) => r.dir === 'OUT' && r.source === '공항 공식');
+  const wsum = (rs) => rs.reduce((a, r) => a + Number(r.weekly || 0), 0);
+  const code = (r) => String(r.flight || '').replace(/\s+/g, '').slice(0, 2);
+  // 열: 이번 주 운항이 있는 취항지를 권역(week_groups 중 중점 묶음 제외) 순서로. 권역이 없으면 나라(dest.group)로 묶음
+  const used = new Set(out.map((r) => r.ph_code));
+  const DEST = HUB.dest || [];
+  const nameOf = (c) => { const d = DEST.find((x) => x.code === c); return d ? String(d.name).replace(/\(.*\)$/, '') : c; };
+  let regions = (HUB.week_groups || []).filter((g) => !g.tag).map((g) => ({ label: g.label, codes: g.codes.filter((c) => used.has(c)) }));
+  if (!regions.length) {
+    const m = new Map(); DEST.filter((d) => used.has(d.code)).forEach((d) => { const k = d.group || ''; if (!m.has(k)) m.set(k, []); m.get(k).push(d.code); });
+    regions = [...m].map(([label, codes]) => ({ label, codes }));
+  }
+  const seen = new Set(); regions.forEach((g) => { g.codes = g.codes.filter((c) => !seen.has(c) && seen.add(c)); });
+  const rest = DEST.map((d) => d.code).filter((c) => used.has(c) && !seen.has(c)).concat([...used].filter((c) => !DEST.some((d) => d.code === c) && !seen.has(c)));
+  if (rest.length) regions.push({ label: regions.length ? '기타' : '', codes: rest });
+  regions = regions.filter((g) => g.codes.length);
+  const cols = regions.flatMap((g) => g.codes);
+  const noFlight = DEST.filter((d) => !used.has(d.code)).map((d) => d.name);
+  // 행: 항공사(실제 운항 기준), 주간 운항 많은 순
+  const m = new Map(); out.forEach((r) => { const a = m.get(r.airline) || []; a.push(r); m.set(r.airline, a); });
+  const air = [...m].map(([a, rs]) => ({ a, c: code(rs[0]), rs, w: wsum(rs) })).sort((x, y) => y.w - x.w || x.a.localeCompare(y.a));
+  if (!alSel || !air.some((r) => r.a === alSel)) alSel = air.length ? air[0].a : null;
+  const total = wsum(out);
+  const base = dash.colors[0];
+  const cell = (rs, c) => wsum(rs.filter((x) => x.ph_code === c));
+  const cellMax = d3.max(air, (r) => d3.max(cols, (c) => cell(r.rs, c))) || 1;
+  document.getElementById('al-note').textContent = `항공사 ${air.length}곳 · 한국 출발 주 ${fmt(total)}회. 굵은 열 이름은 ${HUB.focus_names || '중점 공항'}입니다. 공동운항은 실제 운항 항공사로만 셉니다.`
+    + (noFlight.length ? ` 이번 주 직항이 없는 ${noFlight.join('·')}은 열에서 뺐습니다.` : '');
+  // 머리글
+  const thead = document.querySelector('#table-al-matrix thead');
+  const hr = [];
+  if (regions.length > 1 || regions[0]?.label) {
+    const tr = el('tr'); tr.append(el('th', 'ab-al-l', ''));
+    regions.forEach((g) => { const th = el('th', 'ab-al-rg', g.label); th.colSpan = g.codes.length; tr.append(th); });
+    tr.append(el('th', '', '')); hr.push(tr);
+  }
+  const tr2 = el('tr'); tr2.append(el('th', 'ab-al-l', '항공사'));
+  cols.forEach((c) => { const th = el('th', PROJECT.includes(c) ? 'ab-al-cap' : '', nameOf(c)); th.title = `${nameOf(c)} (${c})`; tr2.append(th); });
+  tr2.append(el('th', 'ab-al-tot', '합계')); hr.push(tr2);
+  thead.replaceChildren(...hr);
+  // 본문
+  const pick = (a) => { alSel = a; drawAirlines(); };
+  const rows = air.map((r) => {
+    const tr = el('tr', r.a === alSel ? 'ab-al-sel' : '');
+    const nm = el('td', 'ab-al-name'); const b = el('button', 'ab-al-btn'); b.type = 'button'; b.setAttribute('aria-pressed', r.a === alSel ? 'true' : 'false');
+    b.append(el('span', 'ab-al-code', r.c), document.createTextNode(` ${r.a}`)); b.addEventListener('click', () => pick(r.a)); nm.append(b); tr.append(nm);
+    cols.forEach((c) => {
+      const v = cell(r.rs, c); const td = el('td', v ? 'ab-al-v' : 'ab-al-z', v ? fmt(v) : '·');
+      if (v) td.style.background = `color-mix(in srgb, ${base} ${Math.round(10 + 40 * v / cellMax)}%, transparent)`;
+      tr.append(td);
+    });
+    tr.append(el('td', 'ab-al-sum', fmt(r.w)));
+    return tr;
+  });
+  const ft = el('tr', 'ab-al-foot'); ft.append(el('td', 'ab-al-name', '합계'));
+  cols.forEach((c) => ft.append(el('td', 'ab-al-sum', fmt(wsum(out.filter((x) => x.ph_code === c))))));
+  ft.append(el('td', 'ab-al-sum', fmt(total)));
+  document.querySelector('#table-al-matrix tbody').replaceChildren(...rows, ft);
+  // 고른 항공사의 편 목록
+  const s = air.find((r) => r.a === alSel);
+  document.getElementById('al-sel-name').textContent = s ? s.a : '—';
+  if (!s) { document.querySelector('#table-al-list tbody').replaceChildren(); return; }
+  const seats = s.rs.reduce((a, r) => a + (Number(r.weekly_seats) || 0), 0);
+  document.getElementById('al-sel-sub').textContent = `주 ${fmt(s.w)}회 (${R} 전체의 ${Math.round(s.w / (total || 1) * 1000) / 10}%) · 취항지 ${new Set(s.rs.map((r) => r.ph_code)).size}곳 · 주간 공급석 ${fmt(seats)}석`;
+  const order = (c) => { const i = cols.indexOf(c); return i < 0 ? 999 : i; };
+  const list = s.rs.slice().sort((x, y) => order(x.ph_code) - order(y.ph_code) || String(x.kr_time).localeCompare(String(y.kr_time)));
+  document.querySelector('#table-al-list tbody').replaceChildren(...list.map((r) => {
+    const tr = el('tr', PROJECT.includes(r.ph_code) ? 'ab-row-proj' : '');
+    const dst = el('td', 'ab-nowrap', r.ph_airport); if (PROJECT.includes(r.ph_code)) { dst.append(document.createTextNode(' ')); dst.append(el('span', 'ab-tag', FOCUS_SHORT)); }
+    tr.append(el('td', 'ab-nowrap', r.flight), el('td', 'ab-nowrap', r.kr_airport), dst, el('td', 'ab-nowrap', r.days), el('td', 'ab-nowrap ab-num-c', fmt(r.weekly)),
+      el('td', 'ab-nowrap', r.kr_time), el('td', 'ab-nowrap', r.aircraft || '—'), el('td', 'ab-nowrap ab-num-c', r.seats || '—'),
+      el('td', 'ab-nowrap ab-num-c', r.weekly_seats ? fmt(r.weekly_seats) : '—'), el('td', '', r.codeshare || ''));
+    return tr;
+  }));
+}
+
 /* ===== 출발 공항별 ===== */
 let ogKr = null;
 function drawOrigin() {
@@ -1065,6 +1146,7 @@ function draw() {
   if (current === 'week') drawWeek();
   if (current === 'origin') drawOrigin();
   if (current === 'days') drawWeekDay();
+  if (current === 'airlines') drawAirlines();
   if (current === 'routes') drawWinter();
   if (current === 'detail') drawDetail();
   if (current === 'seats') drawSeats();

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>유럽 항공 데이터 허브</title>
-<meta name="description" content="한국↔유럽 직항의 주간 운항(공항 공식 시간표), 항공 공급, 항공편 상세, 기종별 좌석, 신규·추진 노선. 수도 공항 중점.">
+<title>유럽·중동 항공 데이터 허브</title>
+<meta name="description" content="한국↔유럽·중동 직항의 주간 운항(공항 공식 시간표), 항공 공급, 항공편 상세, 기종별 좌석, 신규·추진 노선. 수도 공항 중점.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap">
@@ -12,11 +12,11 @@
 <script>try{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}catch(e){}</script>
 <script src="../assets/fontsize.js?v=6299d925" defer></script>
 <script src="../assets/lang.js?v=baa79b06"></script>
-<link rel="stylesheet" href="../assets/hub.css?v=65b00c25">
+<link rel="stylesheet" href="../assets/hub.css?v=e9dd2cda">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>window.DASH_SOURCES = ["flights", "glossary", "schedule_timeline", "schedule_week", "seat_configs", "week_meta", "winter_planned"];
-window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 허브", "card_title": "유럽 — 14개국 직항", "R": "유럽", "focus": ["LHR", "CDG", "BER", "AMS", "FCO", "MAD", "LIS", "PRG", "VIE", "BUD", "WAW", "HEL", "CPH", "ESB"], "focus_label": "수도 공항", "focus_short": "수도", "focus_names": "수도 공항", "dest": [{"code": "LHR", "name": "런던(히드로)", "group": "영국"}, {"code": "CDG", "name": "파리(샤를드골)", "group": "프랑스"}, {"code": "BER", "name": "베를린", "group": "독일"}, {"code": "FRA", "name": "프랑크푸르트", "group": "독일"}, {"code": "MUC", "name": "뮌헨", "group": "독일"}, {"code": "AMS", "name": "암스테르담", "group": "네덜란드"}, {"code": "FCO", "name": "로마", "group": "이탈리아"}, {"code": "MXP", "name": "밀라노", "group": "이탈리아"}, {"code": "MAD", "name": "마드리드", "group": "스페인"}, {"code": "BCN", "name": "바르셀로나", "group": "스페인"}, {"code": "LIS", "name": "리스본", "group": "포르투갈"}, {"code": "PRG", "name": "프라하", "group": "체코"}, {"code": "VIE", "name": "빈", "group": "오스트리아"}, {"code": "BUD", "name": "부다페스트", "group": "헝가리"}, {"code": "WAW", "name": "바르샤바", "group": "폴란드"}, {"code": "WRO", "name": "브로츠와프", "group": "폴란드"}, {"code": "HEL", "name": "헬싱키", "group": "핀란드"}, {"code": "CPH", "name": "코펜하겐", "group": "덴마크"}, {"code": "ESB", "name": "앙카라", "group": "튀르키예"}, {"code": "IST", "name": "이스탄불", "group": "튀르키예"}], "kr": [{"code": "ICN", "name": "인천"}], "collect": {"kac": ["PUS", "CJJ", "TAE", "MWX", "YNY", "CJU", "GMP"], "airline_names": {"에어 프랑스": "에어프랑스", "루프트한자 독일항공": "루프트한자", "버진 애틀랜틱 항공": "버진애틀랜틱"}, "season_note": "동계 스케줄(2026-10-25~2027-03-27) 기간입니다. 지방공항(김해·청주·대구·무안·양양·제주·김포)도 같은 기간을 조회했습니다."}, "tabs": ["overview", "week", "days", "routes", "detail", "supply", "seats", "seatmap", "glossary"], "supply_tab_label": "항공 공급", "supply_issues_title": "편별 참고 사항", "supply_moved_note": "편별 목록(기종·좌석·주간 공급석 포함)은 '항공편 상세' 탭에 있습니다.", "overview_kpis": [{"label": "한국 → 유럽 주간 직항", "source": "week_headline", "field": "out_total", "row": 0, "sub": "한국 출발 합계, 회/주"}, {"label": "수도 공항 주간 직항", "tag": true, "source": "week_groups", "field": "out", "row": 0, "sub": "14개국 수도 공항, 회/주"}, {"label": "서유럽", "source": "week_groups", "field": "out", "row": 1, "sub": "영국·프랑스·독일·네덜란드, 회/주"}, {"label": "남유럽", "source": "week_groups", "field": "out", "row": 2, "sub": "이탈리아·스페인·포르투갈, 회/주"}, {"label": "중·동유럽", "source": "week_groups", "field": "out", "row": 3, "sub": "체코·오스트리아·헝가리·폴란드, 회/주"}, {"label": "북유럽", "source": "week_groups", "field": "out", "row": 4, "sub": "핀란드·덴마크, 회/주"}, {"label": "튀르키예", "source": "week_groups", "field": "out", "row": 5, "sub": "튀르키예, 회/주"}], "week_groups": [{"label": "수도 공항", "codes": ["LHR", "CDG", "BER", "AMS", "FCO", "MAD", "LIS", "PRG", "VIE", "BUD", "WAW", "HEL", "CPH", "ESB"], "tag": true, "show_airlines": true}, {"label": "서유럽", "codes": ["LHR", "CDG", "BER", "FRA", "MUC", "AMS"], "week_card": false}, {"label": "남유럽", "codes": ["FCO", "MXP", "MAD", "BCN", "LIS"], "week_card": false}, {"label": "중·동유럽", "codes": ["PRG", "VIE", "BUD", "WAW", "WRO"], "week_card": false}, {"label": "북유럽", "codes": ["HEL", "CPH"], "week_card": false}, {"label": "튀르키예", "codes": ["ESB", "IST"], "week_card": false}], "day_segments": [{"name": "서유럽", "codes": ["LHR", "CDG", "BER", "FRA", "MUC", "AMS"]}, {"name": "남유럽", "codes": ["FCO", "MXP", "MAD", "BCN", "LIS"]}, {"name": "중·동유럽", "codes": ["PRG", "VIE", "BUD", "WAW", "WRO"]}, {"name": "북유럽", "codes": ["HEL", "CPH"]}, {"name": "튀르키예", "codes": ["ESB", "IST"]}], "day_seg_desc": "권역별로", "detail_hide_cols": ["ph_arr", "duration"], "pair_plus1": [], "basis_label": "조사", "show_week_diff": false, "week_diff_title": "", "winter_title": "신규·추진 노선", "focus_seats_sub": "", "nav_name": "유럽", "rank_countries": ["영국", "프랑스", "독일", "네덜란드", "이탈리아", "스페인", "포르투갈", "체코", "오스트리아", "헝가리", "폴란드", "핀란드", "덴마크", "튀르키예"], "air_countries": {"영국": "영국", "프랑스": "프랑스", "독일": "독일", "네덜란드": "네덜란드", "이탈리아": "이탈리아", "스페인": "스페인", "포르투갈": "포르투갈", "체코": "체코", "오스트리아": "오스트리아", "헝가리": "헝가리", "폴란드": "폴란드", "핀란드": "핀란드", "덴마크": "덴마크", "튀르키예": "튀르키예"}, "route_map": true, "map": {"label": "12/23~12/29", "land_url": "../assets/land-110m.json?v=094c4b32", "kr": [{"code": "ICN", "name": "인천", "xy": [126.451, 37.469]}], "dest": [{"code": "LHR", "name": "런던(히드로)", "group": "영국", "xy": [-0.46, 51.471], "focus": true, "weekly": 17}, {"code": "CDG", "name": "파리(샤를드골)", "group": "프랑스", "xy": [2.554, 49.009], "focus": true, "weekly": 18}, {"code": "BER", "name": "베를린", "group": "독일", "xy": [13.502, 52.362], "focus": true, "weekly": 0}, {"code": "FRA", "name": "프랑크푸르트", "group": "독일", "xy": [8.558, 50.027], "focus": false, "weekly": 14}, {"code": "MUC", "name": "뮌헨", "group": "독일", "xy": [11.786, 48.354], "focus": false, "weekly": 5}, {"code": "AMS", "name": "암스테르담", "group": "네덜란드", "xy": [4.764, 52.309], "focus": true, "weekly": 8}, {"code": "FCO", "name": "로마", "group": "이탈리아", "xy": [12.252, 41.805], "focus": true, "weekly": 11}, {"code": "MXP", "name": "밀라노", "group": "이탈리아", "xy": [8.728, 45.631], "focus": false, "weekly": 7}, {"code": "MAD", "name": "마드리드", "group": "스페인", "xy": [-3.572, 40.493], "focus": true, "weekly": 4}, {"code": "BCN", "name": "바르셀로나", "group": "스페인", "xy": [2.078, 41.297], "focus": false, "weekly": 11}, {"code": "LIS", "name": "리스본", "group": "포르투갈", "xy": [-9.136, 38.781], "focus": true, "weekly": 4}, {"code": "PRG", "name": "프라하", "group": "체코", "xy": [14.26, 50.101], "focus": true, "weekly": 7}, {"code": "VIE", "name": "빈", "group": "오스트리아", "xy": [16.57, 48.11], "focus": true, "weekly": 4}, {"code": "BUD", "name": "부다페스트", "group": "헝가리", "xy": [19.262, 47.43], "focus": true, "weekly": 3}, {"code": "WAW", "name": "바르샤바", "group": "폴란드", "xy": [20.967, 52.166], "focus": true, "weekly": 5}, {"code": "WRO", "name": "브로츠와프", "group": "폴란드", "xy": [16.882, 51.104], "focus": false, "weekly": 1}, {"code": "HEL", "name": "헬싱키", "group": "핀란드", "xy": [24.963, 60.318], "focus": true, "weekly": 6}, {"code": "CPH", "name": "코펜하겐", "group": "덴마크", "xy": [12.656, 55.618], "focus": true, "weekly": 4}, {"code": "ESB", "name": "앙카라", "group": "튀르키예", "xy": [32.995, 40.128], "focus": true, "weekly": 0}, {"code": "IST", "name": "이스탄불", "group": "튀르키예", "xy": [28.732, 41.275], "focus": false, "weekly": 18}], "routes": [{"kr": "ICN", "dest": "LHR", "weekly": 17, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 14}, {"code": "VS", "name": "버진애틀랜틱", "weekly": 3}]}, {"kr": "ICN", "dest": "CDG", "weekly": 18, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 11}, {"code": "TW", "name": "트리니티항공", "weekly": 4}, {"code": "AF", "name": "에어프랑스", "weekly": 3}]}, {"kr": "ICN", "dest": "FRA", "weekly": 14, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "LH", "name": "루프트한자", "weekly": 7}]}, {"kr": "ICN", "dest": "MUC", "weekly": 5, "airlines": [{"code": "LH", "name": "루프트한자", "weekly": 5}]}, {"kr": "ICN", "dest": "AMS", "weekly": 8, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}, {"code": "KL", "name": "KLM네덜란드항공", "weekly": 4}]}, {"kr": "ICN", "dest": "FCO", "weekly": 11, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "TW", "name": "트리니티항공", "weekly": 4}]}, {"kr": "ICN", "dest": "MXP", "weekly": 7, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}]}, {"kr": "ICN", "dest": "MAD", "weekly": 4, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}]}, {"kr": "ICN", "dest": "BCN", "weekly": 11, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "TW", "name": "트리니티항공", "weekly": 4}]}, {"kr": "ICN", "dest": "LIS", "weekly": 4, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}]}, {"kr": "ICN", "dest": "PRG", "weekly": 7, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}]}, {"kr": "ICN", "dest": "VIE", "weekly": 4, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}]}, {"kr": "ICN", "dest": "BUD", "weekly": 3, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 3}]}, {"kr": "ICN", "dest": "WAW", "weekly": 5, "airlines": [{"code": "LO", "name": "폴란드항공", "weekly": 5}]}, {"kr": "ICN", "dest": "WRO", "weekly": 1, "airlines": [{"code": "LO", "name": "폴란드항공", "weekly": 1}]}, {"kr": "ICN", "dest": "HEL", "weekly": 6, "airlines": [{"code": "AY", "name": "핀에어", "weekly": 6}]}, {"kr": "ICN", "dest": "CPH", "weekly": 4, "airlines": [{"code": "SK", "name": "스칸디나비아항공", "weekly": 4}]}, {"kr": "ICN", "dest": "IST", "weekly": 18, "airlines": [{"code": "TK", "name": "터키항공", "weekly": 11}, {"code": "KE", "name": "대한항공", "weekly": 7}]}]}};</script>
+window.HUB = {"slug": "europe", "order": 4, "title": "유럽·중동 항공 데이터 허브", "card_title": "유럽·중동 — 16개국 직항", "R": "유럽·중동", "focus": ["LHR", "CDG", "BER", "AMS", "FCO", "MAD", "LIS", "PRG", "VIE", "BUD", "WAW", "HEL", "CPH", "ESB", "AUH", "DOH"], "focus_label": "수도 공항", "focus_short": "수도", "focus_names": "수도 공항", "dest": [{"code": "LHR", "name": "런던(히드로)", "group": "영국"}, {"code": "CDG", "name": "파리(샤를드골)", "group": "프랑스"}, {"code": "BER", "name": "베를린", "group": "독일"}, {"code": "FRA", "name": "프랑크푸르트", "group": "독일"}, {"code": "MUC", "name": "뮌헨", "group": "독일"}, {"code": "AMS", "name": "암스테르담", "group": "네덜란드"}, {"code": "FCO", "name": "로마", "group": "이탈리아"}, {"code": "MXP", "name": "밀라노", "group": "이탈리아"}, {"code": "MAD", "name": "마드리드", "group": "스페인"}, {"code": "BCN", "name": "바르셀로나", "group": "스페인"}, {"code": "LIS", "name": "리스본", "group": "포르투갈"}, {"code": "PRG", "name": "프라하", "group": "체코"}, {"code": "VIE", "name": "빈", "group": "오스트리아"}, {"code": "BUD", "name": "부다페스트", "group": "헝가리"}, {"code": "WAW", "name": "바르샤바", "group": "폴란드"}, {"code": "WRO", "name": "브로츠와프", "group": "폴란드"}, {"code": "HEL", "name": "헬싱키", "group": "핀란드"}, {"code": "CPH", "name": "코펜하겐", "group": "덴마크"}, {"code": "ESB", "name": "앙카라", "group": "튀르키예"}, {"code": "IST", "name": "이스탄불", "group": "튀르키예"}, {"code": "AUH", "name": "아부다비", "group": "아랍에미리트"}, {"code": "DXB", "name": "두바이", "group": "아랍에미리트"}, {"code": "DOH", "name": "도하", "group": "카타르"}], "kr": [{"code": "ICN", "name": "인천"}], "collect": {"kac": ["PUS", "CJJ", "TAE", "MWX", "YNY", "CJU", "GMP"], "airline_names": {"에어 프랑스": "에어프랑스", "루프트한자 독일항공": "루프트한자", "버진 애틀랜틱 항공": "버진애틀랜틱", "에티하드 항공": "에티하드항공"}, "season_note": "동계 스케줄(2026-10-25~2027-03-27) 기간입니다. 지방공항(김해·청주·대구·무안·양양·제주·김포)도 같은 기간을 조회했습니다."}, "tabs": ["overview", "week", "days", "airlines", "routes", "detail", "supply", "seats", "seatmap", "glossary"], "supply_tab_label": "항공 공급", "supply_issues_title": "편별 참고 사항", "supply_moved_note": "편별 목록(기종·좌석·주간 공급석 포함)은 '항공편 상세' 탭에 있습니다.", "overview_kpis": [{"label": "한국 → 유럽·중동 주간 직항", "source": "week_headline", "field": "out_total", "row": 0, "sub": "한국 출발 합계, 회/주"}, {"label": "수도 공항 주간 직항", "tag": true, "source": "week_groups", "field": "out", "row": 0, "sub": "16개국 수도 공항, 회/주"}, {"label": "서유럽", "source": "week_groups", "field": "out", "row": 1, "sub": "영국·프랑스·독일·네덜란드, 회/주"}, {"label": "남유럽", "source": "week_groups", "field": "out", "row": 2, "sub": "이탈리아·스페인·포르투갈, 회/주"}, {"label": "중·동유럽", "source": "week_groups", "field": "out", "row": 3, "sub": "체코·오스트리아·헝가리·폴란드, 회/주"}, {"label": "북유럽", "source": "week_groups", "field": "out", "row": 4, "sub": "핀란드·덴마크, 회/주"}, {"label": "튀르키예", "source": "week_groups", "field": "out", "row": 5, "sub": "튀르키예, 회/주"}, {"label": "중동", "source": "week_groups", "field": "out", "row": 6, "sub": "아랍에미리트·카타르, 회/주"}], "week_groups": [{"label": "수도 공항", "codes": ["LHR", "CDG", "BER", "AMS", "FCO", "MAD", "LIS", "PRG", "VIE", "BUD", "WAW", "HEL", "CPH", "ESB", "AUH", "DOH"], "tag": true, "show_airlines": true}, {"label": "서유럽", "codes": ["LHR", "CDG", "BER", "FRA", "MUC", "AMS"], "week_card": false}, {"label": "남유럽", "codes": ["FCO", "MXP", "MAD", "BCN", "LIS"], "week_card": false}, {"label": "중·동유럽", "codes": ["PRG", "VIE", "BUD", "WAW", "WRO"], "week_card": false}, {"label": "북유럽", "codes": ["HEL", "CPH"], "week_card": false}, {"label": "튀르키예", "codes": ["ESB", "IST"], "week_card": false}, {"label": "중동", "codes": ["AUH", "DXB", "DOH"], "week_card": false}], "day_segments": [{"name": "서유럽", "codes": ["LHR", "CDG", "BER", "FRA", "MUC", "AMS"]}, {"name": "남유럽", "codes": ["FCO", "MXP", "MAD", "BCN", "LIS"]}, {"name": "중·동유럽", "codes": ["PRG", "VIE", "BUD", "WAW", "WRO"]}, {"name": "북유럽", "codes": ["HEL", "CPH"]}, {"name": "튀르키예", "codes": ["ESB", "IST"]}, {"name": "중동", "codes": ["AUH", "DXB", "DOH"]}], "day_seg_desc": "권역별로", "detail_hide_cols": ["ph_arr", "duration"], "pair_plus1": [], "basis_label": "조사", "show_week_diff": false, "week_diff_title": "", "winter_title": "신규·추진 노선", "focus_seats_sub": "", "nav_name": "유럽·중동", "rank_countries": ["영국", "프랑스", "독일", "네덜란드", "이탈리아", "스페인", "포르투갈", "체코", "오스트리아", "헝가리", "폴란드", "핀란드", "덴마크", "튀르키예", "아랍에미리트", "카타르"], "air_countries": {"영국": "영국", "프랑스": "프랑스", "독일": "독일", "네덜란드": "네덜란드", "이탈리아": "이탈리아", "스페인": "스페인", "포르투갈": "포르투갈", "체코": "체코", "오스트리아": "오스트리아", "헝가리": "헝가리", "폴란드": "폴란드", "핀란드": "핀란드", "덴마크": "덴마크", "튀르키예": "튀르키예", "아랍에미리트": "아랍에미리트", "카타르": "카타르"}, "route_map": true, "map": {"label": "12/23~12/29", "land_url": "../assets/land-110m.json?v=094c4b32", "kr": [{"code": "ICN", "name": "인천", "xy": [126.451, 37.469]}], "dest": [{"code": "LHR", "name": "런던(히드로)", "group": "영국", "xy": [-0.46, 51.471], "focus": true, "weekly": 17}, {"code": "CDG", "name": "파리(샤를드골)", "group": "프랑스", "xy": [2.554, 49.009], "focus": true, "weekly": 18}, {"code": "BER", "name": "베를린", "group": "독일", "xy": [13.502, 52.362], "focus": true, "weekly": 0}, {"code": "FRA", "name": "프랑크푸르트", "group": "독일", "xy": [8.558, 50.027], "focus": false, "weekly": 14}, {"code": "MUC", "name": "뮌헨", "group": "독일", "xy": [11.786, 48.354], "focus": false, "weekly": 5}, {"code": "AMS", "name": "암스테르담", "group": "네덜란드", "xy": [4.764, 52.309], "focus": true, "weekly": 8}, {"code": "FCO", "name": "로마", "group": "이탈리아", "xy": [12.252, 41.805], "focus": true, "weekly": 11}, {"code": "MXP", "name": "밀라노", "group": "이탈리아", "xy": [8.728, 45.631], "focus": false, "weekly": 7}, {"code": "MAD", "name": "마드리드", "group": "스페인", "xy": [-3.572, 40.493], "focus": true, "weekly": 4}, {"code": "BCN", "name": "바르셀로나", "group": "스페인", "xy": [2.078, 41.297], "focus": false, "weekly": 11}, {"code": "LIS", "name": "리스본", "group": "포르투갈", "xy": [-9.136, 38.781], "focus": true, "weekly": 4}, {"code": "PRG", "name": "프라하", "group": "체코", "xy": [14.26, 50.101], "focus": true, "weekly": 7}, {"code": "VIE", "name": "빈", "group": "오스트리아", "xy": [16.57, 48.11], "focus": true, "weekly": 4}, {"code": "BUD", "name": "부다페스트", "group": "헝가리", "xy": [19.262, 47.43], "focus": true, "weekly": 3}, {"code": "WAW", "name": "바르샤바", "group": "폴란드", "xy": [20.967, 52.166], "focus": true, "weekly": 5}, {"code": "WRO", "name": "브로츠와프", "group": "폴란드", "xy": [16.882, 51.104], "focus": false, "weekly": 1}, {"code": "HEL", "name": "헬싱키", "group": "핀란드", "xy": [24.963, 60.318], "focus": true, "weekly": 6}, {"code": "CPH", "name": "코펜하겐", "group": "덴마크", "xy": [12.656, 55.618], "focus": true, "weekly": 4}, {"code": "ESB", "name": "앙카라", "group": "튀르키예", "xy": [32.995, 40.128], "focus": true, "weekly": 0}, {"code": "IST", "name": "이스탄불", "group": "튀르키예", "xy": [28.732, 41.275], "focus": false, "weekly": 18}, {"code": "AUH", "name": "아부다비", "group": "아랍에미리트", "xy": [54.649, 24.441], "focus": true, "weekly": 10}, {"code": "DXB", "name": "두바이", "group": "아랍에미리트", "xy": [55.371, 25.25], "focus": false, "weekly": 10}, {"code": "DOH", "name": "도하", "group": "카타르", "xy": [51.608, 25.273], "focus": true, "weekly": 8}], "routes": [{"kr": "ICN", "dest": "LHR", "weekly": 17, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 14}, {"code": "VS", "name": "버진애틀랜틱", "weekly": 3}]}, {"kr": "ICN", "dest": "CDG", "weekly": 18, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 11}, {"code": "TW", "name": "트리니티항공", "weekly": 4}, {"code": "AF", "name": "에어프랑스", "weekly": 3}]}, {"kr": "ICN", "dest": "FRA", "weekly": 14, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "LH", "name": "루프트한자", "weekly": 7}]}, {"kr": "ICN", "dest": "MUC", "weekly": 5, "airlines": [{"code": "LH", "name": "루프트한자", "weekly": 5}]}, {"kr": "ICN", "dest": "AMS", "weekly": 8, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}, {"code": "KL", "name": "KLM네덜란드항공", "weekly": 4}]}, {"kr": "ICN", "dest": "FCO", "weekly": 11, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "TW", "name": "트리니티항공", "weekly": 4}]}, {"kr": "ICN", "dest": "MXP", "weekly": 7, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}]}, {"kr": "ICN", "dest": "MAD", "weekly": 4, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}]}, {"kr": "ICN", "dest": "BCN", "weekly": 11, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "TW", "name": "트리니티항공", "weekly": 4}]}, {"kr": "ICN", "dest": "LIS", "weekly": 4, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}]}, {"kr": "ICN", "dest": "PRG", "weekly": 7, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}]}, {"kr": "ICN", "dest": "VIE", "weekly": 4, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 4}]}, {"kr": "ICN", "dest": "BUD", "weekly": 3, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 3}]}, {"kr": "ICN", "dest": "WAW", "weekly": 5, "airlines": [{"code": "LO", "name": "폴란드항공", "weekly": 5}]}, {"kr": "ICN", "dest": "WRO", "weekly": 1, "airlines": [{"code": "LO", "name": "폴란드항공", "weekly": 1}]}, {"kr": "ICN", "dest": "HEL", "weekly": 6, "airlines": [{"code": "AY", "name": "핀에어", "weekly": 6}]}, {"kr": "ICN", "dest": "CPH", "weekly": 4, "airlines": [{"code": "SK", "name": "스칸디나비아항공", "weekly": 4}]}, {"kr": "ICN", "dest": "IST", "weekly": 18, "airlines": [{"code": "TK", "name": "터키항공", "weekly": 11}, {"code": "KE", "name": "대한항공", "weekly": 7}]}, {"kr": "ICN", "dest": "AUH", "weekly": 10, "airlines": [{"code": "EY", "name": "에티하드항공", "weekly": 10}]}, {"kr": "ICN", "dest": "DXB", "weekly": 10, "airlines": [{"code": "EK", "name": "에미레이트항공", "weekly": 10}]}, {"kr": "ICN", "dest": "DOH", "weekly": 8, "airlines": [{"code": "QR", "name": "카타르항공", "weekly": 8}]}]}};</script>
 <script src="../assets/dash-shim.js?v=083033e6"></script>
 </head>
 <body>
@@ -24,8 +24,8 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
 <div class="ab">
   <header>
     <div class="ab-topbar"><p class="ab-crumb"><a href="../">← 항공 데이터 허브</a></p><div class="ab-tools notranslate" translate="no"><div class="lang-pill" role="group" aria-label="언어 Language"><button type="button" data-lang="en" aria-pressed="true" lang="en" title="English" aria-label="English">EN</button><button type="button" data-lang="ko" aria-pressed="false" lang="ko" title="한국어" aria-label="한국어">한</button><button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-TW" title="繁體中文" aria-label="繁體中文">繁</button><button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-CN" title="简体中文" aria-label="简体中文">简</button></div><div class="fs-pill" role="group" aria-label="글자 크기"><button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button><button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button><button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>
-    <h1 class="ab-title" id="hub-title">유럽 항공 데이터 허브</h1>
-    <p class="ab-lead">한국과 유럽 14개국을 오가는 직항을 공항 공식 시간표로만 모으고, 나라별 수도 공항을 중심으로 기종·좌석과 신규·추진 노선을 함께 정리합니다.</p>
+    <h1 class="ab-title" id="hub-title">유럽·중동 항공 데이터 허브</h1>
+    <p class="ab-lead">한국과 유럽 14개국·중동 2개국(아랍에미리트·카타르)을 오가는 직항을 공항 공식 시간표로만 모으고, 나라별 수도 공항을 중심으로 기종·좌석과 신규·추진 노선을 함께 정리합니다.</p>
     <div class="ab-upd">
       <span class="ab-upd-meta">현재 주간 스케줄: <b><span data-source="week_meta" data-field="label" data-row="0">—</span></b> · <span data-source="week_meta" data-field="queried" data-row="0">—</span> 조회</span>
     </div>
@@ -36,6 +36,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
     <button class="ab-tab" role="tab" data-tab="week" id="tab-week">주간 운항 스케줄</button>
     <button class="ab-tab" role="tab" data-tab="origin" id="tab-origin">출발 공항별</button>
     <button class="ab-tab" role="tab" data-tab="days" id="tab-days">요일별 운항</button>
+    <button class="ab-tab" role="tab" data-tab="airlines" id="tab-airlines">항공사별</button>
     <button class="ab-tab" role="tab" data-tab="routes" id="tab-routes">신규·추진 노선</button>
     <button class="ab-tab" role="tab" data-tab="detail" id="tab-detail">항공편 상세</button>
     <button class="ab-tab" role="tab" data-tab="supply" id="tab-supply">항공 공급</button>
@@ -50,33 +51,33 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
     <div class="ab-grid">
       <div class="ab-card" id="data-catalog">
         <h3>데이터 목록</h3>
-        <p class="ab-note">한국–유럽 직항 공급을 진단하는 데 필요한 데이터입니다. 자료가 들어오는 대로 각 항목을 이 허브에 탭으로 추가합니다.</p>
+        <p class="ab-note">한국–유럽·중동 직항 공급을 진단하는 데 필요한 데이터입니다. 자료가 들어오는 대로 각 항목을 이 허브에 탭으로 추가합니다.</p>
         <ul class="ab-list">
-          <li><div>주간 운항 스케줄 — 한국↔유럽 양방향<div class="ab-meta">공항 공식 자료 · <span data-source="week_meta" data-field="label" data-row="0">—</span> 실제 운항 · <span data-source="week_meta" data-field="queried" data-row="0">—</span> 조회</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="week">보기</button></span></li>
+          <li><div>주간 운항 스케줄 — 한국↔유럽·중동 양방향<div class="ab-meta">공항 공식 자료 · <span data-source="week_meta" data-field="label" data-row="0">—</span> 실제 운항 · <span data-source="week_meta" data-field="queried" data-row="0">—</span> 조회</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="week">보기</button></span></li>
           <li><div>요일별 운항 — 날짜별 편수(권역별)<div class="ab-meta">공항 공식 자료 · 방향 전환</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="days">보기</button></span></li>
           <li><div>신규·추진·계절 노선<div class="ab-meta">신규 취항, 증편, 운휴, 추진 노선 · 근거 기사 포함</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="routes">보기</button></span></li>
           <li><div>항공편 상세 — 공항 공식 스케줄 + 투입 기종·좌석<div class="ab-meta">스케줄은 공항 공식 시간표만 · 기종은 운항기록 조사 · 주간 공급석 포함</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="detail">보기</button></span></li>
           <li><div>항공 공급 — 목적지·출발 시각·항공사별<div class="ab-meta">공항 공식 시간표(한국 출발편) 기준 차트</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="supply">보기</button></span></li>
-          <li><div>기종별 좌석 · 좌석 지도<div class="ab-meta">국적사·유럽 항공사, 프리미엄 이코노미 포함</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="seats">보기</button></span></li>
-          <li><div>나라별 한국인 출국·방한 통계<div class="ab-meta">유럽 14개국 월별</div></div><span class="ab-pill">자료 대기</span></li>
-          <li><div>경유 수요<div class="ab-meta">직항이 없는 유럽 도시(베를린·앙카라 등)로의 연결</div></div><span class="ab-pill">자료 대기</span></li>
+          <li><div>기종별 좌석 · 좌석 지도<div class="ab-meta">국적사·유럽·중동 항공사, 프리미엄 이코노미 포함</div></div><span><span class="ab-pill ab-done">정리 완료</span> <button class="ab-go" data-go="seats">보기</button></span></li>
+          <li><div>나라별 한국인 출국·방한 통계<div class="ab-meta">유럽 14개국·중동 2개국 월별</div></div><span class="ab-pill">자료 대기</span></li>
+          <li><div>경유 수요<div class="ab-meta">직항이 없는 유럽 도시(베를린·앙카라 등)로의 연결, 두바이·도하·아부다비 경유 연결</div></div><span class="ab-pill">자료 대기</span></li>
         </ul>
       </div>
       <div class="ab-card" id="how-to-use">
         <h3>활용 방법</h3>
-        <p class="ab-note">한국과 유럽 14개국을 오가는 직항 공급을 진단하는 데 쓰는 데이터를 모은 페이지입니다.</p>
+        <p class="ab-note">한국과 유럽 14개국·중동 2개국을 오가는 직항 공급을 진단하는 데 쓰는 데이터를 모은 페이지입니다.</p>
         <ol class="ab-steps">
           <li><span class="ab-strong">보기</span> — 위 탭에서 차트·표를 확인합니다. 숫자 위에 마우스를 올리면 세부 내용이 보입니다.</li>
           <li><span class="ab-strong">공유</span> — 탭을 연 상태의 주소(예: <code>#week</code>)를 그대로 보내면 그 탭이 열립니다.</li>
           <li><span class="ab-strong">내려받기</span> — 아래에서 원 데이터를 CSV(엑셀) 또는 JSON으로 받을 수 있습니다.</li>
         </ol>
         <ul class="ab-dl">
-          <li><span title="한국 출발 편마다 투입 기종을 운항기록(Flightradar24·Trip.com 등)·AeroLOPA·AeroRoutes로 확인해 붙인 표. 요일·횟수·출발 시각은 공항 공식 시간표 값. make_flights.py로 생성.">항공편별 기종(조사) <span class="ab-dl-m">· 30행 · 2026-12-23</span></span><span><a href="data/flights.csv" download>CSV</a><a href="data/flights.json">JSON</a></span></li>
-          <li><span title="항공사·공항·기종 코드와 표기 규칙.">항공 코드 사전 <span class="ab-dl-m">· 49행 · 2026-12-23</span></span><span><a href="data/glossary.csv" download>CSV</a><a href="data/glossary.json">JSON</a></span></li>
-          <li><span title="인천국제공항공사 여객 출·도착 시간표에서 기간 내 실제 운항을 날짜별로 받아 편별로 묶은 표. 지방공항 7곳(한국공항공사 국제선 운항스케줄)도 조회.">한국↔유럽 주간 운항(공항 공식) <span class="ab-dl-m">· 60행 · 2026-12-23</span></span><span><a href="data/schedule_week.csv" download>CSV</a><a href="data/schedule_week.json">JSON</a></span></li>
-          <li><span title="한국–유럽 직항에 투입되는 항공사·기종별 좌석 수와 배치(프리미엄 이코노미 포함). AeroLOPA·seatmaps.com·항공사 자료 기준.">기종별 좌석 구성 <span class="ab-dl-m">· 17행 · 2026-12-23</span></span><span><a href="data/seat_configs.csv" download>CSV</a><a href="data/seat_configs.json">JSON</a></span></li>
+          <li><span title="한국 출발 편마다 투입 기종을 운항기록(Flightradar24·Trip.com 등)·AeroLOPA·AeroRoutes로 확인해 붙인 표. 요일·횟수·출발 시각은 공항 공식 시간표 값. make_flights.py로 생성.">항공편별 기종(조사) <span class="ab-dl-m">· 36행 · 2026-12-23</span></span><span><a href="data/flights.csv" download>CSV</a><a href="data/flights.json">JSON</a></span></li>
+          <li><span title="항공사·공항·기종 코드와 표기 규칙.">항공 코드 사전 <span class="ab-dl-m">· 70행 · 2026-12-23</span></span><span><a href="data/glossary.csv" download>CSV</a><a href="data/glossary.json">JSON</a></span></li>
+          <li><span title="인천국제공항공사 여객 출·도착 시간표에서 기간 내 실제 운항을 날짜별로 받아 편별로 묶은 표. 지방공항 7곳(한국공항공사 국제선 운항스케줄)도 조회.">한국↔유럽·중동 주간 운항(공항 공식) <span class="ab-dl-m">· 72행 · 2026-12-23</span></span><span><a href="data/schedule_week.csv" download>CSV</a><a href="data/schedule_week.json">JSON</a></span></li>
+          <li><span title="한국–유럽·중동 직항에 투입되는 항공사·기종별 좌석 수와 배치(프리미엄 이코노미 포함). AeroLOPA·seatmaps.com·항공사 자료 기준.">기종별 좌석 구성 <span class="ab-dl-m">· 22행 · 2026-12-23</span></span><span><a href="data/seat_configs.csv" download>CSV</a><a href="data/seat_configs.json">JSON</a></span></li>
           <li><span title="주간 운항 스케줄의 기간·조회일.">주간 스케줄 조회 기간 <span class="ab-dl-m">· 1행 · 2026-12-23</span></span><span><a href="data/week_meta.csv" download>CSV</a><a href="data/week_meta.json">JSON</a></span></li>
-          <li><span title="공항 공식 스케줄에 없거나 바뀔 예정인 신규 취항·증편·운휴·추진 노선. 근거 기사 포함.">신규·추진·계절 노선(뉴스) <span class="ab-dl-m">· 16행 · 2026-12-23</span></span><span><a href="data/winter_planned.csv" download>CSV</a><a href="data/winter_planned.json">JSON</a></span></li>
+          <li><span title="공항 공식 스케줄에 없거나 바뀔 예정인 신규 취항·증편·운휴·추진 노선. 근거 기사 포함.">신규·추진·계절 노선(뉴스) <span class="ab-dl-m">· 23행 · 2026-12-23</span></span><span><a href="data/winter_planned.csv" download>CSV</a><a href="data/winter_planned.json">JSON</a></span></li>
         </ul>
       </div>
     </div>
@@ -85,7 +86,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
   <!-- 항공 공급 (원문) -->
   <section class="ab-page" id="supply" hidden>
     <p class="ab-lead" id="supply-takeaway" style="margin-bottom: var(--cds-gap-md);">수도 공항 직항은 주 <span class="ab-strong" data-source="headline" data-field="project_weekly" data-row="0">—</span>회,
-      그중 <span class="ab-strong" data-source="headline" data-field="night_pct" data-row="0">—</span>%가 밤 시간대(20시~06시)에 출발합니다. 유럽 전체는 한국 출발 주 <span class="ab-strong" data-source="headline" data-field="all_weekly" data-row="0">—</span>회입니다.</p>
+      그중 <span class="ab-strong" data-source="headline" data-field="night_pct" data-row="0">—</span>%가 밤 시간대(20시~06시)에 출발합니다. 유럽·중동 전체는 한국 출발 주 <span class="ab-strong" data-source="headline" data-field="all_weekly" data-row="0">—</span>회입니다.</p>
 
     <div class="ab-kpis" id="kpi-dest"></div>
 
@@ -114,7 +115,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
     <div class="ab-card" id="card-airline" style="margin-bottom: var(--cds-gap-md);">
       <h3>항공사별 주간 운항</h3>
       <p class="ab-note">수도 공항 노선 비중이 큰 항공사가 핵심 파트너 후보입니다.</p>
-      <div class="ab-legend"><span><span class="ab-sw" id="sw-proj"></span>수도 공항</span><span><span class="ab-sw" id="sw-other"></span>기타 유럽</span></div>
+      <div class="ab-legend"><span><span class="ab-sw" id="sw-proj"></span>수도 공항</span><span><span class="ab-sw" id="sw-other"></span>기타 유럽·중동</span></div>
       <div class="ab-chart" id="chart-airline" data-source="by_airline"><div class="ab-box"></div><div class="ab-tip" hidden></div></div>
     </div>
 
@@ -144,12 +145,12 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
   <section class="ab-page" id="week" hidden>
     <div class="ab-kpis" id="week-kpis">
       <div class="ab-card">
-        <div class="ab-k-label">한국 → 유럽</div>
+        <div class="ab-k-label">한국 → 유럽·중동</div>
         <div class="ab-num dash-skeleton" data-source="week_headline" data-field="out_total" data-row="0">—</div>
         <div class="ab-k-sub">주간 운항 횟수 · <span data-source="week_meta" data-field="label" data-row="0">—</span></div>
       </div>
       <div class="ab-card">
-        <div class="ab-k-label">유럽 → 한국</div>
+        <div class="ab-k-label">유럽·중동 → 한국</div>
         <div class="ab-num dash-skeleton" data-source="week_headline" data-field="in_total" data-row="0">—</div>
         <div class="ab-k-sub">주간 운항 횟수 · <span data-source="week_meta" data-field="label" data-row="0">—</span></div>
       </div>
@@ -157,7 +158,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
       <div class="ab-card" id="week-kpi-routes">
         <div class="ab-k-label">운항 노선 · 항공사</div>
         <div class="ab-num dash-skeleton" data-source="week_headline" data-field="routes" data-row="0">—</div>
-        <div class="ab-k-sub">한국–유럽 공항 쌍 · 항공사 <span data-source="week_headline" data-field="airlines" data-row="0">—</span>곳</div>
+        <div class="ab-k-sub">한국–유럽·중동 공항 쌍 · 항공사 <span data-source="week_headline" data-field="airlines" data-row="0">—</span>곳</div>
       </div>
     </div>
 
@@ -181,12 +182,12 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
         <div>
           <h3>읽는 법 · 출처</h3>
           <ul class="ab-list">
-            <li><div>시각은 <span class="ab-strong">한국 공항 기준</span>입니다. 한국→유럽은 한국 출발 시각, 유럽→한국은 한국 도착 시각이며, 현지 출·도착 시각은 공항 자료에 없습니다.</div></li>
+            <li><div>시각은 <span class="ab-strong">한국 공항 기준</span>입니다. 한국→유럽·중동은 한국 출발 시각, 유럽·중동→한국은 한국 도착 시각이며, 현지 출·도착 시각은 공항 자료에 없습니다.</div></li>
             <li><div>인천은 <span class="ab-strong">인천국제공항공사 여객 출·도착 시간표</span>(날짜별 실제 운항)로 <span data-source="week_meta" data-field="label" data-row="0">—</span>을 하루씩 받아 셌습니다. <span data-source="week_meta" data-field="queried" data-row="0">—</span> 조회.</div></li>
             <li><div>지방공항 7곳(김해·청주·대구·무안·양양·제주·김포)은 <span class="ab-strong">한국공항공사 국제선 운항스케줄</span>로 같은 기간을 조회했습니다.</div></li>
-            <li><div><span class="ab-strong">수도 공항</span>(14개국)을 중점으로 표시했습니다. 독일 베를린과 튀르키예 앙카라는 한국 직항이 없어 "–"로 나옵니다.</div></li>
+            <li><div><span class="ab-strong">수도 공항</span>(16개국)을 중점으로 표시했습니다. 독일 베를린과 튀르키예 앙카라는 한국 직항이 없어 "–"로 나옵니다.</div></li>
             <li><div>같은 편이 날에 따라 시각만 조금 다르면 한 줄로 합치고, 다른 시각은 '비고'에 적었습니다. 공동운항(코드셰어)은 실제 운항편 하나로 세고, 판매 편명은 '공동운항' 열에 적었습니다.</div></li>
-            <li><div>권역 구분: 서유럽(영국·프랑스·독일·네덜란드), 남유럽(이탈리아·스페인·포르투갈), 중·동유럽(체코·오스트리아·헝가리·폴란드), 북유럽(핀란드·덴마크), 튀르키예.</div></li>
+            <li><div>권역 구분: 서유럽(영국·프랑스·독일·네덜란드), 남유럽(이탈리아·스페인·포르투갈), 중·동유럽(체코·오스트리아·헝가리·폴란드), 북유럽(핀란드·덴마크), 튀르키예, 중동(아랍에미리트·카타르). 아랍에미리트 수도 공항은 아부다비이고, 두바이는 함께 둡니다.</div></li>
             <li><div><span data-source="week_meta" data-field="season_note" data-row="0">—</span></div></li>
           </ul>
         </div>
@@ -200,6 +201,25 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
 
   <!-- 요일별 운항 -->
   <!-- 출발 공항별 (한국 공항이 둘 이상인 허브에만 나온다) -->
+  <section class="ab-page" id="airlines" hidden>
+    <p class="ab-lead" style="margin-bottom: var(--cds-gap-md);">한국 출발편(<span data-source="week_meta" data-field="label" data-row="0">—</span>, 공항 공식 시간표)을 항공사 기준으로 봅니다. 행은 항공사, 열은 유럽·중동 취항지, 칸은 주간 운항 횟수입니다. 항공사 이름을 누르면 아래에 그 항공사의 편 목록이 나옵니다.</p>
+    <div class="ab-card" id="card-al-matrix" style="margin-bottom: var(--cds-gap-md);">
+      <h3>항공사 × 취항지 (한국 출발, 회/주)</h3>
+      <p class="ab-note" id="al-note"></p>
+      <div class="ab-mx-wrap"><table class="ab-al-mx" id="table-al-matrix"><thead></thead><tbody></tbody></table></div>
+    </div>
+    <div class="ab-card" id="card-al-list">
+      <h3><span id="al-sel-name">—</span> 편 목록</h3>
+      <p class="ab-note" id="al-sel-sub"></p>
+      <div class="ab-tablebox">
+        <table class="ab-table" id="table-al-list">
+          <thead><tr><th><button disabled>편명</button></th><th><button disabled>출발</button></th><th><button disabled>유럽·중동 공항</button></th><th><button disabled>요일</button></th><th><button disabled>주간</button></th><th><button disabled>출발 시각</button></th><th><button disabled>기종</button></th><th><button disabled>좌석</button></th><th><button disabled>주간 공급석</button></th><th><button disabled>공동운항</button></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="ab-page" id="origin" hidden>
     <p class="ab-lead" style="margin-bottom: var(--cds-gap-md);">한국 출발편(<span data-source="week_meta" data-field="label" data-row="0">—</span>, 공항 공식 시간표)을 출발 공항 기준으로 나눠 봅니다. 카드나 아래 버튼으로 공항을 고르면 그 공항의 항공사·목적지·요일별 출발이 나옵니다.</p>
     <div class="ab-kpis" id="origin-kpis"></div>
@@ -221,7 +241,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
           <h4 class="ab-h4">목적지별 주간 운항</h4>
           <div class="ab-tablebox">
             <table class="ab-table" id="table-og-dest">
-              <thead><tr><th><button disabled>유럽 공항</button></th><th><button disabled>주간 운항</button></th><th><button disabled>항공사(회/주)</button></th></tr></thead>
+              <thead><tr><th><button disabled>유럽·중동 공항</button></th><th><button disabled>주간 운항</button></th><th><button disabled>항공사(회/주)</button></th></tr></thead>
               <tbody></tbody>
             </table>
           </div>
@@ -296,13 +316,13 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
   <section class="ab-page" id="detail" hidden>
     <p class="ab-lead">공항 공식 시간표(<span data-source="week_meta" data-field="label" data-row="0">—</span>)의 편별 운항에, 운항기록으로 확인한 투입 기종과 '기종별 좌석'의 좌석 수를 편명으로 붙인 목록입니다.</p>
     <div class="ab-kpis" style="margin-top: var(--cds-gap-md);">
-      <div class="ab-card"><div class="ab-k-label">한국→유럽 주간 운항</div>
+      <div class="ab-card"><div class="ab-k-label">한국→유럽·중동 주간 운항</div>
         <div class="ab-num dash-skeleton" data-source="detail_headline" data-field="out_weekly" data-row="0">—</div>
-        <div class="ab-k-sub">유럽→한국 <span data-source="detail_headline" data-field="in_weekly" data-row="0">—</span>회</div></div>
-      <div class="ab-card"><div class="ab-k-label">한국→유럽 주간 공급석</div>
+        <div class="ab-k-sub">유럽·중동→한국 <span data-source="detail_headline" data-field="in_weekly" data-row="0">—</span>회</div></div>
+      <div class="ab-card"><div class="ab-k-label">한국→유럽·중동 주간 공급석</div>
         <div class="ab-num dash-skeleton" data-source="detail_headline" data-field="out_seats" data-row="0">—</div>
         <div class="ab-k-sub">기종 확인 편 기준</div></div>
-      <div class="ab-card"><div class="ab-k-label">기종 미확인 (한국→유럽)</div>
+      <div class="ab-card"><div class="ab-k-label">기종 미확인 (한국→유럽·중동)</div>
         <div class="ab-num dash-skeleton" data-source="detail_headline" data-field="out_unknown" data-row="0">—</div>
         <div class="ab-k-sub">편명 수 · 주간 공급석에서 빠짐</div></div>
     </div>
@@ -312,14 +332,14 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
       <div class="ab-filters">
         <div class="ab-frow"><span class="ab-flabel">방향</span><span id="dt-chip-dir" role="group" aria-label="방향"></span></div>
         <div class="ab-frow" id="frow-kr"><span class="ab-flabel">한국 공항</span><span id="dt-chip-kr" role="group" aria-label="한국 공항"></span></div>
-        <div class="ab-frow" id="frow-ph"><span class="ab-flabel">유럽 공항</span><span id="dt-chip-ph" role="group" aria-label="유럽 공항"></span></div>
+        <div class="ab-frow" id="frow-ph"><span class="ab-flabel">유럽·중동 공항</span><span id="dt-chip-ph" role="group" aria-label="유럽·중동 공항"></span></div>
         <div class="ab-frow"><span class="ab-flabel">검색</span><input class="ab-search" id="dt-search" type="search" placeholder="항공사·편명·기종 검색" aria-label="항공편 검색"></div>
       </div>
       <div class="ab-tablebox">
         <table class="ab-table" id="table-detail" data-source="flight_detail" data-row-key="id">
           <thead><tr>
             <th data-field="kr_airport"><button data-dsort="kr_airport">한국 공항</button></th>
-            <th data-field="ph_airport"><button data-dsort="ph_airport">유럽 공항</button></th>
+            <th data-field="ph_airport"><button data-dsort="ph_airport">유럽·중동 공항</button></th>
             <th data-field="airline"><button data-dsort="airline">항공사</button></th>
             <th data-field="flight"><button data-dsort="flight">편명</button></th>
             <th data-field="codeshare"><button data-dsort="codeshare">공동운항</button></th>
@@ -327,7 +347,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
             <th data-field="weekly"><button data-dsort="weekly">주간</button></th>
             <th data-field="kr_time"><button data-dsort="kr_time">한국 시각</button></th>
             <th data-field="time_basis"><button data-dsort="time_basis">시각 기준</button></th>
-            <th data-field="ph_arr"><button data-dsort="ph_arr">유럽 도착(현지)</button></th>
+            <th data-field="ph_arr"><button data-dsort="ph_arr">유럽·중동 도착(현지)</button></th>
             <th data-field="duration"><button data-dsort="duration">비행시간</button></th>
             <th data-field="aircraft"><button data-dsort="aircraft">기종</button></th>
             <th data-field="aircraft_basis"><button data-dsort="aircraft_basis">기종 근거</button></th>
@@ -347,7 +367,7 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
 
   <!-- 기종별 좌석 -->
   <section class="ab-page" id="seats" hidden>
-    <p class="ab-lead">한국–유럽 직항에 투입되는 항공사·기종별 좌석 구성입니다. 같은 기종이라도 항공사·기체마다 좌석 배치가 달라, 이 노선을 운항하는 기체의 배치를 기준으로 정리했습니다.</p>
+    <p class="ab-lead">한국–유럽·중동 직항에 투입되는 항공사·기종별 좌석 구성입니다. 같은 기종이라도 항공사·기체마다 좌석 배치가 달라, 이 노선을 운항하는 기체의 배치를 기준으로 정리했습니다.</p>
     <div class="ab-card" id="card-seat-table" style="margin: var(--cds-gap-md) 0;">
       <h3>클래스별 좌석 수</h3>
       <p class="ab-note">운항 노선과 주간 운항 횟수는 이번 주 공항 공식 스케줄(한국 출발) 기준입니다. 프리미엄 이코노미는 별도 객실이 있는 경우만 따로 셌습니다(다리 공간만 넓은 일반석은 이코노미에 포함). 기종 이름을 누르면 표 아래에 그 기종의 좌석 지도가 열립니다.</p>
@@ -411,6 +431,6 @@ window.HUB = {"slug": "europe", "order": 4, "title": "유럽 항공 데이터 �
   <span>주간 스케줄 12/23~12/29 · 2026-12-23 조회</span>
 </footer>
 </div>
-<script src="../assets/hub.js?v=be9e3a7c"></script>
+<script src="../assets/hub.js?v=3618923b"></script>
 </body>
 </html>

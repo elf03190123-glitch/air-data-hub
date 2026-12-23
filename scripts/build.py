@@ -201,6 +201,7 @@ KTO_PAGE = "outbound"  # 두 번째 인덱스(한국인 해외여행 목적지 �
 INB_RANK_FILE = ROOT / "data" / "inbound_rank.json"
 INB_PAGE = "inbound"  # 세 번째 인덱스(방한 외국인 국적별 순위) 폴더 (2026-12-11 EJ)
 OLD_AIR_PAGE = "air-traffic"  # 처음 만든 주소 — 메인으로 넘겨주는 페이지만 둔다
+OLD_HUB_PAGES = {"middle-east-south-asia": "south-asia"}  # 옛 허브 주소 → 새 허브 (2026-12-23 EJ: 중동 3곳은 유럽·중동 허브로, 남은 허브는 서남아시아)
 
 
 def hub_weekly(h: dict, sel=None, *, all_dest: bool = False) -> int:
@@ -256,7 +257,8 @@ RANK_KINDS = {
 def redirect_page(to: str) -> str:
     """옛 주소에서 새 주소로 넘겨주는 빈 페이지."""
     return (f'<!doctype html>\n<html lang="ko"><head><meta charset="utf-8"><title>항공 데이터 허브</title>'
-            f'<meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{to}"></head>'
+            f'<meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{to}">'
+            f'<script>location.replace("{to}" + location.hash)</script></head>'
             f'<body><p><a href="{to}">항공 데이터 허브로 이동</a></p></body></html>\n')
 
 
@@ -543,6 +545,7 @@ def main() -> None:
     files: dict[str, str] = {"index.html": render_rank_page(hubs, "air", airports), f"{KTO_PAGE}/index.html": render_rank_page(hubs, "kto", airports),
                              f"{INB_PAGE}/index.html": render_rank_page(hubs, "inb", airports),
                              f"{OLD_AIR_PAGE}/index.html": redirect_page("../")}
+    files.update({f"{old}/index.html": redirect_page(f"../{new}/") for old, new in OLD_HUB_PAGES.items()})
     for a in airports:
         slug = a["cfg"]["slug"]
         files[f"airports/{slug}/index.html"] = render_airport_page(a, hubs)
@@ -569,6 +572,8 @@ def main() -> None:
 
     for h in hubs:  # 허브별 data 폴더는 통째로 다시 만든다 (지운 데이터셋이 남지 않게)
         shutil.rmtree(SITE / h["cfg"]["slug"] / "data", ignore_errors=True)
+    for old in OLD_HUB_PAGES:  # 옛 허브 주소에는 넘겨주는 페이지만 남긴다
+        shutil.rmtree(SITE / old / "data", ignore_errors=True)
     for rel, text in files.items():
         p = SITE / rel
         p.parent.mkdir(parents=True, exist_ok=True)

@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`, `middle-east-south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`(유럽·중동), `south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). 바닥글은 "Prepared by EJ"(목록·모든 허브, `build.py`, 2026-12-08 사용자 요청). 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -35,7 +35,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, middle-east-south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, philippines). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, philippines). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -127,7 +127,7 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 개요 카드와 요일별 차트는 권역별(서유럽·남유럽·중·동유럽·북유럽·튀르키예)로 묶는다. 공항 행에는 나라를 표시한다.
   - 좌석이 편마다 달라지는 경우는 주로 들어가는 버전으로 계산하고 비고에 적는다(LOT 787-8/9, 핀에어 A350 두 버전, 대한항공 777 A/B).
 - 2026-11-18 탭 주소(`#탭`)로 열 때 화면이 그 섹션 위치로 내려가던 문제를 고쳤다. `dash-shim.js`가 처음에 `#`을 떼어 두고, `hub.js`가 페이지 로딩이 끝난 뒤(load 이벤트) `#`을 다시 붙인다. 로딩 중에 붙이면 브라우저가 다시 내려간다.
-- 2026-11-18 사용자 요청으로 `middle-east-south-asia` 추가.
+- 2026-11-18 사용자 요청으로 `middle-east-south-asia` 추가(2026-12-23 중동은 유럽 허브로 옮기고 이 허브는 `south-asia`로 바뀜 — 아래).
   - 범위: 중동(아랍에미리트·카타르)과 서남아시아(인도·네팔·스리랑카) 5개국, 인천 직항 6개 공항. 수도 공항 5곳에 모두 직항이 있다.
   - 인천 목록의 타슈켄트(중앙아시아), 양곤(동남아), 아디스아바바(아프리카)는 범위 밖이라 제외.
   - 대한항공 두바이는 2026-02-28 중동 전쟁 이후 운휴 중이다(신규·추진 노선 표에 있음).
@@ -226,5 +226,11 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 한계: 지도·차트(SVG) 안 글자는 번역되지 않는다. JS가 같은 자리 글자를 다시 쓰면 한국어로 돌아갈 수 있다(시장 통계와 같음). 단추 묶음은 `notranslate`.
 - 2026-12-23 유럽 허브를 통합 뒤 처음 다시 수집했다(다른 허브의 OZ→KE 재수집도 같은 순서). `collect_week.py` → 전 주와 편별 비교 → `make_flights.py`의 '기종 없음' 편을 Flightradar24 편 기록(`api.flightradar24.com/common/v1/flight/list.json?query=<편명>&fetchBy=flight`, 브라우저 User-Agent, 실제 운항 = 등록부호가 있는 행)으로 확인 → `aircraft.json`에서 OZ 편을 지우고 KE 편 기재·비고를 고침 → 아시아나 좌석표는 지우고, 옛 아시아나 기체를 쓰는 대한항공 편은 대한항공 좌석표로 옮긴다(예: `KE-772` 302석, AeroLOPA `oz-772-2`). 코드 사전의 OZ 줄도 지운다. 신규·추진 노선 표의 통합·기재 변경 행은 상태를 '통합'·'기재'로 바꾸고 확인한 날짜를 적는다.
   - 트리니티 B777-300ER은 옛 캐세이 기체 두 버전: HL8707 368석(비즈니스 40·프리미엄 32·일반 296, `tw-77w-2`), HL8706 294석(일등석 6 포함, `tw-77w-1`). 유럽 바르셀로나는 HL8707.
+- 2026-12-23 EJ 결정: **중동(아부다비·두바이·도하)을 유럽 허브로 옮겨 '유럽·중동 허브'로 함께 정리한다.**
+  - 유럽·중동 허브: 주소는 `/europe/` 그대로(공유한 링크 유지), 제목·`R`·`nav_name`은 '유럽·중동'. 권역에 '중동'(AUH·DXB·DOH)을 더하고, 수도 공항에 아부다비 AUH·도하 DOH를 넣는다(UAE 수도는 아부다비, 두바이는 함께 둠). 순위표 나라 `아랍에미리트`·`카타르`도 이 허브로 연결. 에티하드·에미레이트·카타르 좌석표·기종·코드 사전·중동 신규·추진 노선(대한항공 두바이 운휴, 엘알 텔아비브, 사우디아 리야드, 부산–두바이 등)을 옮겼다.
+  - 남은 허브는 **서남아시아 허브** `hubs/south-asia/`(인도·네팔·스리랑카, 주소 `/south-asia/`). 옛 주소 `/middle-east-south-asia/`는 `build.py`의 `OLD_HUB_PAGES`로 넘겨주는 페이지만 남긴다(`#탭`도 그대로 넘김).
+- 2026-12-23 EJ 요청: **'항공사별' 탭**(`airlines`) — 항공사 × 취항지 표(행 = 항공사, 열 = 이번 주 운항이 있는 취항지를 권역별로, 칸 = 한국 출발 주간 횟수, 합계 행·열) + 고른 항공사의 편 목록. EJ가 시안 두 개 중 ②(표)를 골랐다. 탭 위치는 '요일별 운항' 다음.
+  - 공통 틀(`hub.html` 섹션 `#airlines`, `hub.js` `drawAirlines()`, `hub.css` `.ab-al-*`)에 넣고, 켜는 허브는 `hub.json` `tabs`에 `airlines`를 넣는다(지금은 유럽·중동만). 데이터는 `flight_detail`의 한국 출발·공항 공식 행이라 따로 데이터 파일은 없다. 열 묶음은 `week_groups` 중 중점 묶음(`tag`)을 뺀 권역, 권역이 없으면 `dest.group`(나라).
+  - 1200px에서 가로 스크롤 없이 들어가도록 칸을 촘촘하게 했다(머리글 .72rem). 공항이 많은 허브(일본·중국)는 가로 스크롤이 생긴다(EJ가 알고 고름).
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

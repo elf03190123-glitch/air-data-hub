@@ -1,0 +1,92 @@
+[
+ {
+  "code": "AI",
+  "category": "항공사",
+  "meaning": "에어인디아"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공"
+ },
+ {
+  "code": "UL",
+  "category": "항공사",
+  "meaning": "스리랑카항공"
+ },
+ {
+  "code": "DL",
+  "category": "항공사",
+  "meaning": "델타항공 (공동운항)"
+ },
+ {
+  "code": "OM",
+  "category": "항공사",
+  "meaning": "몽골항공 (공동운항)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "DEL",
+  "category": "공항",
+  "meaning": "델리 인디라간디국제공항 (인도 수도)"
+ },
+ {
+  "code": "KTM",
+  "category": "공항",
+  "meaning": "카트만두 트리부반국제공항 (네팔 수도)"
+ },
+ {
+  "code": "CMB",
+  "category": "공항",
+  "meaning": "콜롬보 반다라나이케국제공항 (스리랑카 수도권)"
+ },
+ {
+  "code": "MLE",
+  "category": "공항",
+  "meaning": "말레 벨라나국제공항 (직항 없음)"
+ },
+ {
+  "code": "77W",
+  "category": "기종",
+  "meaning": "B777-300ER"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "788",
+  "category": "기종",
+  "meaning": "B787-8"
+ },
+ {
+  "code": "781",
+  "category": "기종",
+  "meaning": "B787-10"
+ },
+ {
+  "code": "333",
+  "category": "기종",
+  "meaning": "A330-300"
+ },
+ {
+  "code": "332",
+  "category": "기종",
+  "meaning": "A330-200"
+ },
+ {
+  "code": "(+1)",
+  "category": "표기 규칙",
+  "meaning": "다음 날 도착"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ }
+]

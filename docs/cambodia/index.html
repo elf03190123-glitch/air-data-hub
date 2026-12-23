@@ -12,7 +12,7 @@
 <script>try{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}catch(e){}</script>
 <script src="../assets/fontsize.js?v=6299d925" defer></script>
 <script src="../assets/lang.js?v=baa79b06"></script>
-<link rel="stylesheet" href="../assets/hub.css?v=65b00c25">
+<link rel="stylesheet" href="../assets/hub.css?v=e9dd2cda">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>window.DASH_SOURCES = ["flights", "glossary", "schedule_timeline", "schedule_week", "seat_configs", "week_meta", "winter_planned"];
@@ -36,6 +36,7 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
     <button class="ab-tab" role="tab" data-tab="week" id="tab-week">주간 운항 스케줄</button>
     <button class="ab-tab" role="tab" data-tab="origin" id="tab-origin">출발 공항별</button>
     <button class="ab-tab" role="tab" data-tab="days" id="tab-days">요일별 운항</button>
+    <button class="ab-tab" role="tab" data-tab="airlines" id="tab-airlines">항공사별</button>
     <button class="ab-tab" role="tab" data-tab="routes" id="tab-routes">신규·추진 노선</button>
     <button class="ab-tab" role="tab" data-tab="detail" id="tab-detail">항공편 상세</button>
     <button class="ab-tab" role="tab" data-tab="supply" id="tab-supply">항공 공급</button>
@@ -199,6 +200,25 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
 
   <!-- 요일별 운항 -->
   <!-- 출발 공항별 (한국 공항이 둘 이상인 허브에만 나온다) -->
+  <section class="ab-page" id="airlines" hidden>
+    <p class="ab-lead" style="margin-bottom: var(--cds-gap-md);">한국 출발편(<span data-source="week_meta" data-field="label" data-row="0">—</span>, 공항 공식 시간표)을 항공사 기준으로 봅니다. 행은 항공사, 열은 캄보디아 취항지, 칸은 주간 운항 횟수입니다. 항공사 이름을 누르면 아래에 그 항공사의 편 목록이 나옵니다.</p>
+    <div class="ab-card" id="card-al-matrix" style="margin-bottom: var(--cds-gap-md);">
+      <h3>항공사 × 취항지 (한국 출발, 회/주)</h3>
+      <p class="ab-note" id="al-note"></p>
+      <div class="ab-mx-wrap"><table class="ab-al-mx" id="table-al-matrix"><thead></thead><tbody></tbody></table></div>
+    </div>
+    <div class="ab-card" id="card-al-list">
+      <h3><span id="al-sel-name">—</span> 편 목록</h3>
+      <p class="ab-note" id="al-sel-sub"></p>
+      <div class="ab-tablebox">
+        <table class="ab-table" id="table-al-list">
+          <thead><tr><th><button disabled>편명</button></th><th><button disabled>출발</button></th><th><button disabled>캄보디아 공항</button></th><th><button disabled>요일</button></th><th><button disabled>주간</button></th><th><button disabled>출발 시각</button></th><th><button disabled>기종</button></th><th><button disabled>좌석</button></th><th><button disabled>주간 공급석</button></th><th><button disabled>공동운항</button></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="ab-page" id="origin" hidden>
     <p class="ab-lead" style="margin-bottom: var(--cds-gap-md);">한국 출발편(<span data-source="week_meta" data-field="label" data-row="0">—</span>, 공항 공식 시간표)을 출발 공항 기준으로 나눠 봅니다. 카드나 아래 버튼으로 공항을 고르면 그 공항의 항공사·목적지·요일별 출발이 나옵니다.</p>
     <div class="ab-kpis" id="origin-kpis"></div>
@@ -410,6 +430,6 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
   <span>주간 스케줄 12/9~12/15 · 2026-12-09 조회</span>
 </footer>
 </div>
-<script src="../assets/hub.js?v=be9e3a7c"></script>
+<script src="../assets/hub.js?v=3618923b"></script>
 </body>
 </html>
