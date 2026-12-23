@@ -89,12 +89,12 @@ LANG_PILL = ('<div class="lang-pill" role="group" aria-label="언어 Language">'
                        for k, t, n in [("en", "EN", "English"), ("ko", "한", "한국어"), ("zh-TW", "繁", "繁體中文"), ("zh-CN", "简", "简体中文")])
              + '</div>')
 # 글자 크기 알약 단추 (허브 머리말·목록 페이지 공통). 동작은 template/fontsize.js. 언어 단추와 한 묶음(번역하지 않음)
-# 작성자 표기는 바닥글이 아니라 알약 단추 바로 위에 둔다 (2026-12-24 EJ)
-FS_PILL = ('<div class="ab-side"><p class="ab-by notranslate" translate="no">Prepared by EJ</p>'
-           '<div class="ab-tools notranslate" translate="no">' + LANG_PILL + '<div class="fs-pill" role="group" aria-label="글자 크기">'
+FS_PILL = ('<div class="ab-tools notranslate" translate="no">' + LANG_PILL + '<div class="fs-pill" role="group" aria-label="글자 크기">'
            '<button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button>'
            '<button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button>'
-           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>')
+           '<button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div>')
+# 작성자 표기: 바닥글이 아니라 제목·소개 글 아래, 인덱스 알약 단추(목록 페이지)·탭(허브)·핵심 지표(공항) 바로 위 (2026-12-24 EJ)
+BYLINE = '<p class="ab-by notranslate" translate="no">Prepared by EJ</p>'
 
 
 def to_csv(rows: list[dict]) -> str:
@@ -179,6 +179,8 @@ def render_hub(hub: dict) -> str:
             return downloads if OFFER_DOWNLOADS else ""
         if k == "fs_pill":
             return FS_PILL
+        if k == "byline":
+            return BYLINE
         v = cfg.get(k, DEFAULTS.get(k, ""))
         return v if isinstance(v, str) else str(v)
 
@@ -286,7 +288,7 @@ def rank_switch(kind: str, prefix: str) -> str:
     items = [("air", prefix or "./", "출발 항공 여객 순위", "항공정보포털"), ("kto", f"{prefix}{KTO_PAGE}/", "한국인 목적지 순위", "관광공사"),
              ("inb", f"{prefix}{INB_PAGE}/", "방한 외국인 순위", "관광공사"), ("reg", f"{prefix}{REG_PAGE}/", "지역별 허브", "")]
     links = "".join(f'<a href="{href}"{" aria-current=\"page\"" if k == kind else ""}>{label}{f" <small>{src}</small>" if src else ""}</a>' for k, href, label, src in items)
-    return f'  <nav class="rk-switch" aria-label="보기 기준">{links}</nav>'
+    return f'  {BYLINE}\n  <nav class="rk-switch" aria-label="보기 기준">{links}</nav>'
 
 
 def rank_note(kind: str, rank: dict) -> str:
@@ -405,6 +407,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         f'  <div class="ab-topbar"><p class="ab-crumb"><a href="{pre}">‹ 항공 데이터 허브</a></p>{FS_PILL}</div>',
         f'  <h1 class="ab-title">{esc(c["short"])} 허브공항 모니터링</h1>',
         f'  <p class="ab-lead">{esc(c["lead"])}</p>',
+        f'  {BYLINE}',
         '  <div class="ap-kpis">',
         f'    <div class="ap-kpi"><span>{esc(lab)} 국내 도시</span><b>{m["connection_cities"]}<small>곳</small></b><i>{esc(day)} 하루 운항 기준</i></div>',
         f'    <div class="ap-kpi"><span>{esc(st)}주 안 · 밖</span><b>{len(home)} · {len(away)}</b><i>{esc(st)}주 밖은 {len(states)}개 주</i></div>',

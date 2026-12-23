@@ -7,7 +7,7 @@
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
 - **허브**: `philippines`, `central-asia`, `americas`, `europe`(유럽·중동), `south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`
 - **원 데이터 내려받기는 꺼 둔다** (2026-12-24 EJ: "지금은 주고 싶지 않고, 나중에 내가 원할 때 제공"). `build.py`의 `OFFER_DOWNLOADS = False` → 허브 '활용 방법'의 내려받기 안내·CSV/JSON 링크, 공항 페이지 링크, CSV 파일을 만들지 않는다. 화면이 읽는 허브 `data/*.json`은 남는다. EJ가 다시 공개하라고 할 때만 True로 바꾼다.
-- **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). "Prepared by EJ"는 바닥글이 아니라 맨 위 알약 단추(언어·글자 크기) 바로 위에 둔다(목록·모든 허브·공항 페이지 공통, `build.py`의 `FS_PILL` 안 `.ab-by`, 2026-12-24 EJ). 바닥글에는 기준 문구만 남긴다. 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
+- **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). "Prepared by EJ"는 바닥글이 아니라 제목·소개 글 아래에 둔다: 목록 페이지 4개는 인덱스 알약 단추(출발 항공 여객 순위…) 바로 위, 허브는 주간 스케줄 줄 아래·탭 바로 위, 공항 페이지는 핵심 지표 바로 위(`build.py`의 `BYLINE`, 허브는 `hub.html`의 `{{byline}}`, 2026-12-24 EJ — 언어·글자 크기 알약 위가 아님). 바닥글에는 기준 문구만 남긴다. 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
 ## 나라 허브 기본 규칙 (2026-11-15 사용자 결정)
