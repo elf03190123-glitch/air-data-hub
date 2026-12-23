@@ -1,0 +1,32 @@
+{
+ "KC910": {
+  "aircraft": "B767-300ER (대형)",
+  "note": "12/18~12/23 모두 B767-300ER(EI-KEA·KEB)",
+  "src": "https://www.flightradar24.com/data/flights/kc910"
+ },
+ "KC210": {
+  "aircraft": "A321LR (중소형)",
+  "note": "A321neo 계열(EI-KGB·KGF·KGJ)",
+  "src": "https://www.flightradar24.com/data/flights/kc210"
+ },
+ "KC230": {
+  "aircraft": "A321LR (중소형)",
+  "note": "12/21부터 월요일편 추가(주 4회). 12/21 EI-KGC",
+  "src": "https://www.flightradar24.com/data/flights/kc230"
+ },
+ "DV806": {
+  "aircraft": "B737 MAX 8 (중소형)",
+  "note": "UP-B3742. 여름 발표 편명은 DV467/468·B737-800이었으나 동계 실제 운항은 DV806/805",
+  "src": "https://www.flightradar24.com/data/flights/dv806"
+ },
+ "T5678": {
+  "aircraft": "B777-200LR (대형)",
+  "note": "12/22는 B777-300ER(EZ-A782)이 운항. 예정 기종은 B777-200LR",
+  "src": "https://www.flightradar24.com/data/flights/t5678"
+ },
+ "T5674": {
+  "aircraft": "B777-200LR (대형)",
+  "note": "12/17은 B777-300ER(EZ-A782), 12/31 예정은 B777-300. 예정 기종은 B777-200LR",
+  "src": "https://www.flightradar24.com/data/flights/t5674"
+ }
+}

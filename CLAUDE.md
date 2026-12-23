@@ -36,7 +36,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴 — 지금은 내려받기를 꺼 둠, `OFFER_DOWNLOADS`) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, myanmar, philippines). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: central-asia, americas, europe, south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, myanmar, philippines). 모든 허브(2026-12-24 central-asia도 바꿈) |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |

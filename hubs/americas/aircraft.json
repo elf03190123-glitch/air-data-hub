@@ -8,8 +8,9 @@
   "note": "일부 날 KE011과 기재를 맞바꿔 A380 투입(11/16 확인)"
  },
  "KE011": {
-  "aircraft": "A380-800",
-  "note": "일부 날 KE017과 기재를 맞바꿔 B747-8I 투입(11/16 확인)"
+  "aircraft": "B747-8I",
+  "note": "12/16~12/23 8일 중 5일 B747-8I, 3일 A380(옛 아시아나 기체 포함). 많이 쓴 기종으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke11"
  },
  "KE023": {
   "aircraft": "B787-10",
@@ -20,8 +21,9 @@
   "note": ""
  },
  "KE047": {
-  "aircraft": "B787-9",
-  "note": ""
+  "aircraft": "B787-10",
+  "note": "옛 OZ272. 12/17부터 매일, B787-10(B787-9에서 바뀜)",
+  "src": "https://www.flightradar24.com/data/flights/ke47"
  },
  "KE005": {
   "aircraft": "B777-300ER (프레스티지 슬리퍼)",
@@ -74,26 +76,6 @@
  "KE077": {
   "aircraft": "A350-900",
   "note": ""
- },
- "OZ202": {
-  "aircraft": "A380-800",
-  "note": "12/17부터 KE015로 편명 변경"
- },
- "OZ204": {
-  "aircraft": "A350-900",
-  "note": "12/17부터 KE019로 편명 변경·A380 투입 예정"
- },
- "OZ212": {
-  "aircraft": "A350-900",
-  "note": "12/17부터 KE027로 편명 변경·B787-10 투입 예정"
- },
- "OZ222": {
-  "aircraft": "A350-900",
-  "note": "12/17부터 KE083으로 편명 변경·B777-300ER 투입 예정"
- },
- "OZ224": {
-  "aircraft": "A350-900",
-  "note": "12/17부터 KE087로 편명 변경"
  },
  "YP135": {
   "aircraft": "B787-9",
@@ -178,5 +160,30 @@
  "AM091": {
   "aircraft": "B787-9",
   "note": "날에 따라 B787-8과 번갈아 운항. 귀국편 AM090은 몬테레이 경유"
+ },
+ "KE015": {
+  "aircraft": "A380-800 (옛 아시아나 495석)",
+  "note": "옛 OZ202. 12/17~12/23 운항기록 모두 옛 아시아나 A380(HL7625·7626·7634·7640)",
+  "src": "https://www.flightradar24.com/data/flights/ke15"
+ },
+ "KE019": {
+  "aircraft": "A380-800",
+  "note": "옛 OZ204. 12/17부터 대한항공 A380(HL7619·7621·7622). 1/2 하루 B747-8I 예정",
+  "src": "https://www.flightradar24.com/data/flights/ke19"
+ },
+ "KE027": {
+  "aircraft": "B787-10",
+  "note": "옛 OZ212. 12/17부터 B787-10",
+  "src": "https://www.flightradar24.com/data/flights/ke27"
+ },
+ "KE083": {
+  "aircraft": "B777-300ER (코스모 스위트 2.0)",
+  "note": "옛 OZ222. 12/17부터 B777-300ER(KE085와 같은 기체군). 기체별 좌석 버전은 KE085와 같다고 보고 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke83"
+ },
+ "KE087": {
+  "aircraft": "B777-300ER (코스모 스위트 2.0)",
+  "note": "옛 OZ224. 12/17부터 B777-300ER(KE085와 같은 기체군). 12/24 하루 B777-300",
+  "src": "https://www.flightradar24.com/data/flights/ke87"
  }
 }

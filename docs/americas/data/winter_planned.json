@@ -1,5 +1,34 @@
 [
  {
+  "id": "W-DL-SLC-W",
+  "status": "감편",
+  "kind": "동계 감편(매일 → 주 3회)",
+  "airline": "델타항공",
+  "kr_code": "ICN",
+  "kr_airport": "인천",
+  "ph_code": "SLC",
+  "ph_airport": "솔트레이크시티",
+  "period": "2026-12-25 ~ (동계)",
+  "days": "화·금·일",
+  "weekly": 3,
+  "out_time": "DL172 18:40",
+  "in_time": "DL173 (인천 16:20 도착)",
+  "note": "인천 시간표에서 12/25부터 주 3회(화·금·일)로 줄었다(11월은 매일). 지난 동계(2025-10-26~2026-03-28)도 주 3회였다. 올해 동계 감편 공지는 찾지 못했다. A350-900.",
+  "src1_name": "델타항공 여행사 공지",
+  "src1_date": "2026-02",
+  "src1_title": "델타항공, 인천–솔트레이크시티 직항 노선 (동계 주 3회)",
+  "src1_url": "https://pro.delta.com/content/agency/kr/ko/news/news-archive/2026/february-2026/delta-air-lines--incheon-salt-lake-city-nonstop-service.html",
+  "src2_name": "",
+  "src2_date": "",
+  "src2_title": "",
+  "src2_url": "",
+  "src3_name": "",
+  "src3_date": "",
+  "src3_title": "",
+  "src3_url": "",
+  "fn": 1
+ },
+ {
   "id": "W-KE-EWR",
   "status": "예정",
   "kind": "신규(재취항)",
@@ -26,11 +55,11 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 1
+  "fn": 2
  },
  {
   "id": "W-KEOZ-INTEG",
-  "status": "예정",
+  "status": "통합",
   "kind": "편명 통합(아시아나→대한항공)",
   "airline": "대한항공(옛 아시아나편)",
   "kr_code": "ICN",
@@ -42,7 +71,7 @@
   "weekly": null,
   "out_time": "OZ202→KE015, OZ204→KE019, OZ212→KE027, OZ222→KE083, OZ224→KE087",
   "in_time": "OZ201→KE016, OZ203→KE020, OZ211→KE028, OZ221→KE084, OZ223→KE088",
-  "note": "같은 날부터 일부 기재 변경(LA KE019 A380, 샌프란시스코 B787-10, 뉴욕 KE083 B777-300ER). 통합 전날(12/16) 인천 출발 5편 결항.",
+  "note": "같은 날부터 일부 기재 변경(LA KE019 A380, 샌프란시스코 B787-10, 뉴욕 KE083 B777-300ER). 통합 전날(12/16) 인천 출발 5편 결항. 12/24 확인: 인천 시간표에 OZ 편이 없어지고 KE015·019(LA)·027(샌프란시스코)·083·087(뉴욕)로 운항.",
   "src1_name": "AeroRoutes",
   "src1_date": "2026-11-09",
   "src1_title": "Korean Air – Asiana Airlines Flight Number Changes – 08NOV26",
@@ -55,11 +84,11 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 2
+  "fn": 3
  },
  {
   "id": "W-KE-SEA",
-  "status": "예정",
+  "status": "통합",
   "kind": "증편(옛 아시아나편 주 5→7회)",
   "airline": "대한항공",
   "kr_code": "ICN",
@@ -71,7 +100,7 @@
   "weekly": 14,
   "out_time": "KE041 16:10 출발, KE047 21:20 출발",
   "in_time": "KE042 15:55 도착, KE048 05:20 도착",
-  "note": "KE047/048은 옛 OZ272/271. 대한항공 시애틀 주 12→14회.",
+  "note": "KE047/048은 옛 OZ272/271. 대한항공 시애틀 주 12→14회. 12/24 확인: KE047 매일 운항, 기종은 B787-10.",
   "src1_name": "AeroRoutes",
   "src1_date": "2026-09-17",
   "src1_title": "Korean Air – Asiana Airlines Seattle Service Changes From Oct 2026",
@@ -84,13 +113,13 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 3
+  "fn": 4
  },
  {
   "id": "W-OZ-HNL",
   "status": "운휴",
   "kind": "운휴 연장",
-  "airline": "아시아나항공",
+  "airline": "대한항공(옛 아시아나편)",
   "kr_code": "ICN",
   "kr_airport": "인천",
   "ph_code": "HNL",
@@ -100,7 +129,7 @@
   "weekly": null,
   "out_time": "",
   "in_time": "",
-  "note": "엔진·부품 수급 지연. 예약은 대한항공편으로 옮김(대한항공 호놀룰루 12/7~2/28 주 14회).",
+  "note": "엔진·부품 수급 지연. 예약은 대한항공편으로 옮김(대한항공 호놀룰루 12/7~2/28 주 14회). 12/17 통합 뒤 호놀룰루는 대한항공 KE051·053 매일(12/24 확인).",
   "src1_name": "뉴시스",
   "src1_date": "2026-07-29",
   "src1_title": "아시아나항공, 호놀룰루 노선 비운항 1년 연장…\"항공기 엔진·부품 수급 지연\"",
@@ -113,7 +142,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 4
+  "fn": 5
  },
  {
   "id": "W-KE-ATL",
@@ -142,7 +171,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 5
+  "fn": 6
  },
  {
   "id": "W-KE-LAS-CES",
@@ -171,7 +200,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 6
+  "fn": 7
  },
  {
   "id": "W-DL-LAS-CES",
@@ -200,7 +229,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 7
+  "fn": 8
  },
  {
   "id": "W-KE-LAS-A350",
@@ -229,7 +258,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 8
+  "fn": 9
  },
  {
   "id": "W-WS-YYC",
@@ -258,7 +287,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 9
+  "fn": 10
  },
  {
   "id": "W-AC-YUL",
@@ -287,7 +316,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 10
+  "fn": 11
  },
  {
   "id": "W-PARATA-LAX",
@@ -316,7 +345,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 11
+  "fn": 12
  },
  {
   "id": "W-TW-US",
@@ -345,6 +374,6 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 12
+  "fn": 13
  }
 ]
