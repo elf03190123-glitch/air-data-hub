@@ -6,6 +6,7 @@
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
 - **허브**: `philippines`, `central-asia`, `americas`, `europe`(유럽·중동), `south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`
+- **원 데이터 내려받기는 꺼 둔다** (2026-12-24 EJ: "지금은 주고 싶지 않고, 나중에 내가 원할 때 제공"). `build.py`의 `OFFER_DOWNLOADS = False` → 허브 '활용 방법'의 내려받기 안내·CSV/JSON 링크, 공항 페이지 링크, CSV 파일을 만들지 않는다. 화면이 읽는 허브 `data/*.json`은 남는다. EJ가 다시 공개하라고 할 때만 True로 바꾼다.
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). "Prepared by EJ"는 바닥글이 아니라 맨 위 알약 단추(언어·글자 크기) 바로 위에 둔다(목록·모든 허브·공항 페이지 공통, `build.py`의 `FS_PILL` 안 `.ab-by`, 2026-12-24 EJ). 바닥글에는 기준 문구만 남긴다. 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
 
@@ -32,7 +33,7 @@
 | `template/lang.js` | 언어 알약 단추 「EN · 한 · 繁 · 简」(**기본 영어**, 두 번째 한국어 — 2026-12-11 EJ. Google 자동 번역·중국어 글꼴). 단추 HTML은 `build.py`의 `LANG_PILL`(`FS_PILL`과 한 묶음 `.ab-tools`) | 직접 |
 | `hubs/<slug>/hub.json` | 나라별 설정(아래 표) | 직접 |
 | `hubs/<slug>/text/*.html` | 나라별 문구 조각(데이터 목록, 읽는 법, 탭 설명) | 직접 |
-| `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴) | 직접 |
+| `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴 — 지금은 내려받기를 꺼 둠, `OFFER_DOWNLOADS`) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
 | `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, philippines). central-asia는 아직 직접 작성본 |
@@ -216,7 +217,7 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 전환 단추가 세 개(출발 항공 여객 | 한국인 목적지 | 방한 외국인)가 되어, 좁은 화면(≤40rem)에서는 알약 대신 세 칸 격자로 바꿨다(`tokens.css`, 단어 단위 줄바꿈).
   - 갱신: 방한 외래객 원자료 xlsx는 EJ가 넣는 달만 갱신된다 → 시장 통계 월간 자동화 2-1에서 `inbound_rank.py --update` → 빌드 → 푸시.
 - 2026-12-11 사용자 요청: 메인 세 순위 페이지 맨 아래에 **'주요 허브공항 모니터링'** 상자('순위 밖 나라의 허브'와 같은 모양)를 두고, 공항별 페이지 `docs/airports/<slug>/`를 만든다(`build.py`의 `airport_box`·`render_airport_page`). 첫 공항은 SLC(델타 커넥션 43개 도시, 12/10 기준).
-  - 페이지: 핵심 지표 4개(연계 도시·주 안/밖·하루 편수·인천 직항) → 연계노선 지도(같은 주 주황, 다른 주 파랑) → 도시 표(전체/주 안/주 밖 걸러 보기, 인천편 도착 뒤 `connect_after` 이후 출발 시각 굵게) → 목록 밖 노선(`watch`) → 기준·출처·내려받기.
+  - 페이지: 핵심 지표 4개(연계 도시·주 안/밖·하루 편수·인천 직항) → 연계노선 지도(같은 주 주황, 다른 주 파랑) → 도시 표(전체/주 안/주 밖 걸러 보기, 인천편 도착 뒤 `connect_after` 이후 출발 시각 굵게) → 목록 밖 노선(`watch`) → 기준·출처(내려받기는 `OFFER_DOWNLOADS`가 True일 때만).
   - 이 페이지의 현지 출발 시각은 공항 공식 시간표가 아니라 편명 기록(FR24)이다. 공항이 항공사별 시각표를 내지 않아서이며, 페이지에 기준을 적어 둔다. 인천 쪽 시각은 미주 허브의 공항 공식 시간표에서 읽는다(`intl.hub`).
   - 새 공항 추가: `airports/<slug>/airport.json`·`places.json`을 만들고 `collect_airport.py <slug>` → 빌드. `research/slc-delta-connection/`은 이 페이지의 원조사 기록이다.
   - 다른 세션이 같은 저장소에서 `git add -A`로 작업 중 파일을 커밋한 일이 있었다(12/11, 곧바로 되돌림). 커밋 전 `git status`로 남의 작업 파일이 섞이지 않았는지 본다.

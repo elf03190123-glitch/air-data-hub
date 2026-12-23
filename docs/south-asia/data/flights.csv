@@ -1,5 +1,0 @@
-﻿id,dest,dest_code,origin,origin_code,airline,flight,days,weekly,dep,arr,duration,aircraft,valid,dep_terminal,arr_terminal,note
-AI313,델리,DEL,인천,ICN,에어인디아,AI313,매일,7,12:05,,,B787-8,12/23~12/29 확인,ICN T1,,
-KE497,델리,DEL,인천,ICN,대한항공,KE497,매일,7,12:45,,,B787-9,12/23~12/29 확인,ICN T2,,
-KE695,카트만두,KTM,인천,ICN,대한항공,KE695,화·금,2,12:30,,,B787-9,12/23~12/29 확인,ICN T2,,
-UL471,콜롬보,CMB,인천,ICN,스리랑카항공,UL471,월·수,2,11:35,,,A330-300,12/23~12/29 확인,ICN T1,,A330-200과 번갈아 운항

@@ -38,6 +38,10 @@ D3_URL = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
 TOPOJSON_URL = "https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"  # 취항지 지도(route_map)에서만
 FONTS_URL = ("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600"
              "&family=Noto+Serif+KR:wght@400;600&display=swap")
+# 원 데이터 내려받기(CSV·JSON 링크와 CSV 파일) 공개 여부 (2026-12-24 EJ: "지금은 주고 싶지 않고, 나중에 원할 때 제공").
+# False 이면 허브 '활용 방법'의 내려받기 안내·목록, 공항 페이지의 CSV·JSON 링크를 빼고 CSV 파일도 만들지 않는다.
+# 화면이 읽는 허브 data/*.json 은 그대로 둔다(빼면 화면이 안 나옴). 다시 공개하려면 True 로 바꾸고 빌드.
+OFFER_DOWNLOADS = False
 ASSETS = ["fontsize.js", "lang.js", "tokens.css", "hub.css", "dash-shim.js", "hub.js", "land-110m.json", "airport.css", "airport.js"]
 AIRPORTS = ROOT / "airports"  # 허브공항 모니터링 (2026-12-11 EJ): airports/<slug>/airport.json + data/ → docs/airports/<slug>/
 
@@ -172,12 +176,15 @@ def render_hub(hub: dict) -> str:
     def var(m: re.Match) -> str:
         k = m.group(1)
         if k == "downloads":
-            return downloads
+            return downloads if OFFER_DOWNLOADS else ""
         if k == "fs_pill":
             return FS_PILL
         v = cfg.get(k, DEFAULTS.get(k, ""))
         return v if isinstance(v, str) else str(v)
 
+    if not OFFER_DOWNLOADS:  # 내려받기 안내 줄과 빈 목록을 같이 뺀다
+        page = re.sub(r'\s*<li><span class="ab-strong">내려받기</span>.*?</li>', "", page)
+        page = re.sub(r'\s*<ul class="ab-dl">\s*\{\{downloads\}\}\s*</ul>', "", page)
     page = re.sub(r"\{\{>\s*(\w+)\s*\}\}", frag, page)
     page = re.sub(r"\{\{(\w+)\}\}", var, page)
     left = re.findall(r"\{\{[^}]*\}\}", page)
@@ -438,13 +445,14 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         "      <tbody>", *watch, "      </tbody>", "    </table></div>",
         "  </section>",
         '  <section class="rk-box">',
-        "    <h2>기준 · 출처 · 내려받기</h2>",
+        f'    <h2>기준 · 출처{" · 내려받기" if OFFER_DOWNLOADS else ""}</h2>',
         f'    <p class="rk-sub">편명이 {esc(c["collect"]["airline_prefix"])}로 시작하고 {esc(lab)}로 운항하는 미국 국내선만 셉니다. '
         f'공항이 공개하는 항공사별 표는 지역 항공사가 여러 항공사 이름으로 운항하는 편을 합쳐 보여 줘, 노선 목록은 편명 기록으로 정했습니다. '
         f'인천 쪽 시각은 인천국제공항공사 시간표, {esc(c["code"])} 쪽 시각은 편명 기록의 예정 시각입니다. {esc(m["collected_at"][:10])} 조회.</p>',
         f'    <ul class="ab-dl">{src}'
-        f'<li><span>{esc(lab)} 도시 목록 <span class="ab-dl-m">· {len(conn)}행 · {esc(m["date"])}</span></span>'
-        '<span><a href="data/connections.csv" download>CSV</a><a href="data/connections.json">JSON</a></span></li></ul>',
+        + (f'<li><span>{esc(lab)} 도시 목록 <span class="ab-dl-m">· {len(conn)}행 · {esc(m["date"])}</span></span>'
+           '<span><a href="data/connections.csv" download>CSV</a><a href="data/connections.json">JSON</a></span></li>' if OFFER_DOWNLOADS else "")
+        + '</ul>',
         "  </section>",
         "</main>",
         '<footer class="site-foot">', f'  <span>{esc(lab)} 운항 기준 {esc(m["date"])}</span>', "</footer>",
@@ -622,8 +630,9 @@ def main() -> None:
     for a in airports:
         slug = a["cfg"]["slug"]
         files[f"airports/{slug}/index.html"] = render_airport_page(a, hubs)
-        files[f"airports/{slug}/data/connections.json"] = json.dumps(a["conn"], ensure_ascii=False, indent=1) + "\n"
-        files[f"airports/{slug}/data/connections.csv"] = to_csv([{**r, "times": " ".join(r["times"])} for r in a["conn"]])
+        if OFFER_DOWNLOADS:  # 공항 페이지 화면은 데이터를 페이지 안에 담으므로 파일은 내려받기용
+            files[f"airports/{slug}/data/connections.json"] = json.dumps(a["conn"], ensure_ascii=False, indent=1) + "\n"
+            files[f"airports/{slug}/data/connections.csv"] = to_csv([{**r, "times": " ".join(r["times"])} for r in a["conn"]])
     for a in ASSETS:
         files[f"assets/{a}"] = (TPL / a).read_text(encoding="utf-8")
     for h in hubs:
@@ -631,7 +640,7 @@ def main() -> None:
         files[f"{slug}/index.html"] = render_hub(h)
         for ds in DATASETS:
             files[f"{slug}/data/{ds}.json"] = json.dumps(h["data"][ds], ensure_ascii=False, indent=1) + "\n"
-            if h["data"][ds]:
+            if OFFER_DOWNLOADS and h["data"][ds]:
                 files[f"{slug}/data/{ds}.csv"] = to_csv(h["data"][ds])
 
     problems = [f"{name}: 금지 문자열 '{bad}'" for name, text in files.items() for bad in FORBIDDEN if bad in text]
@@ -645,6 +654,8 @@ def main() -> None:
 
     for h in hubs:  # 허브별 data 폴더는 통째로 다시 만든다 (지운 데이터셋이 남지 않게)
         shutil.rmtree(SITE / h["cfg"]["slug"] / "data", ignore_errors=True)
+    for a in airports:  # 공항 페이지 data 폴더도 (내려받기를 끄면 통째로 없어짐)
+        shutil.rmtree(SITE / "airports" / a["cfg"]["slug"] / "data", ignore_errors=True)
     for old in OLD_HUB_PAGES:  # 옛 허브 주소에는 넘겨주는 페이지만 남긴다
         shutil.rmtree(SITE / old / "data", ignore_errors=True)
     for rel, text in files.items():
