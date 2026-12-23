@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>캄보디아 항공 데이터 허브</title>
-<meta name="description" content="한국↔캄보디아(프놈펜 테초 국제공항) 직항의 주간 운항(공항 공식 시간표), 항공 공급, 기종별 좌석, 신규·추진 노선.">
+<meta name="description" content="한국↔캄보디아(프놈펜 테초·시엠레아프) 직항의 주간 운항(공항 공식 시간표), 항공 공급, 기종별 좌석, 신규·추진 노선.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap">
@@ -16,7 +16,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>window.DASH_SOURCES = ["flights", "glossary", "schedule_timeline", "schedule_week", "seat_configs", "week_meta", "winter_planned"];
-window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데이터 허브", "card_title": "캄보디아 — 프놈펜 테초 국제공항 직항", "R": "캄보디아", "focus": ["KTI"], "focus_label": "수도 공항", "focus_short": "수도", "focus_names": "수도 프놈펜(테초)", "dest": [{"code": "KTI", "name": "프놈펜(테초)", "group": "캄보디아"}], "kr": [{"code": "ICN", "name": "인천"}], "collect": {"kac": ["PUS", "CJJ", "TAE", "MWX", "YNY", "CJU", "GMP"], "airline_names": {"스카이 앙코르 항공": "스카이앙코르항공"}, "season_note": "동계 스케줄(2026-10-25~2027-03-27) 기간입니다. 지방공항 7곳(김해·청주·대구·무안·양양·제주·김포)도 같은 기간을 조회했습니다. 12/17부터 아시아나항공 편은 대한항공 편명으로 바뀝니다.", "place_names": {}, "airline_code_names": {}}, "tabs": ["overview", "week", "days", "routes", "detail", "supply", "seats", "seatmap", "glossary"], "supply_tab_label": "항공 공급", "supply_issues_title": "편별 참고 사항", "supply_moved_note": "편별 목록(기종·좌석·주간 공급석 포함)은 '항공편 상세' 탭에 있습니다.", "overview_kpis": [{"label": "한국 → 캄보디아 주간 직항", "source": "week_headline", "field": "out_total", "row": 0, "sub": "한국 출발 합계, 회/주"}, {"label": "캄보디아 → 한국 주간 직항", "source": "week_headline", "field": "in_total", "row": 0, "sub": "한국 도착 합계, 회/주"}, {"label": "운항 노선", "source": "week_headline", "field": "routes", "row": 0, "sub": "한국 공항–캄보디아 쌍"}, {"label": "운항 항공사", "source": "week_headline", "field": "airlines", "row": 0, "sub": "실제 운항 기준, 곳"}], "week_groups": [], "day_segments": [{"name": "프놈펜", "codes": ["KTI"]}], "day_seg_desc": "방향별로", "detail_hide_cols": ["ph_arr", "duration"], "pair_plus1": [], "basis_label": "조사", "show_week_diff": false, "week_diff_title": "", "winter_title": "신규·추진 노선", "focus_seats_sub": "", "nav_name": "캄보디아", "rank_countries": ["캄보디아"], "air_countries": {"캄보디아": null}, "route_map": true, "map": {"label": "12/9~12/15", "land_url": "../assets/land-110m.json?v=094c4b32", "kr": [{"code": "ICN", "name": "인천", "xy": [126.451, 37.469]}], "dest": [{"code": "KTI", "name": "프놈펜(테초)", "group": "캄보디아", "xy": [104.921, 11.36], "focus": true, "weekly": 18}], "routes": [{"kr": "ICN", "dest": "KTI", "weekly": 18, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 7}, {"code": "OZ", "name": "아시아나항공", "weekly": 7}, {"code": "ZA", "name": "스카이앙코르항공", "weekly": 4}]}]}};</script>
+window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데이터 허브", "card_title": "캄보디아 — 프놈펜 테초·시엠레아프 직항", "R": "캄보디아", "focus": ["KTI"], "focus_label": "수도 공항", "focus_short": "수도", "focus_names": "수도 프놈펜(테초)", "dest": [{"code": "KTI", "name": "프놈펜(테초)", "group": "캄보디아"}, {"code": "SAI", "name": "시엠레아프(앙코르)", "group": "캄보디아"}], "kr": [{"code": "ICN", "name": "인천"}], "collect": {"kac": ["PUS", "CJJ", "TAE", "MWX", "YNY", "CJU", "GMP"], "airline_names": {"스카이 앙코르 항공": "스카이앙코르항공"}, "season_note": "동계 스케줄(2026-10-25~2027-03-27) 기간입니다. 지방공항 7곳(김해·청주·대구·무안·양양·제주·김포)도 같은 기간을 조회했습니다. 12/17부터 아시아나항공 편은 대한항공 편명으로 운항합니다.", "place_names": {}, "airline_code_names": {}}, "tabs": ["overview", "week", "days", "routes", "detail", "supply", "seats", "seatmap", "glossary"], "supply_tab_label": "항공 공급", "supply_issues_title": "편별 참고 사항", "supply_moved_note": "편별 목록(기종·좌석·주간 공급석 포함)은 '항공편 상세' 탭에 있습니다.", "overview_kpis": [{"label": "한국 → 캄보디아 주간 직항", "source": "week_headline", "field": "out_total", "row": 0, "sub": "한국 출발 합계, 회/주"}, {"label": "캄보디아 → 한국 주간 직항", "source": "week_headline", "field": "in_total", "row": 0, "sub": "한국 도착 합계, 회/주"}, {"label": "운항 노선", "source": "week_headline", "field": "routes", "row": 0, "sub": "한국 공항–캄보디아 쌍"}, {"label": "운항 항공사", "source": "week_headline", "field": "airlines", "row": 0, "sub": "실제 운항 기준, 곳"}], "week_groups": [], "day_segments": [{"name": "프놈펜", "codes": ["KTI"]}, {"name": "시엠레아프", "codes": ["SAI"]}], "day_seg_desc": "공항별로", "detail_hide_cols": ["ph_arr", "duration"], "pair_plus1": [], "basis_label": "조사", "show_week_diff": false, "week_diff_title": "", "winter_title": "신규·추진 노선", "focus_seats_sub": "", "nav_name": "캄보디아", "rank_countries": ["캄보디아"], "air_countries": {"캄보디아": null}, "route_map": true, "map": {"label": "12/24~12/30", "land_url": "../assets/land-110m.json?v=094c4b32", "kr": [{"code": "ICN", "name": "인천", "xy": [126.451, 37.469]}], "dest": [{"code": "KTI", "name": "프놈펜(테초)", "group": "캄보디아", "xy": [104.921, 11.36], "focus": true, "weekly": 21}, {"code": "SAI", "name": "시엠레아프(앙코르)", "group": "캄보디아", "xy": [104.224, 13.373], "focus": false, "weekly": 7}], "routes": [{"kr": "ICN", "dest": "KTI", "weekly": 21, "airlines": [{"code": "KE", "name": "대한항공", "weekly": 14}, {"code": "ZA", "name": "스카이앙코르항공", "weekly": 7}]}, {"kr": "ICN", "dest": "SAI", "weekly": 7, "airlines": [{"code": "TW", "name": "트리니티항공", "weekly": 7}]}]}};</script>
 <script src="../assets/dash-shim.js?v=083033e6"></script>
 </head>
 <body>
@@ -25,7 +25,7 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
   <header>
     <div class="ab-topbar"><p class="ab-crumb"><a href="../">← 항공 데이터 허브</a></p><div class="ab-tools notranslate" translate="no"><div class="lang-pill" role="group" aria-label="언어 Language"><button type="button" data-lang="en" aria-pressed="true" lang="en" title="English" aria-label="English">EN</button><button type="button" data-lang="ko" aria-pressed="false" lang="ko" title="한국어" aria-label="한국어">한</button><button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-TW" title="繁體中文" aria-label="繁體中文">繁</button><button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-CN" title="简体中文" aria-label="简体中文">简</button></div><div class="fs-pill" role="group" aria-label="글자 크기"><button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button><button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button><button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>
     <h1 class="ab-title" id="hub-title">캄보디아 항공 데이터 허브</h1>
-    <p class="ab-lead">한국(인천)과 캄보디아 프놈펜 테초 국제공항을 오가는 직항을 공항 공식 시간표로만 모으고, 기종·좌석과 신규·추진 노선을 함께 정리합니다.</p>
+    <p class="ab-lead">한국(인천)과 캄보디아 프놈펜 테초 국제공항·시엠레아프 앙코르 국제공항을 오가는 직항을 공항 공식 시간표로만 모으고, 기종·좌석과 신규·추진 노선을 함께 정리합니다.</p>
     <div class="ab-upd">
       <span class="ab-upd-meta">현재 주간 스케줄: <b><span data-source="week_meta" data-field="label" data-row="0">—</span></b> · <span data-source="week_meta" data-field="queried" data-row="0">—</span> 조회</span>
     </div>
@@ -122,7 +122,7 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
           <ul class="ab-list">
             <li><div>요일·횟수·출발 시각은 모두 <span class="ab-strong">공항 공식 시간표</span>(<span data-source="week_meta" data-field="label" data-row="0">—</span>) 값이며, 시각은 <span class="ab-strong">한국 출발 시각</span>입니다.</div></li>
             <li><div>현지 도착 시각은 공식 시간표에 없어 '출발→도착 운항 시간대' 차트는 넣지 않았습니다.</div></li>
-            <li><div>캄보디아 쪽 공항은 프놈펜 테초 국제공항 한 곳입니다. 기종은 운항기록 조사 값으로, '기종별 좌석' 탭에 출처가 있습니다.</div></li>
+            <li><div>캄보디아 쪽 공항은 프놈펜 테초 국제공항과 시엠레아프 앙코르 국제공항(12/24부터) 두 곳입니다. 기종은 운항기록 조사 값으로, '기종별 좌석' 탭에 출처가 있습니다.</div></li>
           </ul>
         </div>
         <div>
@@ -177,7 +177,7 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
             <li><div>시각은 <span class="ab-strong">한국 공항 기준</span>입니다. 한국→캄보디아은 한국 출발 시각, 캄보디아→한국은 한국 도착 시각이며, 현지 출·도착 시각은 공항 자료에 없습니다.</div></li>
             <li><div>인천은 <span class="ab-strong">인천국제공항공사 여객 출·도착 시간표</span>(날짜별 실제 운항)로 <span data-source="week_meta" data-field="label" data-row="0">—</span>을 하루씩 받아 셌습니다. <span data-source="week_meta" data-field="queried" data-row="0">—</span> 조회. 지연으로 날짜를 넘겨 임시 편명으로 뜬 편은 세지 않았습니다.</div></li>
             <li><div>지방공항 7곳(김해·청주·대구·무안·양양·제주·김포)은 <span class="ab-strong">한국공항공사 국제선 운항스케줄</span>로 같은 기간을 조회했습니다. 이번 주 캄보디아 직항은 인천에만 있고, 지방공항에는 없습니다.</div></li>
-            <li><div>캄보디아 쪽 공항은 <span class="ab-strong">프놈펜 테초 국제공항(KTI)</span> 한 곳입니다. 2025년 9월 옛 프놈펜 공항(PNH)을 대신해 문을 열었습니다. 시엠레아프(앙코르)·시아누크빌은 이번 주 한국 직항이 없어 넣지 않았습니다.</div></li>
+            <li><div>캄보디아 쪽 공항은 <span class="ab-strong">프놈펜 테초 국제공항(KTI)</span>과 <span class="ab-strong">시엠레아프 앙코르 국제공항(SAI)</span> 두 곳입니다. 테초공항은 2025년 9월 옛 프놈펜 공항(PNH)을 대신해 문을 열었고, 시엠레아프는 12/24부터 트리니티항공 인천 직항이 생겼습니다. 시아누크빌은 이번 주 한국 직항이 없어 넣지 않았습니다.</div></li>
             <li><div>같은 편이 날에 따라 시각만 조금 다르면 한 줄로 합치고, 다른 시각은 '비고'에 적었습니다. 공동운항(코드셰어)은 실제 운항편 하나로 세고, 판매 편명은 '공동운항' 열에 적었습니다.</div></li>
             <li><div><span data-source="week_meta" data-field="season_note" data-row="0">—</span></div></li>
           </ul>
@@ -260,7 +260,7 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
   <section class="ab-page" id="days" hidden>
     <div class="ab-card" id="card-week-day" style="margin-bottom: var(--cds-gap-md);">
       <h3>요일별 운항 (<span data-source="week_meta" data-field="label" data-row="0">—</span>)</h3>
-      <p class="ab-note">날짜별 운항 편수를 방향별로 나눠 쌓았습니다.</p>
+      <p class="ab-note">날짜별 운항 편수를 공항별로 나눠 쌓았습니다.</p>
       <div class="ab-tools" id="wkday-dir"></div>
       <div class="ab-legend" id="wkday-legend"></div>
       <div class="ab-chart" id="chart-week-day" data-source="week_by_day"><div class="ab-box"></div><div class="ab-tip" hidden></div></div>
@@ -418,7 +418,7 @@ window.HUB = {"slug": "cambodia", "order": 18, "title": "캄보디아 항공 데
   </section>
 </div>
 <footer class="site-foot">
-  <span>주간 스케줄 12/9~12/15 · 2026-12-09 조회</span>
+  <span>주간 스케줄 12/24~12/30 · 2026-12-24 조회</span>
 </footer>
 </div>
 <script src="../assets/hub.js?v=3618923b"></script>

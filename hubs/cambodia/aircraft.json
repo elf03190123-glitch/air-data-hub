@@ -1,7 +1,7 @@
 {
  "ZA216": {
   "aircraft": "A320neo",
-  "note": "최근 2주(12/2~12/7) 모두 A320neo(XU-730) 투입. 시간표상 기종은 A320이라 같은 180석 A320ceo로 바뀔 수 있음",
+  "note": "12/20~12/23 A320neo(XU-730). 12/24 이후 예정 기종은 A320으로 표시돼 같은 180석 A320ceo로 바뀔 수 있음",
   "src": "https://www.flightradar24.com/data/flights/za216"
  },
  "KE689": {
@@ -9,9 +9,14 @@
   "note": "",
   "src": "https://www.flightradar24.com/data/flights/ke689"
  },
- "OZ739": {
+ "KE691": {
   "aircraft": "A321neo",
-  "note": "12월 17일부터 KE691편(돌아오는 편 KE692)으로 바뀜",
-  "src": "https://www.flightradar24.com/data/flights/oz739"
+  "note": "옛 OZ739. 12/17~12/23 대한항공 A321neo(HL8528·8531·8557·8558·8591·8711·8747)",
+  "src": "https://www.flightradar24.com/data/flights/ke691"
+ },
+ "TW139": {
+  "aircraft": "B737-800",
+  "note": "12/24 첫 운항. 운항기록 사이트 예정 기종은 대부분 B737-800(12/26만 B737 MAX 8). 같은 189석",
+  "src": "https://www.flightradar24.com/data/flights/tw139"
  }
 }

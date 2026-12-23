@@ -69,31 +69,6 @@
   "note": "일부 날 B737-800(12/7)",
   "src": "https://www.flightradar24.com/data/flights/lj27"
  },
- "OZ7251": {
-  "aircraft": "A350-900",
-  "note": "부정기편으로 보임. 운항 기록 적음(12/2·12/6 A350-900, 12/10·12/14 A350-900 예정)",
-  "src": "https://www.flightradar24.com/data/flights/oz7251"
- },
- "OZ741": {
-  "aircraft": "A380-800",
-  "note": "A380과 B777-200ER가 번갈아 들어감. 이번 주 일부 날 B777-200ER·A350-900 예정",
-  "src": "https://www.flightradar24.com/data/flights/oz741"
- },
- "OZ743": {
-  "aircraft": "B777-200ER",
-  "note": "12/8 하루 A321neo, 12/15 A321neo 예정",
-  "src": "https://www.flightradar24.com/data/flights/oz743"
- },
- "OZ747": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.flightradar24.com/data/flights/oz747"
- },
- "OZ7473": {
-  "aircraft": "A350-900",
-  "note": "부정기편으로 보임. 운항 기록 적음(12/2·12/6 A350-900, 12/10·12/14 A350-900 예정)",
-  "src": "https://www.flightradar24.com/data/flights/oz7473"
- },
  "TG653": {
   "aircraft": "A350-900",
   "note": "주로 321석 버전, 일부 날 334석 버전(비즈니스 33석)",
@@ -143,5 +118,25 @@
   "aircraft": "B737-800",
   "note": "B737 MAX 8와 번갈아 운항(12/1~8 각 4회)",
   "src": "https://www.flightradar24.com/data/flights/ze917"
+ },
+ "KE661": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "옛 OZ743. 12/17~12/24 대한항공 A330-300(HL7584·7585·7586·7709). 좌석 버전은 편별 확인이 안 돼 284석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke661"
+ },
+ "KE667": {
+  "aircraft": "B787-9",
+  "note": "옛 OZ741. 12/17~12/23 7일 중 6일 787-9, 1일 787-10(신고상 787-10). 이번 주 수요일 운항 없음(주 6회)",
+  "src": "https://www.flightradar24.com/data/flights/ke667"
+ },
+ "KE675": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "옛 OZ747. 12/17~12/23 대한항공 A330-300(HL7553·7554·7701). 좌석 버전은 284석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke675"
+ },
+ "LJ557": {
+  "aircraft": "B737-800",
+  "note": "이번 주 새로 보이는 진에어 부산~방콕. 12/24 B737-800(HL8016). 취항 소식은 찾지 못함",
+  "src": "https://www.flightradar24.com/data/flights/lj557"
  }
 }

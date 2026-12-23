@@ -24,11 +24,6 @@
   "note": "일부 날 A330-200",
   "src": "https://www.trip.com/flights/status-TW161/"
  },
- "OZ751": {
-  "aircraft": "B777-200ER",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ751/"
- },
  "SQ601": {
   "aircraft": "B787-10",
   "note": "",
@@ -50,9 +45,9 @@
   "src": "https://www.trip.com/flights/status-TR873/"
  },
  "KE647": {
-  "aircraft": "B747-8I",
-  "note": "12/16까지 B747-8I, 12/17부터 B777-300ER로 바뀔 예정(AeroLOPA 스케줄)",
-  "src": "https://www.trip.com/flights/status-KE647/"
+  "aircraft": "B777-300ER (프레스티지 슬리퍼)",
+  "note": "12/17부터 747-8I 대신 777-300ER(HL8209·8217·8250·7783). 코스모 스위트 2.0 개조 기체가 아니어서 프레스티지 슬리퍼 291석으로 계산. 1/4~1/31 운휴 예정",
+  "src": "https://www.flightradar24.com/data/flights/ke647"
  },
  "SQ605": {
   "aircraft": "B787-10",
@@ -78,5 +73,10 @@
   "aircraft": "B737 MAX 8",
   "note": "",
   "src": "https://www.trip.com/flights/status-TW165/"
+ },
+ "KE641": {
+  "aircraft": "B777-200ER",
+  "note": "옛 OZ751. 12/17~12/23 옛 아시아나 777-200ER(HL7775·7791·8284)",
+  "src": "https://www.flightradar24.com/data/flights/ke641"
  }
 }

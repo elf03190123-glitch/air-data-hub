@@ -49,21 +49,6 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2093/"
  },
- "OZ731": {
-  "aircraft": "A321neo",
-  "note": "12/17부터 KE469",
-  "src": "https://www.trip.com/flights/status-OZ731/"
- },
- "OZ735": {
-  "aircraft": "A321neo",
-  "note": "12/17부터 KE477·A330-300, 2027-02-01부터 B777-300ER",
-  "src": "https://www.trip.com/flights/status-OZ735/"
- },
- "OZ733": {
-  "aircraft": "A330-300",
-  "note": "12/17부터 KE449",
-  "src": "https://www.trip.com/flights/status-oz733/"
- },
  "7C2201": {
   "aircraft": "B737-800",
   "note": "",
@@ -368,5 +353,80 @@
   "aircraft": "A321neo",
   "note": "",
   "src": "https://ae.trip.com/flights/status-9g455/"
+ },
+ "KE445": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "12/17 이후 새로 보이는 하노이편. 12/18~12/24 운항기록 모두 A330-300(대한항공 기체, 12/24 하루 옛 아시아나 HL7740). 좌석 버전은 편별 배정 미확인이라 284석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke445"
+ },
+ "KE449": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "옛 OZ733. 12/17~12/24 A330-300(대부분 대한항공 기체, 12/24 옛 아시아나 HL7792). 좌석 버전 미확인 — 284석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke449"
+ },
+ "KE469": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ731. 12/17~12/23 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke469"
+ },
+ "KE477": {
+  "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
+  "note": "옛 OZ735. 12/17부터 A330-300(대한항공 기체), 2027-02-01부터 B777-300ER 예정. 좌석 버전 미확인 — 284석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke477"
+ },
+ "VJ957": {
+  "aircraft": "A321-200",
+  "note": "12/18~12/23 A321(ceo)",
+  "src": "https://www.flightradar24.com/data/flights/vj957"
+ },
+ "TW007": {
+  "aircraft": "B737 MAX 8",
+  "note": "예정 기종 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/tw7"
+ },
+ "LJ081": {
+  "aircraft": "B737-800",
+  "note": "12/18 하루 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/lj81"
+ },
+ "VJ875": {
+  "aircraft": "A321neo",
+  "note": "12/18 하루 A321(ceo)",
+  "src": "https://www.flightradar24.com/data/flights/vj875"
+ },
+ "7C2237": {
+  "aircraft": "B737-800",
+  "note": "제주~다낭 주 2회(12/25 첫 운항 확인)",
+  "src": "https://www.flightradar24.com/data/flights/7c2237"
+ },
+ "LJ761": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/lj761"
+ },
+ "VJ837": {
+  "aircraft": "A321-200",
+  "note": "A321(ceo)과 A321neo를 섞어 씀 — 많이 쓴 A321(ceo)로 계산",
+  "src": "https://www.flightradar24.com/data/flights/vj837"
+ },
+ "ZE563": {
+  "aircraft": "B737 MAX 8",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/ze563"
+ },
+ "LJ749": {
+  "aircraft": "B737-800",
+  "note": "",
+  "src": "https://www.flightradar24.com/data/flights/lj749"
+ },
+ "RF5593": {
+  "aircraft": "A320-200",
+  "note": "네 자리 편명(부정기). 운항기록 없음 — 에어로케이는 A320-200만 운용",
+  "src": "https://www.trip.com/flights/status-RF5593/"
+ },
+ "LJ131": {
+  "aircraft": "B737-800",
+  "note": "12/24 신규 취항편. 첫날 B737 MAX 8, 이후 B737-800 예정",
+  "src": "https://www.flightradar24.com/data/flights/lj131"
  }
 }

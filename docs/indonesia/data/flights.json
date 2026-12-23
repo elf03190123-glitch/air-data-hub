@@ -12,11 +12,11 @@
   "dep": "09:35",
   "arr": "",
   "duration": "",
-  "aircraft": "B777-300ER (프레스티지 슬리퍼)",
-  "valid": "12/9~12/15 확인",
+  "aircraft": "B787-10",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
-  "note": "12/16까지 B777-300ER, 12/17부터 B787-10으로 바뀜(AeroLOPA)"
+  "note": "12/17부터 777-300ER 대신 787-10"
  },
  {
   "id": "GA879",
@@ -32,7 +32,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "일부 날 A330-900neo(이번 주 12/9·12/15 예정), 일부 날 비즈니스 36석 버전(251석)"
@@ -51,29 +51,29 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
  },
  {
-  "id": "OZ761",
+  "id": "KE435",
   "dest": "자카르타(수카르노하타)",
   "dest_code": "CGK",
   "origin": "인천",
   "origin_code": "ICN",
-  "airline": "아시아나항공",
-  "flight": "OZ761",
+  "airline": "대한항공",
+  "flight": "KE435",
   "days": "매일",
   "weekly": 7,
   "dep": "15:40",
   "arr": "",
   "duration": "",
-  "aircraft": "B777-200ER",
-  "valid": "12/9~12/15 확인",
+  "aircraft": "A350-900",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
-  "note": "일부 날 A350-900(이번 주 12/9·12/13·12/14)"
+  "note": "옛 OZ761. 12/17~12/23 A350-900(옛 아시아나 기체)"
  },
  {
   "id": "7C5303",
@@ -89,7 +89,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -108,7 +108,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-9",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": ""
@@ -127,7 +127,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-10",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": ""
@@ -146,7 +146,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "예정 기종은 A321로만 표시, 최근 운항은 모두 A321neo"
@@ -161,13 +161,32 @@
   "flight": "ZE535",
   "days": "매일",
   "weekly": 7,
-  "dep": "20:25",
+  "dep": "20:05",
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/9~12/15 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "예정 기종은 B737-800으로 표시, 최근 운항은 모두 B737 MAX 8"
+ },
+ {
+  "id": "7C2701",
+  "dest": "바탐",
+  "dest_code": "BTH",
+  "origin": "인천",
+  "origin_code": "ICN",
+  "airline": "제주항공",
+  "flight": "7C2701",
+  "days": "수·토",
+  "weekly": 2,
+  "dep": "18:05",
+  "arr": "",
+  "duration": "",
+  "aircraft": "B737 MAX 8",
+  "valid": "12/24~12/30 확인",
+  "dep_terminal": "ICN T1",
+  "arr_terminal": "",
+  "note": "12/23 동계 재개 첫 편 B737 MAX 8(HL8555). 신고 기종은 737-800"
  }
 ]

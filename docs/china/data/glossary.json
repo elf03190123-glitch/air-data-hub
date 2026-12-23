@@ -2,12 +2,7 @@
  {
   "code": "KE",
   "category": "항공사",
-  "meaning": "대한항공"
- },
- {
-  "code": "OZ",
-  "category": "항공사",
-  "meaning": "아시아나항공 (12/17부터 대한항공 통합)"
+  "meaning": "대한항공 (2026-12-17 아시아나 통합)"
  },
  {
   "code": "7C",
@@ -317,7 +312,7 @@
  {
   "code": "KWL",
   "category": "공항",
-  "meaning": "구이린"
+  "meaning": "구이린 (이번 주 한국 직항 없음)"
  },
  {
   "code": "HAK",

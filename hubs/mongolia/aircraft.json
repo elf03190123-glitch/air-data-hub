@@ -1,8 +1,8 @@
 {
  "KE2043": {
-  "aircraft": "A330-300 (프레스티지 슬리퍼 276석)",
-  "note": "일부 날 A330-300 프레스티지 스위트(272석)",
-  "src": "https://www.aerolopa.com/routes/ke/airbus-a330-300"
+  "aircraft": "A321neo",
+  "note": "12/18부터 매일·A330-300 대신 A321neo(12/16 하루 777-300ER). 12/17~12/23 운항기록에 대한항공 A321neo(182석)와 옛 아시아나 A321neo(188석)가 섞여 나옴 — 대한항공 182석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke2043"
  },
  "7C5203": {
   "aircraft": "B737 MAX 8",
@@ -19,14 +19,14 @@
   "note": "",
   "src": "https://www.flightradar24.com/data/flights/m0602"
  },
- "OZ567": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.aerolopa.com/routes/oz/airbus-a330-300"
- },
  "OM308": {
   "aircraft": "B737-800",
   "note": "12/15 B787-9 예정, 일부 날 B737 MAX 8",
   "src": "https://www.flightradar24.com/data/flights/om308"
+ },
+ "KE2045": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ567. 이번 주 월·토 주 2회. 12/19·12/21 A321neo — 12/17~12/23 운항기록에 대한항공 A321neo(182석)와 옛 아시아나 A321neo(188석)가 섞여 나옴 — 대한항공 182석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/ke2045"
  }
 }

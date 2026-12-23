@@ -4,11 +4,6 @@
   "note": "",
   "src": "https://us.trip.com/flights/status-yp731/"
  },
- "OZ102": {
-  "aircraft": "A380-800",
-  "note": "최근 A330·B777-200ER와 혼용. 12/17부터 A350-900",
-  "src": "https://www.trip.com/flights/status-OZ102/"
- },
  "KE703": {
   "aircraft": "B787-10",
   "note": "",
@@ -24,11 +19,6 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-KE707/"
  },
- "OZ106": {
-  "aircraft": "A321neo",
-  "note": "12/17부터 대한항공 B737-8, 1/1부터 B737-800",
-  "src": "https://www.trip.com/flights/status-OZ106/"
- },
  "KE713": {
   "aircraft": "B737-8",
   "note": "",
@@ -38,11 +28,6 @@
   "aircraft": "A350-900",
   "note": "아디스아바바–인천–나리타 연결편",
   "src": "https://www.trip.com/flights/status-ET672/"
- },
- "OZ108": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://us.trip.com/flights/status-oz108/"
  },
  "KE705": {
   "aircraft": "A321neo",
@@ -69,11 +54,6 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-KE751/"
  },
- "OZ178": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ178/"
- },
  "NH862": {
   "aircraft": "B787-8",
   "note": "",
@@ -83,11 +63,6 @@
   "aircraft": "B737-800",
   "note": "",
   "src": "https://www.trip.com/flights/status-JL090/"
- },
- "OZ1085": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ1085/"
  },
  "KE2101": {
   "aircraft": "B787-10",
@@ -104,11 +79,6 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-NH864/"
  },
- "OZ1045": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://us.trip.com/flights/status-oz1045/"
- },
  "KE2103": {
   "aircraft": "B787-10",
   "note": "",
@@ -119,11 +89,6 @@
   "note": "",
   "src": "https://www.aerolopa.com/super-schedule/SEL-TYO/business"
  },
- "OZ1065": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ1065/"
- },
  "JL94": {
   "aircraft": "B767-300ER",
   "note": "일부 날 B787-9",
@@ -133,11 +98,6 @@
   "aircraft": "B767-300ER",
   "note": "",
   "src": "https://www.trip.com/flights/status-NH868/"
- },
- "OZ112": {
-  "aircraft": "A350-900",
-  "note": "일부 날 B777-200ER",
-  "src": "https://www.trip.com/flights/status-OZ112/"
  },
  "KE723": {
   "aircraft": "B787-10",
@@ -154,16 +114,6 @@
   "note": "737-900ER(173석)과 혼용 가능",
   "src": "https://www.trip.com/flights/status-KE725/"
  },
- "OZ114": {
-  "aircraft": "A350-900",
-  "note": "일부 날 A321neo·B777-200ER",
-  "src": "https://www.trip.com/flights/status-OZ114/"
- },
- "OZ116": {
-  "aircraft": "A321neo",
-  "note": "A321-200과 번갈아 운항",
-  "src": "https://www.trip.com/flights/status-OZ116/"
- },
  "KE721": {
   "aircraft": "B737-8",
   "note": "",
@@ -173,16 +123,6 @@
   "aircraft": "B737-8",
   "note": "",
   "src": "https://www.trip.com/flights/status-KE737/"
- },
- "OZ118": {
-  "aircraft": "A321-200",
-  "note": "A321neo와 번갈아 운항",
-  "src": "https://www.trip.com/flights/status-OZ118/"
- },
- "OZ1145": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ1145/"
  },
  "KE2117": {
   "aircraft": "A321neo",
@@ -194,40 +134,20 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2119/"
  },
- "OZ1165": {
-  "aircraft": "A321-200",
-  "note": "",
-  "src": "https://ph.trip.com/flights/status-oz1165"
- },
  "KE2171": {
   "aircraft": "A321neo",
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2171/"
- },
- "OZ1163": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ1163/"
  },
  "KE2173": {
   "aircraft": "A321neo",
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2173/"
  },
- "OZ122": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ122/"
- },
  "KE745": {
   "aircraft": "B737-800",
   "note": "",
   "src": "https://www.trip.com/flights/status-KE745/"
- },
- "OZ124": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ124/"
  },
  "KE749": {
   "aircraft": "B787-10",
@@ -249,11 +169,6 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2197/"
  },
- "OZ132": {
-  "aircraft": "A330-300",
-  "note": "A321neo 편성이었으나 실제 A330-300. 12/17부터 대한항공 A321neo",
-  "src": "https://www.trip.com/flights/status-OZ132/"
- },
  "KE787": {
   "aircraft": "B777-300ER (프레스티지 슬리퍼)",
   "note": "B787-10·A350과 혼용. 좌석 버전 미확인",
@@ -263,11 +178,6 @@
   "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
   "note": "A330 좌석 버전 미확인, 가장 많은 버전으로 계산",
   "src": "https://www.trip.com/flights/status-KE791/"
- },
- "OZ134": {
-  "aircraft": "A330-300",
-  "note": "일부 날 B777-200ER",
-  "src": "https://www.trip.com/flights/status-OZ134/"
  },
  "KE781": {
   "aircraft": "B737-900",
@@ -289,11 +199,6 @@
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2177/"
  },
- "OZ158": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ158/"
- },
  "KE2181": {
   "aircraft": "B737-8",
   "note": "",
@@ -303,11 +208,6 @@
   "aircraft": "A321neo",
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2179/"
- },
- "OZ174": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ174/"
  },
  "YP751": {
   "aircraft": "B787-9",
@@ -324,11 +224,6 @@
   "note": "B737-900·B787과 혼용",
   "src": "https://www.trip.com/flights/status-KE769/"
  },
- "OZ152": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ152/"
- },
  "KE2193": {
   "aircraft": "B737-8",
   "note": "",
@@ -343,11 +238,6 @@
   "aircraft": "A321neo",
   "note": "",
   "src": "https://www.trip.com/flights/status-KE2147/"
- },
- "OZ172": {
-  "aircraft": "A330-300",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ172/"
  },
  "ZE605": {
   "aircraft": "B737-800",
@@ -1358,5 +1248,215 @@
   "aircraft": "A320-200",
   "note": "",
   "src": "https://www.trip.com/flights/status-RF394/"
+ },
+ "KE701": {
+  "aircraft": "A350-900",
+  "note": "옛 OZ102. 12/23~12/31 A350-900(12/27 하루 B787-10)",
+  "src": "https://www.flightradar24.com/data/flights/ke701"
+ },
+ "KE715": {
+  "aircraft": "B737-8",
+  "note": "옛 OZ106. 12/17부터 대한항공 B737-8(1/2 하루 B737-800)",
+  "src": "https://www.flightradar24.com/data/flights/ke715"
+ },
+ "KE717": {
+  "aircraft": "A330-300 (옛 아시아나 298석)",
+  "note": "옛 OZ108. 옛 아시아나 A330-300(HL8258)",
+  "src": "https://www.flightradar24.com/data/flights/ke717"
+ },
+ "KE755": {
+  "aircraft": "A330-300 (옛 아시아나 298석)",
+  "note": "옛 OZ178. 12/17~12/24 옛 아시아나 A330-300(HL7740·7795·8258·8286), 12/18 하루 B777-300ER",
+  "src": "https://www.flightradar24.com/data/flights/ke755"
+ },
+ "KE2107": {
+  "aircraft": "B787-10",
+  "note": "옛 아시아나 김포~하네다편. 12/16부터 B787-10(HL8538)",
+  "src": "https://www.flightradar24.com/data/flights/ke2107"
+ },
+ "KE2109": {
+  "aircraft": "B787-10",
+  "note": "옛 아시아나 김포~하네다편. 12/17부터 B787-10(HL8538)",
+  "src": "https://www.flightradar24.com/data/flights/ke2109"
+ },
+ "KE2111": {
+  "aircraft": "A330-300 (옛 아시아나 298석)",
+  "note": "옛 아시아나 김포~하네다편. 12/17~12/23 7일 중 4일 옛 아시아나 A330(HL8259·8282), 3일 대한항공 A330(HL8003·8026)",
+  "src": "https://www.flightradar24.com/data/flights/ke2111"
+ },
+ "KE729": {
+  "aircraft": "A350-900",
+  "note": "옛 OZ112. A350-900(1/2 하루 B777-300ER)",
+  "src": "https://www.flightradar24.com/data/flights/ke729"
+ },
+ "KE733": {
+  "aircraft": "A321-200 (옛 아시아나 174석)",
+  "note": "옛 아시아나 오사카편. A321-200(HL8059, 옛 아시아나 기체)",
+  "src": "https://www.flightradar24.com/data/flights/ke733"
+ },
+ "KE735": {
+  "aircraft": "A321neo (옛 아시아나 188석)",
+  "note": "옛 아시아나 오사카편. 옛 아시아나 A321neo(HL8356·8398)와 A321-200이 섞임",
+  "src": "https://www.flightradar24.com/data/flights/ke735"
+ },
+ "KE739": {
+  "aircraft": "A321neo",
+  "note": "옛 아시아나 오사카편. 대한항공 A321neo(HL8534)",
+  "src": "https://www.flightradar24.com/data/flights/ke739"
+ },
+ "KE2115": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ1145(김포~간사이). 대한항공 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke2115"
+ },
+ "KE2121": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ1165(김포~간사이). 대한항공 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke2121"
+ },
+ "KE2167": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ1163(인천~고베). 대한항공 A321neo(12/21 하루 B737-900)",
+  "src": "https://www.flightradar24.com/data/flights/ke2167"
+ },
+ "KE743": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ122(인천~나고야). A321neo(HL8510, 12/22는 HL8371)",
+  "src": "https://www.flightradar24.com/data/flights/ke743"
+ },
+ "KE747": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ124(인천~나고야). 대한항공 A321neo, 주 6→7회",
+  "src": "https://www.flightradar24.com/data/flights/ke747"
+ },
+ "KE777": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ132(인천~후쿠오카). 대한항공 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke777"
+ },
+ "KE779": {
+  "aircraft": "B777-200ER",
+  "note": "옛 OZ134(인천~후쿠오카). 옛 아시아나 B777-200ER(HL7732). 좌석은 유럽 허브의 옛 아시아나 777-200ER(302석) 기준 — 기체별 배치 차이 가능",
+  "src": "https://www.flightradar24.com/data/flights/ke779"
+ },
+ "KE2163": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ158(인천~가고시마) 주 3회 → 매일. 대한항공 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke2163"
+ },
+ "KE761": {
+  "aircraft": "A330-300 (옛 아시아나 298석)",
+  "note": "옛 OZ174(인천~삿포로). 옛 아시아나 A330-300(HL8258·8293)",
+  "src": "https://www.flightradar24.com/data/flights/ke761"
+ },
+ "KE2195": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ152(인천~센다이) 주 6→7회. 대한항공 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke2195"
+ },
+ "KE2183": {
+  "aircraft": "A321neo",
+  "note": "12/23 신규(인천~히로시마 대한항공 첫 정기편). A321neo(HL8712)",
+  "src": "https://www.flightradar24.com/data/flights/ke2183"
+ },
+ "KE2149": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ172(인천~오키나와). 대한항공 A321neo",
+  "src": "https://www.flightradar24.com/data/flights/ke2149"
+ },
+ "TW237": {
+  "aircraft": "B737 MAX 8",
+  "note": "인천~나리타 화·수 운항, B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/tw237"
+ },
+ "TW273": {
+  "aircraft": "B737-800",
+  "note": "12/18 신규 부산~하네다 야간편. B737-800(HL8220·8378)",
+  "src": "https://www.flightradar24.com/data/flights/tw273"
+ },
+ "TW297": {
+  "aircraft": "B737-800",
+  "note": "부산~하네다. 운항기록에 이 편명이 없고 TW273과 같은 시간대(귀국 TW298도 TW274와 같은 07:30)라 중복 등록일 수 있음 — TW273과 같은 기종으로 둠",
+  "src": "https://www.flightradar24.com/data/flights/tw297"
+ },
+ "TW335": {
+  "aircraft": "B737-800",
+  "note": "12/18 신규 인천~고베. 12/26까지 B737 MAX 8, 12/27부터 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/tw335"
+ },
+ "TW341": {
+  "aircraft": "B737-800",
+  "note": "12/18 재개 인천~나고야. 12/25까지 B737 MAX 8, 12/26부터 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/tw341"
+ },
+ "TW279": {
+  "aircraft": "B737 MAX 8",
+  "note": "인천~오키나와 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/tw279"
+ },
+ "ZE609": {
+  "aircraft": "B737-800",
+  "note": "12/22까지 B737 MAX 8, 12/23부터 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/ze609"
+ },
+ "ZE627": {
+  "aircraft": "B737-800",
+  "note": "인천~삿포로 주 3회, B737-800",
+  "src": "https://www.flightradar24.com/data/flights/ze627"
+ },
+ "ZE633": {
+  "aircraft": "B737-800",
+  "note": "12/22까지 B737 MAX 8, 12/24부터 B737-800",
+  "src": "https://www.flightradar24.com/data/flights/ze633"
+ },
+ "LJ5215": {
+  "aircraft": "B737 MAX 8",
+  "note": "인천~나리타 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/lj5215"
+ },
+ "LJ5217": {
+  "aircraft": "B737 MAX 8",
+  "note": "인천~나리타 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/lj5217"
+ },
+ "LJ463": {
+  "aircraft": "B737-800",
+  "note": "인천~후쿠오카 수요일 1회. 운항기록이 없어 진에어 주력 B737-800으로 둠",
+  "src": "https://www.flightradar24.com/data/flights/lj463"
+ },
+ "RS275": {
+  "aircraft": "A321-200",
+  "note": "에어서울 A321-200",
+  "src": "https://www.flightradar24.com/data/flights/rs275"
+ },
+ "RS277": {
+  "aircraft": "A321-200",
+  "note": "에어서울 A321-200",
+  "src": "https://www.flightradar24.com/data/flights/rs277"
+ },
+ "MM716": {
+  "aircraft": "A320neo",
+  "note": "피치항공 A320neo",
+  "src": "https://www.flightradar24.com/data/flights/mm716"
+ },
+ "7C1471": {
+  "aircraft": "B737 MAX 8",
+  "note": "제주항공 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/7c1471"
+ },
+ "7C1483": {
+  "aircraft": "B737 MAX 8",
+  "note": "제주항공 B737 MAX 8",
+  "src": "https://www.flightradar24.com/data/flights/7c1483"
+ },
+ "RF362": {
+  "aircraft": "A320-200",
+  "note": "12/23 정기편 전환 청주~구마모토. A320(HL8744)",
+  "src": "https://www.flightradar24.com/data/flights/rf362"
+ },
+ "RF3203": {
+  "aircraft": "A320-200",
+  "note": "12/24 동계 한시 청주~고베. 운항기록이 아직 없어 에어로케이 단일 기종 A320으로 둠",
+  "src": "https://www.flightradar24.com/data/flights/rf3203"
  }
 }

@@ -13,10 +13,29 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
+ },
+ {
+  "id": "KE2021",
+  "dest": "타이베이(타오위안)",
+  "dest_code": "TPE",
+  "origin": "인천",
+  "origin_code": "ICN",
+  "airline": "대한항공",
+  "flight": "KE2021",
+  "days": "매일",
+  "weekly": 7,
+  "dep": "08:00",
+  "arr": "",
+  "duration": "",
+  "aircraft": "B777-200ER (옛 아시아나)",
+  "valid": "12/24~12/30 확인",
+  "dep_terminal": "ICN T2",
+  "arr_terminal": "",
+  "note": "옛 OZ711. 12/17~12/23 옛 아시아나 B777-200ER(HL7700·HL7732)"
  },
  {
   "id": "ZE881",
@@ -32,29 +51,10 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "B737-800과 혼용"
- },
- {
-  "id": "OZ711",
-  "dest": "타이베이(타오위안)",
-  "dest_code": "TPE",
-  "origin": "인천",
-  "origin_code": "ICN",
-  "airline": "아시아나항공",
-  "flight": "OZ711",
-  "days": "매일",
-  "weekly": 7,
-  "dep": "08:00",
-  "arr": "",
-  "duration": "",
-  "aircraft": "B777-200ER",
-  "valid": "12/6~12/12 확인",
-  "dep_terminal": "ICN T2",
-  "arr_terminal": "",
-  "note": "일부 날 A350-900"
  },
  {
   "id": "KE2025",
@@ -70,7 +70,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-10",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "일부 날 A380"
@@ -89,7 +89,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B777-200ER",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": ""
@@ -108,7 +108,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -127,7 +127,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "A321-200과 번갈아 운항"
@@ -146,29 +146,29 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "일부 날 A350-900"
  },
  {
-  "id": "OZ713",
+  "id": "KE2027",
   "dest": "타이베이(타오위안)",
   "dest_code": "TPE",
   "origin": "인천",
   "origin_code": "ICN",
-  "airline": "아시아나항공",
-  "flight": "OZ713",
+  "airline": "대한항공",
+  "flight": "KE2027",
   "days": "매일",
   "weekly": 7,
   "dep": "13:50",
   "arr": "",
   "duration": "",
-  "aircraft": "A330-300",
-  "valid": "12/6~12/12 확인",
+  "aircraft": "A350-900",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
-  "note": "일부 날 B777-200ER"
+  "note": "옛 OZ713. 12/17~12/23 옛 아시아나 A350-900(HL8308·HL8361 등)"
  },
  {
   "id": "KE2029",
@@ -184,29 +184,10 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "일부 날 B777-300ER·B747-8I"
- },
- {
-  "id": "CI2163",
-  "dest": "타이베이(타오위안)",
-  "dest_code": "TPE",
-  "origin": "인천",
-  "origin_code": "ICN",
-  "airline": "중화항공",
-  "flight": "CI2163",
-  "days": "월·일",
-  "weekly": 2,
-  "dep": "16:35",
-  "arr": "",
-  "duration": "",
-  "aircraft": "A330-300",
-  "valid": "12/6~12/12 확인",
-  "dep_terminal": "ICN T2",
-  "arr_terminal": "",
-  "note": "운항기록 2건뿐"
  },
  {
   "id": "BR159",
@@ -222,7 +203,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-10",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "일부 날 B787-9"
@@ -241,7 +222,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "일부 날 A350-900·A321neo"
@@ -260,7 +241,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "싱가포르–타이베이–인천 연결편. 329석 버전과 혼용"
@@ -279,7 +260,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJJ",
   "arr_terminal": "",
   "note": ""
@@ -298,7 +279,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -317,7 +298,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": "일부 날 A320neo"
@@ -336,7 +317,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "일부 날 A321-200"
@@ -355,7 +336,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "일부 날 A330-300"
@@ -374,7 +355,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""
@@ -393,7 +374,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -412,7 +393,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -431,7 +412,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -450,27 +431,8 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJJ",
-  "arr_terminal": "",
-  "note": ""
- },
- {
-  "id": "JX903",
-  "dest": "타이베이(타오위안)",
-  "dest_code": "TPE",
-  "origin": "부산(김해)",
-  "origin_code": "PUS",
-  "airline": "스타럭스항공",
-  "flight": "JX903",
-  "days": "목·토·일",
-  "weekly": 3,
-  "dep": "18:55",
-  "arr": "",
-  "duration": "",
-  "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
-  "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
  },
@@ -488,7 +450,26 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
+  "dep_terminal": "PUS",
+  "arr_terminal": "",
+  "note": ""
+ },
+ {
+  "id": "JX903",
+  "dest": "타이베이(타오위안)",
+  "dest_code": "TPE",
+  "origin": "부산(김해)",
+  "origin_code": "PUS",
+  "airline": "스타럭스항공",
+  "flight": "JX903",
+  "days": "목·토·일",
+  "weekly": 3,
+  "dep": "18:55",
+  "arr": "",
+  "duration": "",
+  "aircraft": "A321neo",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -507,7 +488,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -526,7 +507,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "일부 날 A320-200"
@@ -545,7 +526,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -564,7 +545,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -583,7 +564,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "B737 MAX 8과 혼용"
@@ -602,7 +583,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "B737-800과 혼용"
@@ -621,7 +602,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-900",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""
@@ -640,7 +621,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": "B737 MAX 8과 혼용"
@@ -659,10 +640,29 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "TAE",
   "arr_terminal": "",
   "note": ""
+ },
+ {
+  "id": "RF5173",
+  "dest": "타이베이(타오위안)",
+  "dest_code": "TPE",
+  "origin": "청주",
+  "origin_code": "CJJ",
+  "airline": "에어로케이",
+  "flight": "RF5173",
+  "days": "화",
+  "weekly": 1,
+  "dep": "23:35",
+  "arr": "",
+  "duration": "",
+  "aircraft": "A320-200",
+  "valid": "12/24~12/30 확인",
+  "dep_terminal": "CJJ",
+  "arr_terminal": "",
+  "note": "네 자리 편명(연말 추가편). 운항기록 없음 — 에어로케이는 A320-200만 운용"
  },
  {
   "id": "ZE781",
@@ -678,7 +678,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJJ",
   "arr_terminal": "",
   "note": "B737 MAX 8과 혼용"
@@ -697,7 +697,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": ""
@@ -716,7 +716,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": "일부 날 B737 MAX 8"
@@ -735,7 +735,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": ""
@@ -754,7 +754,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": ""
@@ -773,7 +773,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "B737-800과 혼용"
@@ -792,7 +792,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A220-300",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": ""
@@ -807,11 +807,11 @@
   "flight": "TW669",
   "days": "매일",
   "weekly": 7,
-  "dep": "15:25",
+  "dep": "14:25",
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "B737 MAX 8과 혼용"
@@ -830,7 +830,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "B737-800과 혼용"
@@ -849,7 +849,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -868,7 +868,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -887,7 +887,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""
@@ -906,7 +906,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -925,7 +925,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "결항일 있음"
@@ -944,7 +944,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "일부 날 B737-800"
@@ -963,7 +963,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321-200",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -982,7 +982,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": ""
@@ -1001,7 +1001,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": ""
@@ -1020,7 +1020,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""
@@ -1039,7 +1039,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""
@@ -1058,7 +1058,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": ""
@@ -1077,7 +1077,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A321neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": "A321-200과 번갈아 운항"
@@ -1096,7 +1096,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737-800",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -1115,7 +1115,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": "일부 날 A320-200"
@@ -1134,7 +1134,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/6~12/12 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "GMP",
   "arr_terminal": "",
   "note": "A320-200과 번갈아 운항"

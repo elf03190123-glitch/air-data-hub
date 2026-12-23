@@ -12,6 +12,7 @@
      — 경유편은 p1code(최종 목적지·출발지)와 p2code(중간 기착지)로 온다. 한국과 맞닿은 기착지가 허브 공항이면 그 구간만 세고,
        뒤로 이어지는 구간은 빼서(요약에 적음) 같은 편을 두 번 세지 않는다.
      — 편명 끝에 영문자가 붙은 편(VN433Y 등)은 전날 편이 지연돼 날짜를 넘긴 것이라 세지 않는다(요약에 적음).
+     — 화물 전용 항공사(CARGO_AIRLINES, 예: 아틀라스 5Y)가 여객 시간표에 섞여 오면 세지 않는다(요약에 적음).
   지방공항(PUS·CJJ·TAE·MWX·YNY·CJU·GMP): 한국공항공사 국제선 운항스케줄 (요일·적용 기간)
      POST https://www.airport.co.kr/gimhae/ajaxf/frFlightSchSvc/getFilghtSchInternational.do
      pAirport=<한국 공항>, pSelType=sel, pFindDate=YYYY-MM-DD, pIotype=ALL  → data.outList / data.inList
@@ -39,6 +40,8 @@ UA = {"User-Agent": "Mozilla/5.0 (air-data-hub schedule collector)"}
 DOW = ["월", "화", "수", "목", "금", "토", "일"]
 KAC_NAMES = {"PUS": "부산(김해)", "CJJ": "청주", "TAE": "대구", "MWX": "무안", "YNY": "양양", "CJU": "제주", "GMP": "김포"}
 DELAYED_RE = re.compile(r"^[A-Z0-9]{2}\d+[A-Z]$")  # 지연으로 날짜를 넘긴 편의 임시 편명 (예: VN433Y)
+# 여객 시간표에 섞여 나오는 화물 전용 항공사(좌석 공급이 아님) — 세지 않고 요약에 적는다 (2026-12-24, 중국 허브 5Y872)
+CARGO_AIRLINES = {"5Y", "PO", "K4", "5X", "FX", "CV", "KZ", "GB", "3S", "M6", "ER", "NCA"}
 SKIPPED: list[str] = []
 KAC_DAY_FIELDS = ["INTERNATIONAL_MON", "INTERNATIONAL_TUE", "INTERNATIONAL_WED", "INTERNATIONAL_THU", "INTERNATIONAL_FRI", "INTERNATIONAL_SAT", "INTERNATIONAL_SUN"]
 
@@ -77,6 +80,9 @@ def collect_icn(days: list[dt.date], dests: list[str]) -> list[dict]:
                     if DELAYED_RE.match(s["fnumber"]):
                         SKIPPED.append(f"{kind} {ap} {s['fnumber']} {day.month}/{day.day} {s.get('stime', '')}")
                         continue
+                    if s["fnumber"][:2] in CARGO_AIRLINES:
+                        SKIPPED.append(f"{kind} {ap} {s['fnumber']} {day.month}/{day.day} (화물 전용 항공사)")
+                        continue
                     codes = sorted({x["fnumber"] for x in lst if x.get("masterflight") == s["masterflight"] and x["fnumber"] != s["fnumber"]})
                     via = [c for c in (s.get("p2code"), s.get("p3code")) if c]
                     # 경유편: p1code 가 최종 목적지(도착편은 출발지), p2code 가 중간 기착지.
@@ -112,6 +118,8 @@ def collect_kac(days: list[dt.date], dests: list[str], airports: list[str]) -> l
                     if r.get("INTERNATIONAL_AIRPORT_INTE") not in want:
                         continue
                     if r.get(KAC_DAY_FIELDS[day.weekday()]) != "Y":
+                        continue
+                    if str(r.get("INTERNATIONAL_NUM", ""))[:2] in CARGO_AIRLINES:
                         continue
                     t = str(r.get("INTERNATIONAL_TIME", ""))
                     out.append({"dir": kind, "kr_code": kr, "ph_code": r["INTERNATIONAL_AIRPORT_INTE"], "airline": r.get("AIRLINE_KOREAN", ""),

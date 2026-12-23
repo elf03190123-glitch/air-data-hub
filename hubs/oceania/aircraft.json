@@ -4,11 +4,6 @@
   "note": "",
   "src": "https://www.flightradar24.com/data/flights/ke401"
  },
- "OZ601": {
-  "aircraft": "A380-800",
-  "note": "",
-  "src": "https://www.flightradar24.com/data/flights/oz601"
- },
  "TW501": {
   "aircraft": "A330-300",
   "note": "",
@@ -30,8 +25,8 @@
   "src": "https://www.flightradar24.com/data/flights/jq54"
  },
  "KE411": {
-  "aircraft": "B787-10",
-  "note": "12/17부터 A350-900 예정",
+  "aircraft": "A350-900",
+  "note": "12/17부터 옛 아시아나 A350-900(HL7771·8078·8308·8359·8360·8381). 12/16까지는 B787-10",
   "src": "https://www.flightradar24.com/data/flights/ke411"
  },
  "KE415": {
@@ -74,11 +69,6 @@
   "note": "오사카(간사이) 경유 괌행",
   "src": "https://www.flightradar24.com/data/flights/tw509"
  },
- "LJ533": {
-  "aircraft": "B737-800",
-  "note": "",
-  "src": "https://www.flightradar24.com/data/flights/lj533"
- },
  "LJ531": {
   "aircraft": "B737-800",
   "note": "",
@@ -93,5 +83,15 @@
   "aircraft": "B737-800",
   "note": "",
   "src": "https://www.flightradar24.com/data/flights/7c3217"
+ },
+ "KE403": {
+  "aircraft": "A380-800 (옛 아시아나 495석)",
+  "note": "옛 OZ601. 12/17~12/24 운항기록 모두 옛 아시아나 A380(HL7625·7626·7634·7640). 2027-03-28부터 KE401로 편명이 바뀌고 A350-900 투입 예정",
+  "src": "https://www.flightradar24.com/data/flights/ke403"
+ },
+ "KE409": {
+  "aircraft": "B787-9",
+  "note": "동계 시즌편(12/18~2027-03-14, 수·금·일). 12/17·12/19·12/22 B787-9(HL8081·8083·8084)",
+  "src": "https://www.flightradar24.com/data/flights/ke409"
  }
 }

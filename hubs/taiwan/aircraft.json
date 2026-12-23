@@ -9,11 +9,6 @@
   "note": "B737-800과 혼용",
   "src": "https://www.trip.com/flights/status-ZE881/"
  },
- "OZ711": {
-  "aircraft": "B777-200ER",
-  "note": "일부 날 A350-900",
-  "src": "https://www.trip.com/flights/status-OZ711/"
- },
  "KE2025": {
   "aircraft": "B787-10",
   "note": "일부 날 A380",
@@ -38,11 +33,6 @@
   "aircraft": "A330-300",
   "note": "일부 날 A350-900",
   "src": "https://www.trip.com/flights/status-CI161/"
- },
- "OZ713": {
-  "aircraft": "A330-300",
-  "note": "일부 날 B777-200ER",
-  "src": "https://www.trip.com/flights/status-OZ713/"
  },
  "KE2029": {
   "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
@@ -298,5 +288,20 @@
   "aircraft": "A320neo",
   "note": "A320-200과 번갈아 운항",
   "src": "https://www.trip.com/flights/status-IT663/"
+ },
+ "KE2021": {
+  "aircraft": "B777-200ER (옛 아시아나)",
+  "note": "옛 OZ711. 12/17~12/23 옛 아시아나 B777-200ER(HL7700·HL7732)",
+  "src": "https://www.flightradar24.com/data/flights/ke2021"
+ },
+ "KE2027": {
+  "aircraft": "A350-900",
+  "note": "옛 OZ713. 12/17~12/23 옛 아시아나 A350-900(HL8308·HL8361 등)",
+  "src": "https://www.flightradar24.com/data/flights/ke2027"
+ },
+ "RF5173": {
+  "aircraft": "A320-200",
+  "note": "네 자리 편명(연말 추가편). 운항기록 없음 — 에어로케이는 A320-200만 운용",
+  "src": "https://www.trip.com/flights/status-RF5173/"
  }
 }

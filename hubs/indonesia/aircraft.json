@@ -1,8 +1,8 @@
 {
  "KE437": {
-  "aircraft": "B777-300ER (프레스티지 슬리퍼)",
-  "note": "12/16까지 B777-300ER, 12/17부터 B787-10으로 바뀜(AeroLOPA)",
-  "src": "https://www.aerolopa.com/routes/ke/boeing-777-300er"
+  "aircraft": "B787-10",
+  "note": "12/17부터 777-300ER 대신 787-10",
+  "src": "https://www.flightradar24.com/data/flights/ke437"
  },
  "GA879": {
   "aircraft": "A330-300",
@@ -13,11 +13,6 @@
   "aircraft": "A330-300",
   "note": "",
   "src": "https://www.aerolopa.com/routes/tw/airbus-a330-300"
- },
- "OZ761": {
-  "aircraft": "B777-200ER",
-  "note": "일부 날 A350-900(이번 주 12/9·12/13·12/14)",
-  "src": "https://www.flightradar24.com/data/flights/oz761"
  },
  "7C5303": {
   "aircraft": "B737 MAX 8",
@@ -43,5 +38,15 @@
   "aircraft": "B737 MAX 8",
   "note": "예정 기종은 B737-800으로 표시, 최근 운항은 모두 B737 MAX 8",
   "src": "https://www.flightradar24.com/data/flights/ze535"
+ },
+ "KE435": {
+  "aircraft": "A350-900",
+  "note": "옛 OZ761. 12/17~12/23 A350-900(옛 아시아나 기체)",
+  "src": "https://www.flightradar24.com/data/flights/ke435"
+ },
+ "7C2701": {
+  "aircraft": "B737 MAX 8",
+  "note": "12/23 동계 재개 첫 편 B737 MAX 8(HL8555). 신고 기종은 737-800",
+  "src": "https://www.flightradar24.com/data/flights/7c2701"
  }
 }

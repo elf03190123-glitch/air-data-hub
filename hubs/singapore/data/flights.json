@@ -13,7 +13,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-10",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -32,7 +32,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-8",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "335석·329석 두 버전이 번갈아 들어감"
@@ -51,7 +51,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A350-900",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "중거리형(303석) 고정"
@@ -70,7 +70,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B777-300ER (프리미엄석)",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "프리미엄석 개조기(HL8216) 주로 투입, 일부 날 코스모 스위트 291석(B777-300ER 프레스티지 슬리퍼)"
@@ -89,29 +89,29 @@
   "arr": "",
   "duration": "",
   "aircraft": "A330-300",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "일부 날 A330-200"
  },
  {
-  "id": "OZ751",
+  "id": "KE641",
   "dest": "싱가포르(창이)",
   "dest_code": "SIN",
   "origin": "인천",
   "origin_code": "ICN",
-  "airline": "아시아나항공",
-  "flight": "OZ751",
+  "airline": "대한항공",
+  "flight": "KE641",
   "days": "매일",
   "weekly": 7,
   "dep": "16:20",
   "arr": "",
   "duration": "",
   "aircraft": "B777-200ER",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
-  "note": ""
+  "note": "옛 OZ751. 12/17~12/23 옛 아시아나 777-200ER(HL7775·7791·8284)"
  },
  {
   "id": "SQ601",
@@ -127,7 +127,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-10",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -146,7 +146,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -165,7 +165,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B777-300ER (코스모 스위트 2.0)",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
   "note": "일부 날 B777-300ER 프레스티지 슬리퍼(291석)"
@@ -184,7 +184,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-8",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": "타이베이(TPE) 경유. 335석·329석 버전 혼용"
@@ -202,11 +202,11 @@
   "dep": "23:15",
   "arr": "",
   "duration": "",
-  "aircraft": "B747-8I",
-  "valid": "12/8~12/14 확인",
+  "aircraft": "B777-300ER (프레스티지 슬리퍼)",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T2",
   "arr_terminal": "",
-  "note": "12/16까지 B747-8I, 12/17부터 B777-300ER로 바뀔 예정(AeroLOPA 스케줄)"
+  "note": "12/17부터 747-8I 대신 777-300ER(HL8209·8217·8250·7783). 코스모 스위트 2.0 개조 기체가 아니어서 프레스티지 슬리퍼 291석으로 계산. 1/4~1/31 운휴 예정"
  },
  {
   "id": "SQ605",
@@ -222,7 +222,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B787-10",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "ICN T1",
   "arr_terminal": "",
   "note": ""
@@ -241,7 +241,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -260,7 +260,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "A320neo",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""
@@ -279,7 +279,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "PUS",
   "arr_terminal": "",
   "note": ""
@@ -298,7 +298,7 @@
   "arr": "",
   "duration": "",
   "aircraft": "B737 MAX 8",
-  "valid": "12/8~12/14 확인",
+  "valid": "12/24~12/30 확인",
   "dep_terminal": "CJU",
   "arr_terminal": "",
   "note": ""

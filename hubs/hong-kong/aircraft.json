@@ -11,8 +11,8 @@
  },
  "HX625": {
   "aircraft": "A320-200",
-  "note": "A321-200과 번갈아 운항",
-  "src": "https://www.trip.com/flights/status-HX625/"
+  "note": "12/16~12/23 8일 중 7일 A320, 1일 A321. 이번 주 매일 운항(전 주 주 4회)",
+  "src": "https://www.flightradar24.com/data/flights/hx625"
  },
  "KE2001": {
   "aircraft": "A330-300 (프레스티지 슬리퍼 284석)",
@@ -23,11 +23,6 @@
   "aircraft": "B737 MAX 8",
   "note": "",
   "src": "https://www.trip.com/flights/status-TW637/"
- },
- "OZ721": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ721/"
  },
  "YP801": {
   "aircraft": "B787-9",
@@ -74,20 +69,15 @@
   "note": "B737 MAX 8과 혼용",
   "src": "https://www.trip.com/flights/status-ZE861/"
  },
- "OZ745": {
-  "aircraft": "A321neo",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-OZ745/"
- },
  "CX419": {
   "aircraft": "A330-300",
-  "note": "12/14부터 A350-900 예정. 일부 날 A350-1000",
-  "src": "https://www.aerolopa.com/routes/cx/airbus-a330-300"
+  "note": "12/17~12/23 7일 중 5일 A330-300, 2일 A350-900 — A350 전환은 아직 일부 날만",
+  "src": "https://www.flightradar24.com/data/flights/cx419"
  },
  "KE2011": {
-  "aircraft": "B787-10",
-  "note": "",
-  "src": "https://www.trip.com/flights/status-KE2011/"
+  "aircraft": "A350-900",
+  "note": "12/17부터 A350-900(787-10에서 바뀜). 대한항공 A350-900은 옛 아시아나 기체",
+  "src": "https://www.flightradar24.com/data/flights/ke2011"
  },
  "7C6013": {
   "aircraft": "B737 MAX 8",
@@ -143,5 +133,25 @@
   "aircraft": "B737-900",
   "note": "",
   "src": "https://www.trip.com/flights/status-LJ953/"
+ },
+ "KE2003": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ721. 12/17~12/23 운항기록에 대한항공 A321neo(182석)와 옛 아시아나 A321neo(188석)가 섞여 나옴 — 대한항공 182석으로 계산 (HL8371·8586·8505·8584)",
+  "src": "https://www.flightradar24.com/data/flights/ke2003"
+ },
+ "KE2007": {
+  "aircraft": "A321neo",
+  "note": "옛 OZ745. 12/17~12/23 운항기록에 대한항공 A321neo(182석)와 옛 아시아나 A321neo(188석)가 섞여 나옴 — 대한항공 182석으로 계산 (HL8582·8586·8364·8371)",
+  "src": "https://www.flightradar24.com/data/flights/ke2007"
+ },
+ "UO617": {
+  "aircraft": "A321neo",
+  "note": "이번 주 새로 보이는 인천 아침편. 12/17~12/22 A321neo(B-KKB·KKD·KKP)",
+  "src": "https://www.flightradar24.com/data/flights/uo617"
+ },
+ "BX9835": {
+  "aircraft": "A321-200",
+  "note": "하계 부정기편 뒤 동계 운항표에 없다가 이번 주 매일 다시 보임. 12/18~12/23 A321-200(HL7729·7730). 좌석 버전은 220석으로 계산",
+  "src": "https://www.flightradar24.com/data/flights/bx9835"
  }
 }
