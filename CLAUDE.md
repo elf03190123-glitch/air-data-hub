@@ -5,7 +5,7 @@
 ## 한눈에
 - **목적**: 관심 나라마다 한국과 오가는 직항을 같은 형식의 데이터 허브로 정리한다. 형식은 필리핀(세부·보홀) 허브를 따르고, 그 허브는 사용자가 claude.ai에서 직접 정리해 만든 것이다.
 - **배포**: GitHub 공개 저장소 `elf03190123-glitch/air-data-hub`. `main` 브랜치의 `docs/`를 GitHub Pages로 배포한다. 주소는 https://elf03190123-glitch.github.io/air-data-hub/
-- **허브**: `philippines`, `central-asia`, `americas`, `europe`(유럽·중동), `south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`
+- **허브**: `philippines`, `central-asia`, `americas`, `europe`(유럽·중동), `south-asia`, `vietnam`, `japan`, `china`, `taiwan`, `hong-kong`, `singapore`, `thailand`, `indonesia`, `malaysia`, `mongolia`, `oceania`, `macau`, `cambodia`, `myanmar`
 - **원 데이터 내려받기는 꺼 둔다** (2026-12-24 EJ: "지금은 주고 싶지 않고, 나중에 내가 원할 때 제공"). `build.py`의 `OFFER_DOWNLOADS = False` → 허브 '활용 방법'의 내려받기 안내·CSV/JSON 링크, 공항 페이지 링크, CSV 파일을 만들지 않는다. 화면이 읽는 허브 `data/*.json`은 남는다. EJ가 다시 공개하라고 할 때만 True로 바꾼다.
 - **공개 저장소**: 개인 메일·전화번호를 넣지 않는다. 작성자 표기는 "EJ"로만 한다(회사 표기 없음, 2026-12-06 EJ). "Prepared by EJ"는 바닥글이 아니라 제목·소개 글 아래에 둔다: 목록 페이지 4개는 인덱스 알약 단추(출발 항공 여객 순위…) 바로 위, 허브는 주간 스케줄 줄 아래·탭 바로 위, 공항 페이지는 핵심 지표 바로 위(`build.py`의 `BYLINE`, 허브는 `hub.html`의 `{{byline}}`, 2026-12-24 EJ — 언어·글자 크기 알약 위가 아님). 바닥글에는 기준 문구만 남긴다. 커밋 작성자는 GitHub noreply 주소를 쓴다(저장소 로컬 git config에 설정됨).
 - 고객사·발주처 이름을 페이지·데이터·문서 어디에도 넣지 않는다(2026-12-06 EJ). 검사 목록에 그 이름을 적지 않는다(적으면 공개된다) — 올리기 전 로컬에서만 검색해 0건을 확인한다.
@@ -36,7 +36,7 @@
 | `hubs/<slug>/datasets.json` | 데이터셋 제목·설명·갱신일(내려받기 목록에 나옴 — 지금은 내려받기를 꺼 둠, `OFFER_DOWNLOADS`) | 직접 |
 | `hubs/<slug>/data/schedule_week.json`, `week_meta.json` | 주간 스케줄 | **`collect_week.py`로만** |
 | `hubs/<slug>/aircraft.json` | 편명 → 기종(조사). `aircraft` 값은 seat_configs의 `aircraft_label`과 글자까지 같아야 함 | 직접(출처 확인 후) |
-| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, philippines). central-asia는 아직 직접 작성본 |
+| `hubs/<slug>/data/flights.json` | 한국 출발편 기종표 | **`make_flights.py`로만** (aircraft.json이 있는 허브: americas, europe, south-asia, vietnam, japan, china, taiwan, hong-kong, singapore, thailand, indonesia, malaysia, mongolia, oceania, macau, cambodia, myanmar, philippines). central-asia는 아직 직접 작성본 |
 | `hubs/<slug>/data/` 나머지(seat_configs, winter_planned, glossary, schedule_timeline) | 조사·원문 데이터 | 직접(출처 확인 후) |
 | `scripts/build.py` | hubs + template → `docs/` | 직접 |
 | `scripts/collect_week.py` | 공항 공식 시간표 수집 | 직접 |
@@ -237,5 +237,7 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
 - 2026-12-23 EJ 요청: **네 번째 인덱스 `regions/` 「지역별 허브」**(순위와 상관없이 지역별로 허브에 바로 들어가는 표). EJ가 시안 ①(지역별 표)을 고르고 지역 묶음을 그대로 확인했다: 동북아시아(일본·중국·대만·홍콩·마카오·몽골) · 동남아시아(베트남·태국·필리핀·싱가포르·인도네시아·말레이시아·캄보디아) · 유럽·중동 · 미주 · 대양주(오세아니아) · 중앙·서남아시아(서남아시아·중앙아시아).
   - 표: 지역 머리줄(허브 수·한국 출발 주간 합) → 허브 칩·나라·한국 출발 직항(막대)·취항 공항·항공사·기준 주간. 기준 주간 시작일이 `STALE_DAYS`(21일)보다 오래되면 주황(다시 수집할 허브 표시). 지역 안은 주간 운항 많은 순.
   - `build.py`의 `render_region_page`, 전환 단추는 `rank_switch`에 네 번째로 추가(설명 글씨 없음). 좁은 화면(≤40rem)에서 전환 단추는 2×2 격자, 표는 허브·직항 두 열만 보이고 나라는 허브 칩 아래 작은 글씨.
+- 2026-12-24 사용자 요청으로 `myanmar` 추가. 범위: 이번 주 직항이 있는 양곤(RGN) + 직항이 없는 수도 네피도(NYT, 0회 — 베를린·캔버라와 같은 규칙). 만달레이는 직항이 없어 뺐다. 한국 공항은 인천만. 미얀마국제항공 8M802는 날에 따라 치앙마이를 거쳐 인천 시간표에 치앙마이편으로 오는데, 그날은 태국 허브에서 센다(기존 경유 규칙). 좌석표는 태국 허브의 8M A319·KE 787-9를 그대로 썼다.
+- 2026-12-24 러시아: 사용자가 블라디보스토크 취항 여부를 물어 공항 16곳을 시간표로 조회했고 직항이 0회라 허브를 만들지 않았다(2022년 이후 중단, 재개 발표 없음). 재개되면 허브를 만든다.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.

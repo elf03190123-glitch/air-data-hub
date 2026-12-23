@@ -1,0 +1,57 @@
+[
+ {
+  "code": "8M",
+  "category": "항공사",
+  "meaning": "미얀마국제항공(MAI)"
+ },
+ {
+  "code": "KE",
+  "category": "항공사",
+  "meaning": "대한항공 (2026-12-17 아시아나 통합)"
+ },
+ {
+  "code": "ICN",
+  "category": "공항",
+  "meaning": "인천국제공항"
+ },
+ {
+  "code": "RGN",
+  "category": "공항",
+  "meaning": "양곤 국제공항 (미얀마 최대 관문)"
+ },
+ {
+  "code": "NYT",
+  "category": "공항",
+  "meaning": "네피도 국제공항 (수도 관문, 이번 주 한국 직항 없음)"
+ },
+ {
+  "code": "MDL",
+  "category": "공항",
+  "meaning": "만달레이 국제공항 (이번 주 한국 직항 없음)"
+ },
+ {
+  "code": "CNX",
+  "category": "공항",
+  "meaning": "치앙마이 국제공항 (태국, 미얀마국제항공이 일부 날짜에 거쳐 가는 곳)"
+ },
+ {
+  "code": "319",
+  "category": "기종",
+  "meaning": "A319-100"
+ },
+ {
+  "code": "789",
+  "category": "기종",
+  "meaning": "B787-9"
+ },
+ {
+  "code": "공동운항",
+  "category": "표기 규칙",
+  "meaning": "다른 항공사가 자기 편명으로 좌석을 파는 편. 실제 운항편 하나로 센다"
+ },
+ {
+  "code": "지연 임시 편명",
+  "category": "표기 규칙",
+  "meaning": "편명 끝에 영문자가 붙은 편은 전날 편이 지연돼 날짜를 넘긴 것이라 운항 횟수에 넣지 않는다"
+ }
+]

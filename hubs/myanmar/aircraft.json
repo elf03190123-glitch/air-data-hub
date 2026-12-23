@@ -1,0 +1,12 @@
+{
+ "8M802": {
+  "aircraft": "A319-100",
+  "note": "최근 운항(12/24·12/25)과 예정편 모두 A319. 기체별 좌석 버전은 미확인",
+  "src": "https://www.flightradar24.com/data/flights/8m802"
+ },
+ "KE491": {
+  "aircraft": "B787-9",
+  "note": "12/22 HL7206(B787-9) 운항, 12/29 예정도 787-9",
+  "src": "https://www.flightradar24.com/data/flights/ke491"
+ }
+}

@@ -216,7 +216,7 @@ OLD_AIR_PAGE = "air-traffic"  # 처음 만든 주소 — 메인으로 넘겨주�
 REG_PAGE = "regions"  # 네 번째 인덱스(지역별 허브 표) 폴더 (2026-12-23 EJ)
 REGIONS = [  # 지역별 허브 묶음과 순서 (2026-12-23 EJ 확인). 여기 없는 새 허브는 '기타'로 나온다
     ("동북아시아", ["japan", "china", "taiwan", "hong-kong", "macau", "mongolia"]),
-    ("동남아시아", ["vietnam", "thailand", "philippines", "singapore", "indonesia", "malaysia", "cambodia"]),
+    ("동남아시아", ["vietnam", "thailand", "philippines", "singapore", "indonesia", "malaysia", "cambodia", "myanmar"]),
     ("유럽·중동", ["europe"]),
     ("미주", ["americas"]),
     ("대양주", ["oceania"]),

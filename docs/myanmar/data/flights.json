@@ -1,0 +1,40 @@
+[
+ {
+  "id": "8M802",
+  "dest": "양곤",
+  "dest_code": "RGN",
+  "origin": "인천",
+  "origin_code": "ICN",
+  "airline": "미얀마국제항공",
+  "flight": "8M802",
+  "days": "화·목·금·일",
+  "weekly": 4,
+  "dep": "16:05",
+  "arr": "",
+  "duration": "",
+  "aircraft": "A319-100",
+  "valid": "12/24~12/30 확인",
+  "dep_terminal": "ICN T1",
+  "arr_terminal": "",
+  "note": "최근 운항(12/24·12/25)과 예정편 모두 A319. 기체별 좌석 버전은 미확인"
+ },
+ {
+  "id": "KE491",
+  "dest": "양곤",
+  "dest_code": "RGN",
+  "origin": "인천",
+  "origin_code": "ICN",
+  "airline": "대한항공",
+  "flight": "KE491",
+  "days": "화",
+  "weekly": 1,
+  "dep": "17:15",
+  "arr": "",
+  "duration": "",
+  "aircraft": "B787-9",
+  "valid": "12/24~12/30 확인",
+  "dep_terminal": "ICN T2",
+  "arr_terminal": "",
+  "note": "12/22 HL7206(B787-9) 운항, 12/29 예정도 787-9"
+ }
+]
