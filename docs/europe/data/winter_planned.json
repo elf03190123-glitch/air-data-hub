@@ -1,7 +1,7 @@
 [
  {
   "id": "W-KEOZ-NUM",
-  "status": "예정",
+  "status": "통합",
   "kind": "편명 통합(아시아나→대한항공)",
   "airline": "대한항공(옛 아시아나편)",
   "kr_code": "ICN",
@@ -13,7 +13,7 @@
   "weekly": null,
   "out_time": "OZ501→KE903, OZ521→KE909, OZ511→KE915, OZ541→KE945, OZ561→KE931, OZ581→KE927, OZ545→KE969, OZ551→KE955",
   "in_time": "귀국편도 같은 방식",
-  "note": "밀라노·프라하·부다페스트·로마·프랑크푸르트·이스탄불은 대한항공 기존 편명으로 합쳐져 매일 운항.",
+  "note": "12/17 시행. 밀라노·프라하·로마·프랑크푸르트·이스탄불은 대한항공 기존 편명으로 합쳐져 매일 운항(12/23~12/29 공항 시간표 확인).",
   "src1_name": "AeroRoutes",
   "src1_date": "2026-11-09",
   "src1_title": "Korean Air – Asiana Airlines Flight Number Changes – 08NOV26",
@@ -30,7 +30,7 @@
  },
  {
   "id": "W-KEOZ-AC",
-  "status": "예정",
+  "status": "기재",
   "kind": "기재 변경",
   "airline": "대한항공(옛 아시아나편)",
   "kr_code": "ICN",
@@ -42,7 +42,7 @@
   "weekly": null,
   "out_time": "",
   "in_time": "",
-  "note": "런던·파리 B787-10, 프랑크푸르트 B777-300ER, 프라하 B787-9로 교체(A350·777-200ER 대체). 파리·프라하는 12/26부터라는 보도도 있음.",
+  "note": "12/17부터 런던·파리 B787-10, 프랑크푸르트 B777-300ER, 프라하 B787-9로 교체(A350·777-200ER 대체). 12/17~12/23 운항기록(Flightradar24)으로 확인.",
   "src1_name": "AeroRoutes",
   "src1_date": "2026-08-25",
   "src1_title": "Asiana Airlines Europe Aircraft Changes From Dec 2026",
@@ -59,7 +59,7 @@
  },
  {
   "id": "W-KE-AC",
-  "status": "예정",
+  "status": "기재",
   "kind": "기재 변경",
   "airline": "대한항공",
   "kr_code": "ICN",
@@ -71,7 +71,7 @@
   "weekly": null,
   "out_time": "",
   "in_time": "",
-  "note": "마드리드 B787-10→A350-900, 밀라노 12/18부터 A350-900, 이스탄불 12/18부터 B777-200ER.",
+  "note": "마드리드 B787-10→A350-900, 밀라노 A350-900, 이스탄불 B777-200ER(옛 아시아나 기체, 일부 날 B787-9). 12/17~12/23 운항기록(Flightradar24)으로 확인.",
   "src1_name": "AeroRoutes",
   "src1_date": "2026-09-02",
   "src1_title": "Korean Air – Asiana Airlines NW26 International Service Changes – 03SEP26",
@@ -85,6 +85,35 @@
   "src3_title": "",
   "src3_url": "",
   "fn": 3
+ },
+ {
+  "id": "W-TW-BCN",
+  "status": "기재",
+  "kind": "동계 기재 변경",
+  "airline": "트리니티항공",
+  "kr_code": "ICN",
+  "kr_airport": "인천",
+  "ph_code": "BCN",
+  "ph_airport": "바르셀로나",
+  "period": "2026-10-25 ~ 2027-03-27",
+  "days": "월·수·금·토",
+  "weekly": 4,
+  "out_time": "TW407 11:30 출발",
+  "in_time": "TW408 16:50 도착",
+  "note": "B777-300ER(368석) 투입. 신고 기준 주 3회, 11/15~11/27은 운항 없음(11/17~11/23 주간 스케줄에 없던 이유). 12/23~12/29 공항 시간표 주 4회, 일부 날 A330-200.",
+  "src1_name": "AeroRoutes",
+  "src1_date": "2026-10-26",
+  "src1_title": "Trinity Airways 777-300ER NW26 Operations – 25OCT26",
+  "src1_url": "https://www.aeroroutes.com/eng/261026-twnw2677w",
+  "src2_name": "",
+  "src2_date": "",
+  "src2_title": "",
+  "src2_url": "",
+  "src3_name": "",
+  "src3_date": "",
+  "src3_title": "",
+  "src3_url": "",
+  "fn": 4
  },
  {
   "id": "W-TW-FRA",
@@ -113,7 +142,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 4
+  "fn": 5
  },
  {
   "id": "W-TW-WINTER",
@@ -129,7 +158,7 @@
   "weekly": null,
   "out_time": "",
   "in_time": "",
-  "note": "중동발 고유가로 동계 일부 감편. 감편 횟수는 보도에 없음.",
+  "note": "중동발 고유가로 동계 일부 감편. 감편 횟수는 보도에 없음. 12/23~12/29 공항 시간표는 파리·로마 각 주 4회.",
   "src1_name": "뉴시스",
   "src1_date": "2026-08-04",
   "src1_title": "\"내년 비행편도 줄인다\"…중동發 고유가에 항공업계 '비상경영' 장기화",
@@ -142,7 +171,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 5
+  "fn": 6
  },
  {
   "id": "W-TW-A339",
@@ -171,7 +200,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 6
+  "fn": 7
  },
  {
   "id": "W-TW-ZAG",
@@ -200,7 +229,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 7
+  "fn": 8
  },
  {
   "id": "W-TW-BUD",
@@ -229,7 +258,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 8
+  "fn": 9
  },
  {
   "id": "W-KE-ZRH",
@@ -258,11 +287,11 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 9
+  "fn": 10
  },
  {
   "id": "W-VS-LHR",
-  "status": "예정",
+  "status": "계절 감편",
   "kind": "동계 감편(격일)",
   "airline": "버진애틀랜틱",
   "kr_code": "ICN",
@@ -272,9 +301,9 @@
   "period": "2026-12-08 ~ 2027-02-28",
   "days": "격일",
   "weekly": null,
-  "out_time": "VS209 13:20 출발",
-  "in_time": "VS208 11:30 도착",
-  "note": "B787-9. 주 3~4회 수준.",
+  "out_time": "VS209 13:30 출발",
+  "in_time": "VS208 11:40 도착",
+  "note": "B787-9. 12/23~12/29 주 3회(월·목·토).",
   "src1_name": "AeroRoutes",
   "src1_date": "2026-08-12",
   "src1_title": "Virgin Atlantic NW26 Seoul Service Reductions",
@@ -287,7 +316,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 10
+  "fn": 11
  },
  {
   "id": "W-LH-MUC",
@@ -316,7 +345,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 11
+  "fn": 12
  },
  {
   "id": "W-SK-CPH",
@@ -345,7 +374,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 12
+  "fn": 13
  },
  {
   "id": "W-RIGHTS-CEE",
@@ -374,7 +403,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 13
+  "fn": 14
  },
  {
   "id": "W-PUS-HEL",
@@ -403,7 +432,7 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 14
+  "fn": 15
  },
  {
   "id": "W-ESB",
@@ -432,6 +461,6 @@
   "src3_date": "",
   "src3_title": "",
   "src3_url": "",
-  "fn": 15
+  "fn": 16
  }
 ]

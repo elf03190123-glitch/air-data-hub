@@ -224,5 +224,7 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - 같은 날 EJ: **기본 보기는 영어, 알약 순서는 EN · 한 · 繁 · 简**(시장 통계 사이트도 같은 날 기본 영어로 바꿈). 알약을 누른 적 없으면 영어. 기본이 한국어이던 때 저장된 `ko`는 한 번 무시하고, 알약을 누르면 `mdLangV` '2'를 함께 저장해 그 뒤로는 고른 값을 따른다(두 사이트 같은 규칙·같은 키). 한국어일 때는 Google 스크립트를 불러오지 않는다. 고른 값은 localStorage `mdLang` — 시장 통계 사이트와 같은 키·같은 주소(github.io)라 두 사이트에 함께 적용된다. 번역 적용은 `googtrans` 쿠키.
   - 중국어 글꼴은 시장 통계와 같은 Google Fonts **Noto Sans TC(번체)·SC(간체)**: 중국어일 때만 `html.adh-zh-tw`/`adh-zh-cn`을 붙여 본문 전체(SVG 제외)에 `!important`. Google 띠·말풍선은 `tokens.css`에서 숨김.
   - 한계: 지도·차트(SVG) 안 글자는 번역되지 않는다. JS가 같은 자리 글자를 다시 쓰면 한국어로 돌아갈 수 있다(시장 통계와 같음). 단추 묶음은 `notranslate`.
+- 2026-12-23 유럽 허브를 통합 뒤 처음 다시 수집했다(다른 허브의 OZ→KE 재수집도 같은 순서). `collect_week.py` → 전 주와 편별 비교 → `make_flights.py`의 '기종 없음' 편을 Flightradar24 편 기록(`api.flightradar24.com/common/v1/flight/list.json?query=<편명>&fetchBy=flight`, 브라우저 User-Agent, 실제 운항 = 등록부호가 있는 행)으로 확인 → `aircraft.json`에서 OZ 편을 지우고 KE 편 기재·비고를 고침 → 아시아나 좌석표는 지우고, 옛 아시아나 기체를 쓰는 대한항공 편은 대한항공 좌석표로 옮긴다(예: `KE-772` 302석, AeroLOPA `oz-772-2`). 코드 사전의 OZ 줄도 지운다. 신규·추진 노선 표의 통합·기재 변경 행은 상태를 '통합'·'기재'로 바꾸고 확인한 날짜를 적는다.
+  - 트리니티 B777-300ER은 옛 캐세이 기체 두 버전: HL8707 368석(비즈니스 40·프리미엄 32·일반 296, `tw-77w-2`), HL8706 294석(일등석 6 포함, `tw-77w-1`). 유럽 바르셀로나는 HL8707.
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.
