@@ -1,0 +1,522 @@
+[
+ {
+  "code": "OGG",
+  "city_ko": "마우이(카훌루이)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": true,
+  "airport_en": "Kahului Airport",
+  "lat": 20.8986,
+  "lon": -156.43,
+  "flights": 17,
+  "times": [
+   "07:00",
+   "07:21",
+   "08:00",
+   "09:10",
+   "10:16",
+   "10:50",
+   "11:41",
+   "12:38",
+   "13:00",
+   "13:38",
+   "14:50",
+   "15:40",
+   "16:14",
+   "16:43",
+   "18:25",
+   "19:26",
+   "21:00"
+  ],
+  "aircraft": "B717-200/B737-800",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 10,
+  "other_airlines": [
+   "Southwest Airlines 7",
+   "Southern Airways Express 2",
+   "Flexjet 1"
+  ]
+ },
+ {
+  "code": "LIH",
+  "city_ko": "카우아이(리후에)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": true,
+  "airport_en": "Lihue Airport",
+  "lat": 21.976,
+  "lon": -159.338,
+  "flights": 16,
+  "times": [
+   "07:00",
+   "07:42",
+   "08:24",
+   "09:10",
+   "09:48",
+   "10:35",
+   "11:15",
+   "14:29",
+   "15:15",
+   "15:50",
+   "16:45",
+   "17:17",
+   "18:04",
+   "18:43",
+   "19:27",
+   "21:14"
+  ],
+  "aircraft": "B717-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 6,
+  "other_airlines": [
+   "Southwest Airlines 4",
+   "Transair 1",
+   "United Airlines 1"
+  ]
+ },
+ {
+  "code": "KOA",
+  "city_ko": "빅아일랜드(코나)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": true,
+  "airport_en": "Kona International Airport",
+  "lat": 19.7388,
+  "lon": -156.045,
+  "flights": 15,
+  "times": [
+   "06:00",
+   "07:00",
+   "07:30",
+   "08:00",
+   "09:12",
+   "10:00",
+   "11:28",
+   "11:55",
+   "12:50",
+   "13:16",
+   "14:52",
+   "16:30",
+   "17:41",
+   "18:45",
+   "21:00"
+  ],
+  "aircraft": "B717-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Southwest Airlines 4"
+  ]
+ },
+ {
+  "code": "ITO",
+  "city_ko": "빅아일랜드(힐로)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": true,
+  "airport_en": "Hilo International Airport",
+  "lat": 19.7203,
+  "lon": -155.048,
+  "flights": 11,
+  "times": [
+   "08:00",
+   "09:31",
+   "11:10",
+   "12:26",
+   "13:24",
+   "14:25",
+   "15:30",
+   "16:53",
+   "17:59",
+   "19:15",
+   "21:00"
+  ],
+  "aircraft": "B717-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Southwest Airlines 4"
+  ]
+ },
+ {
+  "code": "LAS",
+  "city_ko": "라스베이거스",
+  "state_ko": "네바다",
+  "state": "NV",
+  "in_home": false,
+  "airport_en": "Las Vegas Harry Reid International Airport",
+  "lat": 36.0801,
+  "lon": -115.152,
+  "flights": 4,
+  "times": [
+   "08:00",
+   "13:10",
+   "16:05",
+   "23:45"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Southwest Airlines 3"
+  ]
+ },
+ {
+  "code": "JFK",
+  "city_ko": "뉴욕(JFK)",
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "in_home": false,
+  "airport_en": "New York John F. Kennedy International Airport",
+  "lat": 40.6398,
+  "lon": -73.7789,
+  "flights": 1,
+  "times": [
+   "15:45"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Delta Air Lines 1"
+  ]
+ },
+ {
+  "code": "BOI",
+  "city_ko": "보이시",
+  "state_ko": "아이다호",
+  "state": "ID",
+  "in_home": false,
+  "airport_en": "Boise Airport",
+  "lat": 43.5644,
+  "lon": -116.222,
+  "flights": 1,
+  "times": [
+   "14:00"
+  ],
+  "aircraft": "B737-800",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ANC",
+  "city_ko": "앵커리지",
+  "state_ko": "알래스카",
+  "state": "AK",
+  "in_home": false,
+  "airport_en": "Anchorage Ted Stevens International Airport",
+  "lat": 61.1744,
+  "lon": -149.996,
+  "flights": 2,
+  "times": [
+   "16:47",
+   "21:09"
+  ],
+  "aircraft": "B737 MAX 9",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "PHX",
+  "city_ko": "피닉스",
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "in_home": false,
+  "airport_en": "Phoenix Sky Harbor International Airport",
+  "lat": 33.4343,
+  "lon": -112.011,
+  "flights": 1,
+  "times": [
+   "10:20"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "American Airlines 3",
+   "Southwest Airlines 1"
+  ]
+ },
+ {
+  "code": "PDX",
+  "city_ko": "포틀랜드",
+  "state_ko": "오리건",
+  "state": "OR",
+  "in_home": false,
+  "airport_en": "Portland International Airport",
+  "lat": 45.5887,
+  "lon": -122.597,
+  "flights": 3,
+  "times": [
+   "09:00",
+   "13:20",
+   "22:29"
+  ],
+  "aircraft": "B737 MAX 9/A330-200/A321neo",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "SEA",
+  "city_ko": "시애틀",
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "in_home": false,
+  "airport_en": "Seattle Tacoma International Airport",
+  "lat": 47.4482,
+  "lon": -122.3112,
+  "flights": 6,
+  "times": [
+   "08:30",
+   "12:39",
+   "13:45",
+   "15:20",
+   "22:25",
+   "23:59"
+  ],
+  "aircraft": "A330-200/B737 MAX 8/B787-9/B737 MAX 9",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Delta Air Lines 3"
+  ]
+ },
+ {
+  "code": "SLC",
+  "city_ko": "솔트레이크시티",
+  "state_ko": "유타",
+  "state": "UT",
+  "in_home": false,
+  "airport_en": "Salt Lake City International Airport",
+  "lat": 40.7884,
+  "lon": -111.977,
+  "flights": 1,
+  "times": [
+   "12:42"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Delta Air Lines 3"
+  ]
+ },
+ {
+  "code": "HND",
+  "city_ko": "도쿄(하네다)",
+  "state_ko": "일본",
+  "state": "JP",
+  "in_home": false,
+  "airport_en": "Tokyo Haneda International Airport",
+  "lat": 35.5523,
+  "lon": 139.7796,
+  "flights": 2,
+  "times": [
+   "12:55",
+   "15:10"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Japan Airlines 2",
+   "Delta Air Lines 1",
+   "All Nippon Airways 1"
+  ]
+ },
+ {
+  "code": "KIX",
+  "city_ko": "오사카(간사이)",
+  "state_ko": "일본",
+  "state": "JP",
+  "in_home": false,
+  "airport_en": "Osaka Kansai International Airport",
+  "lat": 34.4273,
+  "lon": 135.244,
+  "flights": 1,
+  "times": [
+   "13:45"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Japan Airlines 1"
+  ]
+ },
+ {
+  "code": "LAX",
+  "city_ko": "로스앤젤레스",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Los Angeles International Airport",
+  "lat": 33.9425,
+  "lon": -118.407,
+  "flights": 7,
+  "times": [
+   "08:05",
+   "12:04",
+   "14:12",
+   "15:35",
+   "17:24",
+   "21:37",
+   "23:53"
+  ],
+  "aircraft": "A330-200/A321neo",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 13,
+  "other_airlines": [
+   "United Airlines 5",
+   "American Airlines 4",
+   "Delta Air Lines 3",
+   "Southwest Airlines 1"
+  ]
+ },
+ {
+  "code": "SAN",
+  "city_ko": "샌디에이고",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Diego International Airport",
+  "lat": 32.7336,
+  "lon": -117.189,
+  "flights": 3,
+  "times": [
+   "09:00",
+   "12:45",
+   "23:07"
+  ],
+  "aircraft": "B737-800/A330-200/A321neo",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Southwest Airlines 2"
+  ]
+ },
+ {
+  "code": "SFO",
+  "city_ko": "샌프란시스코",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Francisco International Airport",
+  "lat": 37.619,
+  "lon": -122.374,
+  "flights": 2,
+  "times": [
+   "12:15",
+   "23:37"
+  ],
+  "aircraft": "A321neo/A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "United Airlines 7"
+  ]
+ },
+ {
+  "code": "LGB",
+  "city_ko": "롱비치",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Long Beach Airport",
+  "lat": 33.8177,
+  "lon": -118.151,
+  "flights": 1,
+  "times": [
+   "13:29"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Southwest Airlines 1"
+  ]
+ },
+ {
+  "code": "SJC",
+  "city_ko": "새너제이",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Jose International Airport",
+  "lat": 37.3627,
+  "lon": -121.929,
+  "flights": 1,
+  "times": [
+   "13:43"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Southwest Airlines 2"
+  ]
+ },
+ {
+  "code": "SMF",
+  "city_ko": "새크라멘토",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Sacramento International Airport",
+  "lat": 38.6954,
+  "lon": -121.59,
+  "flights": 1,
+  "times": [
+   "14:30"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Southwest Airlines 2"
+  ]
+ },
+ {
+  "code": "OAK",
+  "city_ko": "오클랜드",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Oakland International Airport",
+  "lat": 37.7213,
+  "lon": -122.22,
+  "flights": 1,
+  "times": [
+   "13:00"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Southwest Airlines 1"
+  ]
+ },
+ {
+  "code": "SYD",
+  "city_ko": "시드니",
+  "state_ko": "호주",
+  "state": "AU",
+  "in_home": false,
+  "airport_en": "Sydney Kingsford Smith Airport",
+  "lat": -33.9461,
+  "lon": 151.1772,
+  "flights": 1,
+  "times": [
+   "11:55"
+  ],
+  "aircraft": "A330-200",
+  "operator": "Alaska Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Qantas 1"
+  ]
+ }
+]

@@ -1,0 +1,307 @@
+{
+ "OGG": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "마우이(카훌루이)"
+ },
+ "KOA": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "빅아일랜드(코나)"
+ },
+ "LIH": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "카우아이(리후에)"
+ },
+ "ITO": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "빅아일랜드(힐로)"
+ },
+ "MKK": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "몰로카이"
+ },
+ "LNY": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "라나이"
+ },
+ "LUP": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "칼라우파파(몰로카이)"
+ },
+ "JHM": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "마우이(카팔루아)"
+ },
+ "MUE": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "빅아일랜드(와이메아)"
+ },
+ "SLC": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "솔트레이크시티"
+ },
+ "PHX": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "피닉스"
+ },
+ "ANC": {
+  "state_ko": "알래스카",
+  "state": "AK",
+  "city_ko": "앵커리지"
+ },
+ "LAX": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "로스앤젤레스"
+ },
+ "SFO": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌프란시스코"
+ },
+ "SAN": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌디에이고"
+ },
+ "SJC": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "새너제이"
+ },
+ "OAK": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "오클랜드"
+ },
+ "SMF": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "새크라멘토"
+ },
+ "LGB": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "롱비치"
+ },
+ "ONT": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "온타리오"
+ },
+ "BUR": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "버뱅크"
+ },
+ "SNA": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "오렌지카운티"
+ },
+ "LAS": {
+  "state_ko": "네바다",
+  "state": "NV",
+  "city_ko": "라스베이거스"
+ },
+ "SEA": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "시애틀"
+ },
+ "PDX": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "포틀랜드"
+ },
+ "BOI": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "보이시"
+ },
+ "JFK": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "뉴욕(JFK)"
+ },
+ "BOS": {
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "city_ko": "보스턴"
+ },
+ "AUS": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "오스틴"
+ },
+ "DFW": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "댈러스"
+ },
+ "IAH": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "휴스턴"
+ },
+ "ORD": {
+  "state_ko": "일리노이",
+  "state": "IL",
+  "city_ko": "시카고"
+ },
+ "DEN": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "덴버"
+ },
+ "ATL": {
+  "state_ko": "조지아",
+  "state": "GA",
+  "city_ko": "애틀랜타"
+ },
+ "MSP": {
+  "state_ko": "미네소타",
+  "state": "MN",
+  "city_ko": "미니애폴리스"
+ },
+ "DTW": {
+  "state_ko": "미시간",
+  "state": "MI",
+  "city_ko": "디트로이트"
+ },
+ "EWR": {
+  "state_ko": "뉴저지",
+  "state": "NJ",
+  "city_ko": "뉴어크"
+ },
+ "IAD": {
+  "state_ko": "버지니아",
+  "state": "VA",
+  "city_ko": "워싱턴 DC(덜레스)"
+ },
+ "PSP": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "팜스프링스"
+ },
+ "FAT": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "프레즈노"
+ },
+ "GEG": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "스포캔"
+ },
+ "PAE": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "에버렛"
+ },
+ "RNO": {
+  "state_ko": "네바다",
+  "state": "NV",
+  "city_ko": "리노"
+ },
+ "STS": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌타로자"
+ },
+ "SBA": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌타바버라"
+ },
+ "HND": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "도쿄(하네다)"
+ },
+ "NRT": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "도쿄(나리타)"
+ },
+ "KIX": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "오사카(간사이)"
+ },
+ "NGO": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "나고야"
+ },
+ "FUK": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "후쿠오카"
+ },
+ "CTS": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "삿포로"
+ },
+ "SYD": {
+  "state_ko": "호주",
+  "state": "AU",
+  "city_ko": "시드니"
+ },
+ "MEL": {
+  "state_ko": "호주",
+  "state": "AU",
+  "city_ko": "멜버른"
+ },
+ "BNE": {
+  "state_ko": "호주",
+  "state": "AU",
+  "city_ko": "브리즈번"
+ },
+ "AKL": {
+  "state_ko": "뉴질랜드",
+  "state": "NZ",
+  "city_ko": "오클랜드(뉴질랜드)"
+ },
+ "PPT": {
+  "state_ko": "프랑스령 폴리네시아",
+  "state": "PF",
+  "city_ko": "타히티(파페에테)"
+ },
+ "PPG": {
+  "state_ko": "미국령 사모아",
+  "state": "AS",
+  "city_ko": "파고파고"
+ },
+ "ICN": {
+  "state_ko": "한국",
+  "state": "KR",
+  "city_ko": "인천"
+ },
+ "GUM": {
+  "state_ko": "괌",
+  "state": "GU",
+  "city_ko": "괌"
+ },
+ "YVR": {
+  "state_ko": "캐나다",
+  "state": "CA",
+  "city_ko": "밴쿠버"
+ },
+ "MAJ": {
+  "state_ko": "마셜 제도",
+  "state": "MH",
+  "city_ko": "마주로"
+ }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>호놀룰루 HNL 허브공항 모니터링 — 항공 데이터 허브</title>
+<meta name="description" content="대니얼 K. 이노우에 국제공항(호놀룰루) 하와이안항공 하와이안·알래스카항공 노선 연계 도시">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../assets/tokens.css?v=bd06e15a">
+<script>try{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}catch(e){}</script>
+<script src="../../assets/fontsize.js?v=6299d925" defer></script>
+<script src="../../assets/lang.js?v=baa79b06"></script>
+
+<link rel="stylesheet" href="../../assets/airport.css?v=248aee84">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+</head>
+<body>
+<div id="dash-root">
+<main class="hub-index ap-page">
+  <div class="ab-topbar"><p class="ab-crumb"><a href="../../">‹ 항공 데이터 허브</a></p><div class="ab-tools notranslate" translate="no"><div class="lang-pill" role="group" aria-label="언어 Language"><button type="button" data-lang="en" aria-pressed="true" lang="en" title="English" aria-label="English">EN</button><button type="button" data-lang="ko" aria-pressed="false" lang="ko" title="한국어" aria-label="한국어">한</button><button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-TW" title="繁體中文" aria-label="繁體中文">繁</button><button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-CN" title="简体中文" aria-label="简体中文">简</button></div><div class="fs-pill" role="group" aria-label="글자 크기"><button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button><button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button><button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>
+  <h1 class="ab-title">호놀룰루 HNL 허브공항 모니터링</h1>
+  <p class="ab-lead">하와이 여행의 관문입니다. 인천 직항(대한항공 2편·에어프레미아)이 도착하는 호놀룰루에서 이어지는 하와이안항공 노선을 이웃 섬(하와이주 안)과 미국 본토·해외(하와이주 밖)로 나눠 정리합니다. 2026년부터 하와이안항공은 알래스카항공과 같은 편명(AS)을 씁니다.</p>
+  <p class="ab-by notranslate" translate="no">Prepared by EJ</p>
+  <div class="ap-kpis">
+    <div class="ap-kpi"><span>노선 도시</span><b>22<small>곳</small></b><i>12/27(일) 하루 운항 기준</i></div>
+    <div class="ap-kpi"><span>하와이주 안 · 밖</span><b>4 · 18</b><i>하와이주 밖은 11개 주·나라</i></div>
+    <div class="ap-kpi"><span>하루 출발</span><b>98<small>편</small></b><i>하와이안·알래스카항공 이름으로 운항하는 편</i></div>
+    <div class="ap-kpi"><span>인천 직항</span><b>주 18<small>회 · 3편</small></b><i>대한항공 · 에어프레미아<br>HNL 도착 09:40 · 11:10 · 11:50(현지)</i></div>
+  </div>
+  <section class="rk-box">
+    <h2>하와이안·알래스카항공 연계노선 지도</h2>
+    <p class="rk-sub">HNL에서 출발하는 하와이안·알래스카항공 노선입니다. 선이 굵을수록 하루 편수가 많습니다. 점이나 선에 마우스를 올리면 편수·출발 시각·기종이 나옵니다. 아래 표의 보기 단추를 누르면 지도도 그 범위로 맞춰집니다.</p>
+    <div id="ap-map" class="ap-map"></div>
+    <div class="ap-legend"><span><i class="ap-sw-hub"></i>호놀룰루 HNL</span><span><i class="ap-sw-home"></i>하와이주 안(이웃 섬)</span><span><i class="ap-sw-out"></i>하와이주 밖</span></div>
+  </section>
+  <section class="rk-box">
+    <h2>인천 직항 3편 · 주 18회</h2>
+    <p class="rk-sub">인천 쪽 시각·요일은 인천국제공항공사 시간표, HNL 쪽 시각은 운항 편명 기록의 예정 시각(현지)입니다. 귀국편 요일은 가는 편과 다를 수 있습니다.</p>
+    <div class="rk-wrap"><table class="ap-table">
+      <thead><tr><th>편명(가는 편 · 오는 편)</th><th>요일(가는 편)</th><th class="ap-n ap-hide-sm">주</th><th>가는 편 · HNL 도착</th><th>오는 편 · HNL 출발</th></tr></thead>
+      <tbody>
+      <tr><td class="ap-city">KE053 · KE054<small>대한항공</small></td><td>매일</td><td class="ap-n ap-hide-sm">7</td><td class="ap-tt">인천 20:50 → <b>09:40</b></td><td class="ap-tt">11:40 → 인천 17:35<span class="ap-muted">(다음 날)</span></td></tr>
+      <tr><td class="ap-city">KE051 · KE052<small>대한항공</small></td><td>매일</td><td class="ap-n ap-hide-sm">7</td><td class="ap-tt">인천 22:20 → <b>11:10</b></td><td class="ap-tt">14:25 → 인천 20:20<span class="ap-muted">(다음 날)</span></td></tr>
+      <tr><td class="ap-city">YP151 · YP152<small>에어프레미아</small></td><td>월·수·금·일</td><td class="ap-n ap-hide-sm">4</td><td class="ap-tt">인천 22:50 → <b>11:50</b></td><td class="ap-tt">14:20 → 인천 20:10<span class="ap-muted">(다음 날)</span></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="rk-box">
+    <h2>하와이안·알래스카항공 노선 22개 도시</h2>
+    <p class="rk-sub">알래스카항공 그룹이 같은 편명(AS)으로 하와이안항공·알래스카항공 이름을 달고 운항하는 노선입니다. 출발 시각은 HNL 현지 시각, 편수는 12/27(일) 하루 기준입니다. <b>굵은 시각</b>은 인천편 당일 연결 후보입니다.</p>
+    <div class="ap-filter" role="group" aria-label="보기"><button type="button" data-f="all" aria-pressed="true">전체 22</button><button type="button" data-f="home" aria-pressed="false">하와이주 안(이웃 섬) 4</button><button type="button" data-f="out" aria-pressed="false">하와이주 밖 18</button></div>
+    <p class="ap-states">하와이주 밖 11개 주·나라: 캘리포니아 7 · 일본 2 · 네바다 1 · 뉴욕 1 · 아이다호 1 · 알래스카 1 · 애리조나 1 · 오리건 1 · 워싱턴 1 · 유타 1 · 호주 1</p>
+    <div class="rk-wrap"><table id="ap-table" class="ap-table" data-f="all">
+      <thead><tr><th>도시</th><th>지역</th><th>공항</th><th class="ap-n">하루</th><th>출발 시각(현지)</th><th class="ap-hide-sm">기종</th><th class="ap-n ap-hide-sm">다른 항공사 편</th></tr></thead>
+      <tbody>
+      <tr class="grp home"><td colspan="7">하와이주 안(이웃 섬) · 4곳<small>하루 59편</small></td></tr>
+      <tr class="home"><td class="ap-city">마우이(카훌루이)<small>Kahului Airport</small></td><td class="ap-st">하와이</td><td>OGG</td><td class="ap-n">17</td><td class="ap-times">07:00 07:21 08:00 09:10 10:16 10:50 <b>11:41</b> <b>12:38</b> <b>13:00</b> <b>13:38</b> <b>14:50</b> <b>15:40</b> <b>16:14</b> <b>16:43</b> <b>18:25</b> <b>19:26</b> <b>21:00</b></td><td class="ap-ac ap-hide-sm">B717-200/B737-800</td><td class="ap-n ap-hide-sm">10편</td></tr>
+      <tr class="home"><td class="ap-city">카우아이(리후에)<small>Lihue Airport</small></td><td class="ap-st">하와이</td><td>LIH</td><td class="ap-n">16</td><td class="ap-times">07:00 07:42 08:24 09:10 09:48 10:35 <b>11:15</b> <b>14:29</b> <b>15:15</b> <b>15:50</b> <b>16:45</b> <b>17:17</b> <b>18:04</b> <b>18:43</b> <b>19:27</b> <b>21:14</b></td><td class="ap-ac ap-hide-sm">B717-200</td><td class="ap-n ap-hide-sm">6편</td></tr>
+      <tr class="home"><td class="ap-city">빅아일랜드(코나)<small>Kona International Airport</small></td><td class="ap-st">하와이</td><td>KOA</td><td class="ap-n">15</td><td class="ap-times">06:00 07:00 07:30 08:00 09:12 10:00 <b>11:28</b> <b>11:55</b> <b>12:50</b> <b>13:16</b> <b>14:52</b> <b>16:30</b> <b>17:41</b> <b>18:45</b> <b>21:00</b></td><td class="ap-ac ap-hide-sm">B717-200</td><td class="ap-n ap-hide-sm">4편</td></tr>
+      <tr class="home"><td class="ap-city">빅아일랜드(힐로)<small>Hilo International Airport</small></td><td class="ap-st">하와이</td><td>ITO</td><td class="ap-n">11</td><td class="ap-times">08:00 09:31 <b>11:10</b> <b>12:26</b> <b>13:24</b> <b>14:25</b> <b>15:30</b> <b>16:53</b> <b>17:59</b> <b>19:15</b> <b>21:00</b></td><td class="ap-ac ap-hide-sm">B717-200</td><td class="ap-n ap-hide-sm">4편</td></tr>
+      <tr class="grp out"><td colspan="7">하와이주 밖 · 18곳<small>하루 39편</small></td></tr>
+      <tr class="out"><td class="ap-city">라스베이거스<small>Las Vegas Harry Reid International Airport</small></td><td class="ap-st">네바다</td><td>LAS</td><td class="ap-n">4</td><td class="ap-times">08:00 <b>13:10</b> <b>16:05</b> <b>23:45</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">3편</td></tr>
+      <tr class="out"><td class="ap-city">뉴욕(JFK)<small>New York John F. Kennedy International Airport</small></td><td class="ap-st">뉴욕</td><td>JFK</td><td class="ap-n">1</td><td class="ap-times"><b>15:45</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="out"><td class="ap-city">보이시<small>Boise Airport</small></td><td class="ap-st">아이다호</td><td>BOI</td><td class="ap-n">1</td><td class="ap-times"><b>14:00</b></td><td class="ap-ac ap-hide-sm">B737-800</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="out"><td class="ap-city">앵커리지<small>Anchorage Ted Stevens International Airport</small></td><td class="ap-st">알래스카</td><td>ANC</td><td class="ap-n">2</td><td class="ap-times"><b>16:47</b> <b>21:09</b></td><td class="ap-ac ap-hide-sm">B737 MAX 9</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="out"><td class="ap-city">피닉스<small>Phoenix Sky Harbor International Airport</small></td><td class="ap-st">애리조나</td><td>PHX</td><td class="ap-n">1</td><td class="ap-times">10:20</td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">4편</td></tr>
+      <tr class="out"><td class="ap-city">포틀랜드<small>Portland International Airport</small></td><td class="ap-st">오리건</td><td>PDX</td><td class="ap-n">3</td><td class="ap-times">09:00 <b>13:20</b> <b>22:29</b></td><td class="ap-ac ap-hide-sm">B737 MAX 9/A330-200/A321neo</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="out"><td class="ap-city">시애틀<small>Seattle Tacoma International Airport</small></td><td class="ap-st">워싱턴</td><td>SEA</td><td class="ap-n">6</td><td class="ap-times">08:30 <b>12:39</b> <b>13:45</b> <b>15:20</b> <b>22:25</b> <b>23:59</b></td><td class="ap-ac ap-hide-sm">A330-200/B737 MAX 8/B787-9/B737 MAX 9</td><td class="ap-n ap-hide-sm">3편</td></tr>
+      <tr class="out"><td class="ap-city">솔트레이크시티<small>Salt Lake City International Airport</small></td><td class="ap-st">유타</td><td>SLC</td><td class="ap-n">1</td><td class="ap-times"><b>12:42</b></td><td class="ap-ac ap-hide-sm">B737 MAX 8</td><td class="ap-n ap-hide-sm">3편</td></tr>
+      <tr class="out"><td class="ap-city">도쿄(하네다)<small>Tokyo Haneda International Airport</small></td><td class="ap-st">일본</td><td>HND</td><td class="ap-n">2</td><td class="ap-times"><b>12:55</b> <b>15:10</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">4편</td></tr>
+      <tr class="out"><td class="ap-city">오사카(간사이)<small>Osaka Kansai International Airport</small></td><td class="ap-st">일본</td><td>KIX</td><td class="ap-n">1</td><td class="ap-times"><b>13:45</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="out"><td class="ap-city">로스앤젤레스<small>Los Angeles International Airport</small></td><td class="ap-st">캘리포니아</td><td>LAX</td><td class="ap-n">7</td><td class="ap-times">08:05 <b>12:04</b> <b>14:12</b> <b>15:35</b> <b>17:24</b> <b>21:37</b> <b>23:53</b></td><td class="ap-ac ap-hide-sm">A330-200/A321neo</td><td class="ap-n ap-hide-sm">13편</td></tr>
+      <tr class="out"><td class="ap-city">샌디에이고<small>San Diego International Airport</small></td><td class="ap-st">캘리포니아</td><td>SAN</td><td class="ap-n">3</td><td class="ap-times">09:00 <b>12:45</b> <b>23:07</b></td><td class="ap-ac ap-hide-sm">B737-800/A330-200/A321neo</td><td class="ap-n ap-hide-sm">2편</td></tr>
+      <tr class="out"><td class="ap-city">샌프란시스코<small>San Francisco International Airport</small></td><td class="ap-st">캘리포니아</td><td>SFO</td><td class="ap-n">2</td><td class="ap-times"><b>12:15</b> <b>23:37</b></td><td class="ap-ac ap-hide-sm">A321neo/A330-200</td><td class="ap-n ap-hide-sm">7편</td></tr>
+      <tr class="out"><td class="ap-city">롱비치<small>Long Beach Airport</small></td><td class="ap-st">캘리포니아</td><td>LGB</td><td class="ap-n">1</td><td class="ap-times"><b>13:29</b></td><td class="ap-ac ap-hide-sm">A321neo</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="out"><td class="ap-city">새너제이<small>San Jose International Airport</small></td><td class="ap-st">캘리포니아</td><td>SJC</td><td class="ap-n">1</td><td class="ap-times"><b>13:43</b></td><td class="ap-ac ap-hide-sm">A321neo</td><td class="ap-n ap-hide-sm">2편</td></tr>
+      <tr class="out"><td class="ap-city">새크라멘토<small>Sacramento International Airport</small></td><td class="ap-st">캘리포니아</td><td>SMF</td><td class="ap-n">1</td><td class="ap-times"><b>14:30</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">2편</td></tr>
+      <tr class="out"><td class="ap-city">오클랜드<small>Oakland International Airport</small></td><td class="ap-st">캘리포니아</td><td>OAK</td><td class="ap-n">1</td><td class="ap-times"><b>13:00</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="out"><td class="ap-city">시드니<small>Sydney Kingsford Smith Airport</small></td><td class="ap-st">호주</td><td>SYD</td><td class="ap-n">1</td><td class="ap-times"><b>11:55</b></td><td class="ap-ac ap-hide-sm">A330-200</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      </tbody>
+    </table></div>
+    <p class="rk-note">첫 인천편(KE053) 도착 1시간 30분 뒤(11:10)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 국제선→국내선 최소 연결 시간(입국 심사·짐 다시 부치기)은 항공사·날짜마다 달라 참고용이며, 늦게 도착하는 편(KE051 11:10, YP151 11:50)은 그만큼 늦춰 보셔야 합니다. 같은 날 HNL에서 다른 여객 항공사만 가는 도시는 21곳입니다(하와이 안 공항은 아래 표).</p>
+  </section>
+  <section class="rk-box">
+    <h2>목록 밖 하와이 공항 · 신규·계절 노선</h2>
+    <p class="rk-sub">12/27(일) 하루 하와이안·알래스카항공 운항에 없어 위 22곳에 들지 않은 곳입니다.</p>
+    <div class="rk-wrap"><table class="ap-table">
+      <thead><tr><th>도시</th><th>지역</th><th>상태</th><th>내용</th><th class="ap-hide-sm">출처</th></tr></thead>
+      <tbody>
+      <tr><td class="ap-city">몰로카이<small>MKK</small></td><td class="ap-st">하와이</td><td><span class="ap-badge ">다른 항공사만</span></td><td>하루 30편 · 모쿨렐레항공 14편, 서던에어웨이즈 익스프레스 12편, 라나이에어 4편</td><td class="ap-hide-sm">운항 편명 기록 12/27(일)</td></tr>
+      <tr><td class="ap-city">라나이<small>LNY</small></td><td class="ap-st">하와이</td><td><span class="ap-badge ">다른 항공사만</span></td><td>하루 14편 · 라나이에어 8편, 모쿨렐레항공 5편, 서던에어웨이즈 익스프레스 1편</td><td class="ap-hide-sm">운항 편명 기록 12/27(일)</td></tr>
+      <tr><td class="ap-city">칼라우파파(몰로카이)<small>LUP</small></td><td class="ap-st">하와이</td><td><span class="ap-badge ">다른 항공사만</span></td><td>하루 1편 · 모쿨렐레항공 1편</td><td class="ap-hide-sm">운항 편명 기록 12/27(일)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="rk-box">
+    <h2>기준 · 출처</h2>
+    <p class="rk-sub">편명이 AS로 시작하고 하와이안항공·알래스카항공 이름으로 운항하는 여객 노선만 셉니다(화물기·전세기 제외). &#x27;다른 항공사 편&#x27;은 같은 날 같은 도시로 가는 다른 여객 항공사(사우스웨스트·유나이티드 등) 편수입니다. 인천 쪽 시각은 인천국제공항공사 시간표, HNL 쪽 시각은 편명 기록의 예정 시각입니다. 2026-12-27 조회.</p>
+    <ul class="ab-dl"><li><span>Flightradar24 HNL 출발 시간표 <span class="ab-dl-m">· 편명·운항 항공사·기종·예정 출발 시각(하루치)</span></span><span><a href="https://www.flightradar24.com/data/airports/hnl/departures">열기</a></span></li><li><span>Flightradar24 편명 기록 <span class="ab-dl-m">· 인천 직항의 호놀룰루 도착·출발 예정 시각</span></span><span></span></li><li><span>인천국제공항공사 여객 출·도착 시간표 <span class="ab-dl-m">· 인천 출발·도착 시각과 운항 요일(미주 허브)</span></span><span></span></li></ul>
+  </section>
+</main>
+<footer class="site-foot">
+  <span>하와이안·알래스카항공 운항 기준 2026-12-27</span>
+</footer>
+</div>
+<script>window.AP={"hub": {"code": "HNL", "name": "대니얼 K. 이노우에 국제공항(호놀룰루)", "short": "호놀룰루", "xy": [-157.9224, 21.3187]}, "label": "하와이안·알래스카항공", "land_url": "../../assets/land-110m.json?v=094c4b32", "land_hi": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/land-50m.json", "proj": "world", "extra_label": "다른 항공사 편", "extra_none": "하와이안·알래스카항공만 운항", "rows": [{"code": "OGG", "city_ko": "마우이(카훌루이)", "state_ko": "하와이", "in_home": true, "lat": 20.8986, "lon": -156.43, "flights": 17, "times": ["07:00", "07:21", "08:00", "09:10", "10:16", "10:50", "11:41", "12:38", "13:00", "13:38", "14:50", "15:40", "16:14", "16:43", "18:25", "19:26", "21:00"], "aircraft": "B717-200/B737-800", "mainline_flights": 10}, {"code": "LIH", "city_ko": "카우아이(리후에)", "state_ko": "하와이", "in_home": true, "lat": 21.976, "lon": -159.338, "flights": 16, "times": ["07:00", "07:42", "08:24", "09:10", "09:48", "10:35", "11:15", "14:29", "15:15", "15:50", "16:45", "17:17", "18:04", "18:43", "19:27", "21:14"], "aircraft": "B717-200", "mainline_flights": 6}, {"code": "KOA", "city_ko": "빅아일랜드(코나)", "state_ko": "하와이", "in_home": true, "lat": 19.7388, "lon": -156.045, "flights": 15, "times": ["06:00", "07:00", "07:30", "08:00", "09:12", "10:00", "11:28", "11:55", "12:50", "13:16", "14:52", "16:30", "17:41", "18:45", "21:00"], "aircraft": "B717-200", "mainline_flights": 4}, {"code": "ITO", "city_ko": "빅아일랜드(힐로)", "state_ko": "하와이", "in_home": true, "lat": 19.7203, "lon": -155.048, "flights": 11, "times": ["08:00", "09:31", "11:10", "12:26", "13:24", "14:25", "15:30", "16:53", "17:59", "19:15", "21:00"], "aircraft": "B717-200", "mainline_flights": 4}, {"code": "LAS", "city_ko": "라스베이거스", "state_ko": "네바다", "in_home": false, "lat": 36.0801, "lon": -115.152, "flights": 4, "times": ["08:00", "13:10", "16:05", "23:45"], "aircraft": "A330-200", "mainline_flights": 3}, {"code": "JFK", "city_ko": "뉴욕(JFK)", "state_ko": "뉴욕", "in_home": false, "lat": 40.6398, "lon": -73.7789, "flights": 1, "times": ["15:45"], "aircraft": "A330-200", "mainline_flights": 1}, {"code": "BOI", "city_ko": "보이시", "state_ko": "아이다호", "in_home": false, "lat": 43.5644, "lon": -116.222, "flights": 1, "times": ["14:00"], "aircraft": "B737-800", "mainline_flights": 0}, {"code": "ANC", "city_ko": "앵커리지", "state_ko": "알래스카", "in_home": false, "lat": 61.1744, "lon": -149.996, "flights": 2, "times": ["16:47", "21:09"], "aircraft": "B737 MAX 9", "mainline_flights": 0}, {"code": "PHX", "city_ko": "피닉스", "state_ko": "애리조나", "in_home": false, "lat": 33.4343, "lon": -112.011, "flights": 1, "times": ["10:20"], "aircraft": "A330-200", "mainline_flights": 4}, {"code": "PDX", "city_ko": "포틀랜드", "state_ko": "오리건", "in_home": false, "lat": 45.5887, "lon": -122.597, "flights": 3, "times": ["09:00", "13:20", "22:29"], "aircraft": "B737 MAX 9/A330-200/A321neo", "mainline_flights": 0}, {"code": "SEA", "city_ko": "시애틀", "state_ko": "워싱턴", "in_home": false, "lat": 47.4482, "lon": -122.3112, "flights": 6, "times": ["08:30", "12:39", "13:45", "15:20", "22:25", "23:59"], "aircraft": "A330-200/B737 MAX 8/B787-9/B737 MAX 9", "mainline_flights": 3}, {"code": "SLC", "city_ko": "솔트레이크시티", "state_ko": "유타", "in_home": false, "lat": 40.7884, "lon": -111.977, "flights": 1, "times": ["12:42"], "aircraft": "B737 MAX 8", "mainline_flights": 3}, {"code": "HND", "city_ko": "도쿄(하네다)", "state_ko": "일본", "in_home": false, "lat": 35.5523, "lon": 139.7796, "flights": 2, "times": ["12:55", "15:10"], "aircraft": "A330-200", "mainline_flights": 4}, {"code": "KIX", "city_ko": "오사카(간사이)", "state_ko": "일본", "in_home": false, "lat": 34.4273, "lon": 135.244, "flights": 1, "times": ["13:45"], "aircraft": "A330-200", "mainline_flights": 1}, {"code": "LAX", "city_ko": "로스앤젤레스", "state_ko": "캘리포니아", "in_home": false, "lat": 33.9425, "lon": -118.407, "flights": 7, "times": ["08:05", "12:04", "14:12", "15:35", "17:24", "21:37", "23:53"], "aircraft": "A330-200/A321neo", "mainline_flights": 13}, {"code": "SAN", "city_ko": "샌디에이고", "state_ko": "캘리포니아", "in_home": false, "lat": 32.7336, "lon": -117.189, "flights": 3, "times": ["09:00", "12:45", "23:07"], "aircraft": "B737-800/A330-200/A321neo", "mainline_flights": 2}, {"code": "SFO", "city_ko": "샌프란시스코", "state_ko": "캘리포니아", "in_home": false, "lat": 37.619, "lon": -122.374, "flights": 2, "times": ["12:15", "23:37"], "aircraft": "A321neo/A330-200", "mainline_flights": 7}, {"code": "LGB", "city_ko": "롱비치", "state_ko": "캘리포니아", "in_home": false, "lat": 33.8177, "lon": -118.151, "flights": 1, "times": ["13:29"], "aircraft": "A321neo", "mainline_flights": 1}, {"code": "SJC", "city_ko": "새너제이", "state_ko": "캘리포니아", "in_home": false, "lat": 37.3627, "lon": -121.929, "flights": 1, "times": ["13:43"], "aircraft": "A321neo", "mainline_flights": 2}, {"code": "SMF", "city_ko": "새크라멘토", "state_ko": "캘리포니아", "in_home": false, "lat": 38.6954, "lon": -121.59, "flights": 1, "times": ["14:30"], "aircraft": "A330-200", "mainline_flights": 2}, {"code": "OAK", "city_ko": "오클랜드", "state_ko": "캘리포니아", "in_home": false, "lat": 37.7213, "lon": -122.22, "flights": 1, "times": ["13:00"], "aircraft": "A330-200", "mainline_flights": 1}, {"code": "SYD", "city_ko": "시드니", "state_ko": "호주", "in_home": false, "lat": -33.9461, "lon": 151.1772, "flights": 1, "times": ["11:55"], "aircraft": "A330-200", "mainline_flights": 1}]};</script>
+<script src="../../assets/airport.js?v=13e3db89"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-27",
+ "weekday": "일",
+ "collected_at": "2026-12-27 20:28",
+ "connection_cities": 22,
+ "home_cities": 4,
+ "connection_flights": 98,
+ "domestic_cities_all": 43,
+ "mainline_only_cities": 21,
+ "both_cities": 19,
+ "skipped_count": 0,
+ "source": "Flightradar24 공항 출발 시간표",
+ "home_others": [
+  {
+   "code": "MKK",
+   "city_ko": "몰로카이",
+   "state_ko": "하와이",
+   "flights": 30,
+   "airlines": [
+    "Mokulele Airlines 14",
+    "Southern Airways Express 12",
+    "Lānaʻi Air 4"
+   ]
+  },
+  {
+   "code": "LNY",
+   "city_ko": "라나이",
+   "state_ko": "하와이",
+   "flights": 14,
+   "airlines": [
+    "Lānaʻi Air 8",
+    "Mokulele Airlines 5",
+    "Southern Airways Express 1"
+   ]
+  },
+  {
+   "code": "LUP",
+   "city_ko": "칼라우파파(몰로카이)",
+   "state_ko": "하와이",
+   "flights": 1,
+   "airlines": [
+    "Mokulele Airlines 1"
+   ]
+  }
+ ]
+}

@@ -41,8 +41,10 @@
 .ap-city { font-weight: 600; }
 .ap-city small { display: block; font-weight: 400; font-size: 0.68rem; color: var(--color-fg-muted); }
 .ap-n { text-align: right; white-space: nowrap; }
-.ap-times { white-space: nowrap; color: var(--color-fg-muted); }
+.ap-times { white-space: normal; min-width: 11rem; color: var(--color-fg-muted); }  /* 이웃 섬처럼 하루 편이 많으면 줄을 바꿈 (2026-12-28) */
 .ap-times b { color: var(--color-fg); font-weight: 600; }
+.ap-tt { color: var(--color-fg-muted); }
+.ap-tt b { color: var(--color-fg); font-weight: 600; }
 .ap-ac, .ap-st { white-space: nowrap; }
 .ap-muted { color: var(--color-fg-muted); }
 .ap-badge { display: inline-block; font-size: 0.68rem; line-height: 1.4; padding: 0.05rem 0.45rem; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }

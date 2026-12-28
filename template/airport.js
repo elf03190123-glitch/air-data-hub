@@ -32,7 +32,10 @@
   function draw() {
     if (!box || typeof d3 === 'undefined' || typeof topojson === 'undefined') return;
     if (!land) {
-      if (!landP) landP = fetch(AP.land_url).then((r) => r.json()).then((t) => { land = topojson.feature(t, t.objects.land); draw(); }).catch(() => { landP = null; });
+      // 섬이 작은 공항은 50m 해안선(CDN), 못 받으면 저장소의 110m
+      const get = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      if (!landP) landP = (AP.land_hi ? get(AP.land_hi).catch(() => get(AP.land_url)) : get(AP.land_url))
+        .then((t) => { land = topojson.feature(t, t.objects.land); draw(); }).catch(() => { landP = null; });
       return;
     }
     const W = box.clientWidth; if (!W) return;
@@ -40,18 +43,25 @@
     const H = Math.round(Math.max(17 * rem, Math.min(W * 0.62, 30 * rem)));
     const pad = 1.6 * rem;
     const rows = AP.rows;
-    const pts = [AP.hub.xy].concat(rows.map((r) => [r.lon, r.lat]));
-    const proj = d3.geoConicEqualArea().parallels([29.5, 45.5]).rotate([105, 0])
+    const live = (r) => mapFilter === 'all' || (mapFilter === 'home') === r.in_home;
+    // 미국 본토(SLC)는 원추 도법, 그 밖(world)은 메르카토르. world는 보기 단추로 고른 범위에 맞춰 다시 맞춘다
+    const fitRows = AP.proj === 'world' && rows.some(live) ? rows.filter(live) : rows;
+    const pts = [AP.hub.xy].concat(fitRows.map((r) => [r.lon, r.lat]));
+    const lon0 = AP.hub.xy[0];
+    const proj = (AP.proj === 'world' ? d3.geoMercator().rotate([-lon0, 0]) : d3.geoConicEqualArea().parallels([29.5, 45.5]).rotate([105, 0]))
       .fitExtent([[pad, pad], [W - pad, H - pad]], { type: 'MultiPoint', coordinates: pts });
+    if (AP.proj === 'world' && proj.scale() > 20000) {  // 점이 한두 개일 때 너무 확대되지 않게(가운데는 그대로)
+      const c0 = proj.invert([W / 2, H / 2]); proj.scale(20000);
+      const p0 = proj(c0), t0 = proj.translate(); proj.translate([t0[0] + W / 2 - p0[0], t0[1] + H / 2 - p0[1]]);
+    }
     const path = d3.geoPath(proj);
     const svg = d3.create('svg').attr('class', 'ap-svg').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
       .attr('role', 'img').attr('aria-label', `${AP.hub.name} ${AP.label} 연계노선 지도`);
     svg.append('path').datum(land).attr('class', 'ap-land').attr('d', path);
-    const live = (r) => mapFilter === 'all' || (mapFilter === 'home') === r.in_home;
     const H0 = proj(AP.hub.xy);
     const wS = d3.scaleLinear().domain([1, d3.max(rows, (r) => r.flights)]).range([0.07 * rem, 0.3 * rem]);
     const rS = d3.scaleSqrt().domain([0, d3.max(rows, (r) => r.flights)]).range([0.15 * rem, 0.55 * rem]);
-    const info = (r) => [`${r.state_ko} · 하루 ${r.flights}편 (${r.times.join(' ')})`, r.aircraft, r.mainline_flights ? `델타 본사 편도 하루 ${r.mainline_flights}편` : '델타 커넥션만 운항'];
+    const info = (r) => [`${r.state_ko} · 하루 ${r.flights}편 (${r.times.join(' ')})`, r.aircraft, r.mainline_flights ? `${AP.extra_label || '델타 본사 편'} 하루 ${r.mainline_flights}편` : (AP.extra_none || '델타 커넥션만 운항')];
     const sorted = rows.slice().sort((a, b) => a.flights - b.flights);
     svg.append('g').selectAll('line').data(sorted).join('line')
       .attr('class', (r) => 'ap-route' + (r.in_home ? ' home' : '') + (live(r) ? '' : ' dim'))
@@ -64,10 +74,14 @@
       .on('mousemove', (ev, r) => showTip(ev, `${r.city_ko} ${r.code}`, info(r))).on('mouseleave', off);
     const hs = 0.6 * rem;
     svg.append('rect').attr('class', 'ap-hub').attr('x', H0[0] - hs / 2).attr('y', H0[1] - hs / 2).attr('width', hs).attr('height', hs)
-      .on('mousemove', (ev) => showTip(ev, `${AP.hub.name} ${AP.hub.code}`, [`${AP.label} 국내 ${rows.length}곳 · 하루 ${d3.sum(rows, (r) => r.flights)}편`])).on('mouseleave', off);
+      .on('mousemove', (ev) => showTip(ev, `${AP.hub.name} ${AP.hub.code}`, [`${AP.label} ${rows.length}곳 · 하루 ${d3.sum(rows, (r) => r.flights)}편`])).on('mouseleave', off);
     const fs = 0.66 * rem;
     const lab = svg.append('g').style('font-size', `${fs}px`);
-    const L = [{ name: AP.hub.short, xy: H0, pri: 1e9, hub: true }].concat(rows.filter(live).map((r) => ({ name: r.city_ko.replace(/\(.*\)/, ''), xy: proj([r.lon, r.lat]), pri: r.flights + (r.in_home ? 100 : 0) })));
+    // 지도 이름은 괄호 앞만 쓰되, 같은 이름이 둘 이상이면(빅아일랜드 코나·힐로) 괄호 안 이름을 쓴다
+    const base = (r) => r.city_ko.replace(/\(.*\)/, '');
+    const dup = d3.rollup(rows, (v) => v.length, base);
+    const nm = (r) => (dup.get(base(r)) > 1 && /\((.*)\)/.test(r.city_ko) ? r.city_ko.match(/\((.*)\)/)[1] : base(r));
+    const L = [{ name: AP.hub.short, xy: H0, pri: 1e9, hub: true }].concat(rows.filter(live).map((r) => ({ name: nm(r), xy: proj([r.lon, r.lat]), pri: r.flights + (r.in_home ? 100 : 0) })));
     L.forEach((d) => {
       lab.append('text').attr('class', 'ap-lbl' + (d.hub ? ' hub' : '')).attr('x', d.xy[0] + 0.5 * rem).attr('y', d.xy[1] + fs * 0.35).text(d.name).datum(d);
     });

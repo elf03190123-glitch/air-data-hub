@@ -1,0 +1,105 @@
+{
+ "slug": "hnl",
+ "order": 2,
+ "code": "HNL",
+ "xy": [
+  -157.9224,
+  21.3187
+ ],
+ "name": "대니얼 K. 이노우에 국제공항(호놀룰루)",
+ "short": "호놀룰루 HNL",
+ "state_ko": "하와이",
+ "airline": "하와이안항공",
+ "connection_label": "하와이안·알래스카항공",
+ "connection_desc": "알래스카항공 그룹이 같은 편명(AS)으로 하와이안항공·알래스카항공 이름을 달고 운항하는 노선",
+ "index_sub": "하와이안항공 · 이웃 섬 {home}곳 포함 {cities}개 도시 · 인천 직항 주 {weekly}회",
+ "lead": "하와이 여행의 관문입니다. 인천 직항(대한항공 2편·에어프레미아)이 도착하는 호놀룰루에서 이어지는 하와이안항공 노선을 이웃 섬(하와이주 안)과 미국 본토·해외(하와이주 밖)로 나눠 정리합니다. 2026년부터 하와이안항공은 알래스카항공과 같은 편명(AS)을 씁니다.",
+ "labels": {
+  "home": "하와이주 안(이웃 섬)",
+  "home_short": "이웃 섬",
+  "away": "하와이주 밖",
+  "region_col": "지역",
+  "region_unit": "개 주·나라",
+  "kpi_cities": "노선 도시",
+  "extra_col": "다른 항공사 편",
+  "extra_none": "하와이안·알래스카항공만 운항",
+  "watch_title": "목록 밖 하와이 공항 · 신규·계절 노선",
+  "basis": "편명이 AS로 시작하고 하와이안항공·알래스카항공 이름으로 운항하는 여객 노선만 셉니다(화물기·전세기 제외). '다른 항공사 편'은 같은 날 같은 도시로 가는 다른 여객 항공사(사우스웨스트·유나이티드 등) 편수입니다. 인천 쪽 시각은 인천국제공항공사 시간표, HNL 쪽 시각은 편명 기록의 예정 시각입니다.",
+  "kpi_flights_note": "하와이안·알래스카항공 이름으로 운항하는 편",
+  "table_note": "같은 날 HNL에서 다른 여객 항공사만 가는 도시는 {mainline_only_cities}곳입니다(하와이 안 공항은 아래 표).",
+  "brand_ko": {
+   "Southern Airways Express": "서던에어웨이즈 익스프레스",
+   "Southwest Airlines": "사우스웨스트항공",
+   "United Airlines": "유나이티드항공",
+   "Delta Air Lines": "델타항공",
+   "American Airlines": "아메리칸항공",
+   "Mokulele Airlines": "모쿨렐레항공",
+   "Lānaʻi Air": "라나이에어"
+  },
+  "scope": "노선"
+ },
+ "map": "world",
+ "land": "50m",
+ "collect": {
+  "code": "HNL",
+  "airline_prefix": [
+   "AS"
+  ],
+  "connection_name": "Hawaiian Airlines",
+  "brands": [
+   "Hawaiian Airlines",
+   "Alaska Airlines"
+  ],
+  "extra_brands": "others",
+  "countries": [],
+  "home_state": "HI",
+  "utc_offset": -10,
+  "exclude_flights": []
+ },
+ "intl": {
+  "hub": "americas",
+  "flights": [
+   {
+    "out": "KE053",
+    "in": "KE054",
+    "airline": "대한항공",
+    "local_arr": "09:40",
+    "local_dep": "11:40"
+   },
+   {
+    "out": "KE051",
+    "in": "KE052",
+    "airline": "대한항공",
+    "local_arr": "11:10",
+    "local_dep": "14:25"
+   },
+   {
+    "out": "YP151",
+    "in": "YP152",
+    "airline": "에어프레미아",
+    "local_arr": "11:50",
+    "local_dep": "14:20"
+   }
+  ],
+  "connect_after": "11:10",
+  "connect_note": "첫 인천편(KE053) 도착 1시간 30분 뒤(11:10)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 국제선→국내선 최소 연결 시간(입국 심사·짐 다시 부치기)은 항공사·날짜마다 달라 참고용이며, 늦게 도착하는 편(KE051 11:10, YP151 11:50)은 그만큼 늦춰 보셔야 합니다."
+ },
+ "watch": [],
+ "sources": [
+  {
+   "name": "Flightradar24 HNL 출발 시간표",
+   "what": "편명·운항 항공사·기종·예정 출발 시각(하루치)",
+   "url": "https://www.flightradar24.com/data/airports/hnl/departures"
+  },
+  {
+   "name": "Flightradar24 편명 기록",
+   "what": "인천 직항의 호놀룰루 도착·출발 예정 시각",
+   "url": ""
+  },
+  {
+   "name": "인천국제공항공사 여객 출·도착 시간표",
+   "what": "인천 출발·도착 시각과 운항 요일(미주 허브)",
+   "url": ""
+  }
+ ]
+}
