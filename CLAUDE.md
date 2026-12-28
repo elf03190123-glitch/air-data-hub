@@ -49,9 +49,9 @@
 | `data/inbound_rank.json` | 방한 외국인 국적별 순위 데이터(상위 20·전체 순위·외래객 합계) | **`inbound_rank.py`로만** |
 | `scripts/build.py`의 `REGIONS` | 네 번째 인덱스 `regions/` 「지역별 허브」 표의 지역 묶음과 순서. 새 허브를 만들면 여기에 넣는다(없으면 '기타'로 나옴) | 직접 |
 | `docs/` | 빌드 결과(배포됨) | **직접 고치지 않음** |
-| `airports/<slug>/airport.json`, `places.json` | 허브공항 모니터링 설정(공항·항공사·문구·인천 직항·목록 밖 노선 `watch`·출처)과 공항 코드 → 주·도시 한글 이름 | 직접 |
+| `airports/<slug>/airport.json`, `places.json` | 허브공항 모니터링 설정(공항·항공사·문구 `labels`·인천 직항 `intl.flights`/경유 `intl.via`·목록 밖 노선 `watch`·지도 `map`·출처)과 공항 코드 → 주(나라·제도)·도시 한글 이름 | 직접 |
 | `airports/<slug>/data/connections.json`, `meta.json` | 연계노선 도시·하루 편수·출발 시각·기종 | **`collect_airport.py`로만** |
-| `scripts/collect_airport.py` | 허브공항 하루치 연계노선 수집(FR24 출발 시간표, 편명 앞 두 글자로 항공사 확인) | 직접 |
+| `scripts/collect_airport.py` | 허브공항 하루치 노선 수집(FR24 출발 시간표, 편명 앞 두 글자로 항공사 확인, `brands`·`extra_brands`·`countries`·`max_km` 선택) | 직접 |
 | `template/airport.css`, `airport.js` | 허브공항 모니터링 페이지 스타일·지도·표 걸러 보기 | 직접 |
 | `research/<주제>/` | 허브에 넣기 전 조사 자료(README·CSV·스크립트). `.gitignore`로 공개 저장소에서 뺌 — 허브 형식이 정해지면 `hubs/`로 옮긴다 | 직접 |
 
@@ -245,3 +245,11 @@ git add -A && git commit && git push                # 1분쯤 뒤 Pages 반영
   - `collect_week.py`는 화물 전용 항공사(`CARGO_AIRLINES`)를 세지 않는다(중국 허브에 아틀라스 5Y872가 섞여 나옴).
 - 준비 중인 허브는 `hub.json` 대신 `hub.draft.json`으로 두면 빌드에서 빠진다(`build.py`는 `hub.json`만 읽음). 수집할 때만 이름을 되돌린다.
 - 필리핀 허브의 기존 단독 사이트(별도 저장소)는 그대로 둔다. 앞으로 고치는 것은 이 저장소의 `philippines`이다.
+- 2026-12-28 EJ 요청: **주요 도시 공항 페이지를 SLC처럼** 하와이 → 뉴욕 → 라스베이거스 → 마드리드 → 바르셀로나 → 타히티 순으로 추가했다(`/airports/hnl|jfk|las|mad|bcn|ppt/`).
+  - 공통 틀을 일반화: `airport.json` `labels`(안/밖 이름·열 이름·주석·기준 문구·브랜드 한글 이름 `brand_ko`), `intl.flights`(인천 직항 여러 편 — 한국 쪽 시각·요일·주간 횟수는 허브 `schedule_week`, 현지 시각은 FR24 편명 기록, `kr_arr_note`로 '이틀 뒤' 등), 직항이 없으면 `intl.via`(경유 노선 표)와 `none_note`. 옛 SLC 형식(`intl.out/in`, labels 없음)은 그대로 읽힌다.
+  - 수집: `collect.brands`(연계로 셀 브랜드 목록), `extra_brands: "others"`(같은 도시로 가는 다른 여객 항공사 편수 열, 화물·전세 브랜드는 `CARGO_BRANDS`로 뺌), `countries`(빈 목록 = 나라 무관), `max_km`(스페인 4,500km — 대서양 횡단 제외). 같은 주(지역) 안인데 다른 항공사만 가는 공항은 `meta.home_others` → 페이지 '목록 밖' 표에 자동으로 붙는다(하와이 몰로카이·라나이 등). 목록 밖 공항이 없으면 그 상자는 빠진다.
+  - 지도: `map: "world"`(메르카토르, 보기 단추로 고른 범위에 다시 맞춤) / 기본 `us`(SLC 원추 도법). `map_fit_exclude`로 먼 공항(뉴욕의 호놀룰루, 스페인의 다카르, 타히티의 국제선)은 맞춤에서 뺀다. `land: "50m"`이면 jsdelivr world-atlas 50m 해안선(하와이 섬이 보임, 못 받으면 저장소 110m). 타히티 섬은 50m에도 없어 해안선 없이 그린다.
+  - 공항별 연계 항공사(Claude가 정함, EJ 확인 전): **HNL** 하와이안·알래스카항공(2026년부터 편명 AS) — 이웃 섬 4곳, 몰로카이·라나이는 다른 항공사만 / **JFK** 델타항공 본사+커넥션(대한항공 공동사업 상대), 미국 국내만, 뉴어크(UA·YP)는 문구로만 / **LAS** 사우스웨스트항공(이 공항 최다 도시. 델타는 LAS 노선이 10곳뿐) / **MAD** 이베리아 그룹(IB·I2, 이베리아 익스프레스·리저널 포함) / **BCN** 부엘링(VY) / **PPT** 에어타히티(섬)+에어타히티누이(국제선), 경유 노선 표는 도쿄 나리타 TN87(목·일)·오클랜드 NZ902(화·목·금·일)·호놀룰루 AS881(월·금). 대한항공과 한 장 항공권으로 이어지는지는 확인하지 않았다(페이지에도 '예약할 때 확인'으로만 씀).
+  - 첫 수집은 2026-12-27(현지) 하루. FR24 출발 시간표를 `--src`로 저장해 둔 JSON에서 만들었다. 다시 수집할 때는 `python -I scripts/collect_airport.py <slug>`(현지 어제 하루).
+  - 무레아는 '무레아'로 쓴다(모레아 아님).
+
