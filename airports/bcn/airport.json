@@ -1,0 +1,143 @@
+{
+ "slug": "bcn",
+ "order": 6,
+ "code": "BCN",
+ "xy": [
+  2.0785,
+  41.2971
+ ],
+ "name": "조셉 타라데야스 바르셀로나-엘프라트 공항",
+ "short": "바르셀로나 BCN",
+ "state_ko": "스페인",
+ "airline": "부엘링",
+ "connection_label": "부엘링",
+ "connection_desc": "바르셀로나를 허브로 쓰는 저비용 항공사 부엘링(편명 VY, 이베리아항공과 같은 IAG 그룹)의 노선 가운데 바르셀로나에서 4,500km 안(유럽·북아프리카·중동 일부)",
+ "index_sub": "부엘링 · 스페인 국내 {home}곳 포함 {cities}개 도시 · 인천 직항 주 {weekly}회",
+ "lead": "인천 직항(대한항공 매일·트리니티항공 주 4회)이 도착하는 바르셀로나에서, 이 공항에서 가장 많은 도시로 가는 부엘링의 노선을 스페인 국내와 스페인 밖(유럽·북아프리카 등)으로 나눠 정리합니다. 대한항공·트리니티항공 편과 한 장의 항공권으로 이어지는지는 예약할 때 따로 확인해야 합니다.",
+ "labels": {
+  "home": "스페인 국내",
+  "home_short": "국내",
+  "away": "스페인 밖",
+  "kpi_split": "스페인 국내 · 밖",
+  "region_col": "나라",
+  "region_unit": "개 나라",
+  "scope": "노선",
+  "kpi_cities": "부엘링 노선 도시",
+  "kpi_flights_note": "부엘링 편명(VY), 4,500km 안",
+  "extra_col": "다른 항공사 편",
+  "extra_none": "부엘링만 운항",
+  "watch_title": "목록 밖 스페인 공항 · 신규·계절 노선",
+  "table_note": "같은 날 BCN에서 4,500km 안에 다른 항공사만 가는 도시는 {mainline_only_cities}곳입니다(스페인 국내는 아래 표).",
+  "basis": "편명이 VY로 시작하는 부엘링 여객 노선 가운데 바르셀로나에서 4,500km 안만 셉니다(대서양 횡단편 제외). '다른 항공사 편'은 같은 날 같은 도시로 가는 다른 여객 항공사(라이언에어·이베리아 등) 편수입니다. 인천 쪽 시각은 인천국제공항공사 시간표, BCN 쪽 시각은 편명 기록의 예정 시각입니다.",
+  "brand_ko": {
+   "Air Europa": "에어유로파",
+   "Ryanair": "라이언에어",
+   "Wizz Air": "위즈에어",
+   "easyJet": "이지젯",
+   "Volotea": "볼로테아",
+   "Vueling": "부엘링",
+   "Binter Canarias": "빈테르 카나리아스",
+   "Canaryfly": "카나리플라이",
+   "Air Nostrum": "에어 노스트룸",
+   "Iberojet": "이베로젯",
+   "Plus Ultra": "플러스 울트라",
+   "TAP Air Portugal": "TAP 포르투갈항공",
+   "Air France": "에어프랑스",
+   "Lufthansa": "루프트한자",
+   "KLM": "KLM",
+   "British Airways": "영국항공",
+   "ITA Airways": "ITA항공",
+   "Royal Air Maroc": "로열에어모로코",
+   "Swiss": "스위스항공",
+   "Turkish Airlines": "터키항공",
+   "Aegean Airlines": "에게안항공",
+   "Air Arabia Maroc": "에어아라비아 모로코",
+   "Transavia": "트랜사비아",
+   "Norwegian": "노르웨이지안",
+   "Eurowings": "유로윙스",
+   "LOT": "LOT 폴란드항공",
+   "Brussels Airlines": "브뤼셀항공",
+   "Austrian Airlines": "오스트리아항공",
+   "SAS": "SAS",
+   "Finnair": "핀에어",
+   "Aer Lingus": "에어링구스",
+   "Jet2": "제트투",
+   "Luxair": "룩스에어",
+   "airBaltic": "에어발틱",
+   "Tunisair": "튀니스에어",
+   "Air Algerie": "알제리항공",
+   "EgyptAir": "이집트항공",
+   "El Al": "엘알",
+   "Pegasus": "페가수스항공",
+   "Iberia Express": "이베리아 익스프레스",
+   "Iberia": "이베리아항공",
+   "Iberia Regional": "이베리아 리저널"
+  },
+  "map_note": " 다카르·반줄·카이로처럼 멀리 떨어진 곳은 지도 밖에 있습니다."
+ },
+ "map": "world",
+ "map_fit_exclude": [
+  "DSS",
+  "BJL",
+  "CAI",
+  "TOS",
+  "RVN",
+  "KTT",
+  "IVL"
+ ],
+ "collect": {
+  "code": "BCN",
+  "airline_prefix": [
+   "VY"
+  ],
+  "connection_name": "Vueling",
+  "brands": [
+   "Vueling"
+  ],
+  "extra_brands": "others",
+  "countries": [],
+  "max_km": 4500,
+  "home_state": "ES",
+  "utc_offset": 1,
+  "exclude_flights": []
+ },
+ "intl": {
+  "hub": "europe",
+  "flights": [
+   {
+    "out": "KE915",
+    "in": "KE916",
+    "airline": "대한항공",
+    "local_arr": "18:55",
+    "local_dep": "20:40"
+   },
+   {
+    "out": "TW407",
+    "in": "TW408",
+    "airline": "트리니티항공(옛 티웨이)",
+    "local_arr": "18:25",
+    "local_dep": "20:30"
+   }
+  ],
+  "connect_after": "19:55",
+  "connect_note": "먼저 도착하는 인천편(TW407 18:25) 1시간 30분 뒤(19:55)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 저녁에 도착해 당일 연결은 적고, 대부분 다음 날 아침 편으로 이어집니다. 유럽 안 다른 솅겐 나라로 갈 때는 바르셀로나에서 입국 심사를 받습니다. 최소 연결 시간은 항공사·날짜마다 달라 참고용입니다."
+ },
+ "watch": [],
+ "sources": [
+  {
+   "name": "Flightradar24 BCN 출발 시간표",
+   "what": "편명·운항 항공사·기종·예정 출발 시각(하루치)",
+   "url": "https://www.flightradar24.com/data/airports/bcn/departures"
+  },
+  {
+   "name": "Flightradar24 편명 기록",
+   "what": "인천 직항의 바르셀로나 도착·출발 예정 시각",
+   "url": ""
+  },
+  {
+   "name": "인천국제공항공사 여객 출·도착 시간표",
+   "what": "인천 출발·도착 시각과 운항 요일(유럽·중동 허브)",
+   "url": ""
+  }
+ ]
+}

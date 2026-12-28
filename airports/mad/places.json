@@ -773,5 +773,55 @@
   "state_ko": "조지아",
   "state": "GE",
   "city_ko": "트빌리시"
+ },
+ "VLL": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "바야돌리드"
+ },
+ "BJL": {
+  "state_ko": "감비아",
+  "state": "GM",
+  "city_ko": "반줄"
+ },
+ "OZZ": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "와르자자트"
+ },
+ "ERH": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "에라시디아"
+ },
+ "RMO": {
+  "state_ko": "몰도바",
+  "state": "MD",
+  "city_ko": "키시나우"
+ },
+ "BRN": {
+  "state_ko": "스위스",
+  "state": "CH",
+  "city_ko": "베른"
+ },
+ "LGG": {
+  "state_ko": "벨기에",
+  "state": "BE",
+  "city_ko": "리에주"
+ },
+ "CEQ": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "칸"
+ },
+ "LRT": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "로리앙"
+ },
+ "ORE": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "오를레앙"
  }
 }

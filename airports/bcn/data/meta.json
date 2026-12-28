@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-27",
+ "weekday": "일",
+ "collected_at": "2026-12-28 07:40",
+ "connection_cities": 66,
+ "home_cities": 19,
+ "connection_flights": 190,
+ "domestic_cities_all": 130,
+ "mainline_only_cities": 64,
+ "both_cities": 47,
+ "skipped_count": 2,
+ "source": "Flightradar24 공항 출발 시간표",
+ "home_others": [
+  {
+   "code": "VLC",
+   "city_ko": "발렌시아",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Iberia Regional 1"
+   ]
+  },
+  {
+   "code": "VIT",
+   "city_ko": "비토리아",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Volotea 1"
+   ]
+  },
+  {
+   "code": "RMU",
+   "city_ko": "무르시아",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Volotea 1"
+   ]
+  },
+  {
+   "code": "LEN",
+   "city_ko": "레온",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Iberia Regional 1"
+   ]
+  },
+  {
+   "code": "EAS",
+   "city_ko": "산세바스티안",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Vueling (Asturias Paraiso Natural Stickers) 1"
+   ]
+  },
+  {
+   "code": "BJZ",
+   "city_ko": "바다호스",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Iberia Regional 1"
+   ]
+  },
+  {
+   "code": "LEI",
+   "city_ko": "알메리아",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Vueling (Asturias Paraiso Natural Stickers) 1"
+   ]
+  },
+  {
+   "code": "PNA",
+   "city_ko": "팜플로나",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Iberia Regional 1"
+   ]
+  }
+ ]
+}
