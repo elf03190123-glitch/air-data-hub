@@ -1,0 +1,822 @@
+{
+ "RDU": {
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "city_ko": "롤리·더럼"
+ },
+ "CLT": {
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "city_ko": "샬럿"
+ },
+ "GSO": {
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "city_ko": "그린즈버러"
+ },
+ "SYR": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "시러큐스"
+ },
+ "ROC": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "로체스터"
+ },
+ "BUF": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "버펄로"
+ },
+ "ITH": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "이타카"
+ },
+ "ALB": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "올버니"
+ },
+ "JFK": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "뉴욕(JFK)"
+ },
+ "LGA": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "뉴욕(라과디아)"
+ },
+ "BOS": {
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "city_ko": "보스턴"
+ },
+ "PIT": {
+  "state_ko": "펜실베이니아",
+  "state": "PA",
+  "city_ko": "피츠버그"
+ },
+ "PHL": {
+  "state_ko": "펜실베이니아",
+  "state": "PA",
+  "city_ko": "필라델피아"
+ },
+ "DTW": {
+  "state_ko": "미시간",
+  "state": "MI",
+  "city_ko": "디트로이트"
+ },
+ "GRR": {
+  "state_ko": "미시간",
+  "state": "MI",
+  "city_ko": "그랜드래피즈"
+ },
+ "ATL": {
+  "state_ko": "조지아",
+  "state": "GA",
+  "city_ko": "애틀랜타"
+ },
+ "SAV": {
+  "state_ko": "조지아",
+  "state": "GA",
+  "city_ko": "서배너"
+ },
+ "LAX": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "로스앤젤레스"
+ },
+ "SFO": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌프란시스코"
+ },
+ "SAN": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌디에이고"
+ },
+ "SJC": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "새너제이"
+ },
+ "OAK": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "오클랜드"
+ },
+ "SMF": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "새크라멘토"
+ },
+ "LGB": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "롱비치"
+ },
+ "ONT": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "온타리오"
+ },
+ "BUR": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "버뱅크"
+ },
+ "SNA": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "오렌지카운티"
+ },
+ "PSP": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "팜스프링스"
+ },
+ "FAT": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "프레즈노"
+ },
+ "SBA": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌타바버라"
+ },
+ "MIA": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "마이애미"
+ },
+ "FLL": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "포트로더데일"
+ },
+ "MCO": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "올랜도"
+ },
+ "TPA": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "탬파"
+ },
+ "RSW": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "포트마이어스"
+ },
+ "JAX": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "잭슨빌"
+ },
+ "SRQ": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "새러소타"
+ },
+ "DJT": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "웨스트팜비치"
+ },
+ "PBI": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "웨스트팜비치"
+ },
+ "PNS": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "펜서콜라"
+ },
+ "LAS": {
+  "state_ko": "네바다",
+  "state": "NV",
+  "city_ko": "라스베이거스"
+ },
+ "RNO": {
+  "state_ko": "네바다",
+  "state": "NV",
+  "city_ko": "리노"
+ },
+ "PHX": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "피닉스"
+ },
+ "TUS": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "투손"
+ },
+ "DCA": {
+  "state_ko": "버지니아",
+  "state": "VA",
+  "city_ko": "워싱턴 DC(레이건)"
+ },
+ "IAD": {
+  "state_ko": "버지니아",
+  "state": "VA",
+  "city_ko": "워싱턴 DC(덜레스)"
+ },
+ "ORF": {
+  "state_ko": "버지니아",
+  "state": "VA",
+  "city_ko": "노퍽"
+ },
+ "RIC": {
+  "state_ko": "버지니아",
+  "state": "VA",
+  "city_ko": "리치먼드"
+ },
+ "BWI": {
+  "state_ko": "메릴랜드",
+  "state": "MD",
+  "city_ko": "볼티모어"
+ },
+ "BTV": {
+  "state_ko": "버몬트",
+  "state": "VT",
+  "city_ko": "벌링턴"
+ },
+ "CLE": {
+  "state_ko": "오하이오",
+  "state": "OH",
+  "city_ko": "클리블랜드"
+ },
+ "CMH": {
+  "state_ko": "오하이오",
+  "state": "OH",
+  "city_ko": "콜럼버스"
+ },
+ "CVG": {
+  "state_ko": "켄터키",
+  "state": "KY",
+  "city_ko": "신시내티"
+ },
+ "SDF": {
+  "state_ko": "켄터키",
+  "state": "KY",
+  "city_ko": "루이빌"
+ },
+ "IND": {
+  "state_ko": "인디애나",
+  "state": "IN",
+  "city_ko": "인디애나폴리스"
+ },
+ "CHS": {
+  "state_ko": "사우스캐롤라이나",
+  "state": "SC",
+  "city_ko": "찰스턴"
+ },
+ "GSP": {
+  "state_ko": "사우스캐롤라이나",
+  "state": "SC",
+  "city_ko": "그린빌·스파턴버그"
+ },
+ "MYR": {
+  "state_ko": "사우스캐롤라이나",
+  "state": "SC",
+  "city_ko": "머틀비치"
+ },
+ "SLC": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "솔트레이크시티"
+ },
+ "AUS": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "오스틴"
+ },
+ "DFW": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "댈러스(포트워스)"
+ },
+ "DAL": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "댈러스(러브필드)"
+ },
+ "IAH": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "휴스턴(조지 부시)"
+ },
+ "HOU": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "휴스턴(호비)"
+ },
+ "SAT": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "샌안토니오"
+ },
+ "ELP": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "엘패소"
+ },
+ "DEN": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "덴버"
+ },
+ "COS": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "콜로라도스프링스"
+ },
+ "ORD": {
+  "state_ko": "일리노이",
+  "state": "IL",
+  "city_ko": "시카고(오헤어)"
+ },
+ "MDW": {
+  "state_ko": "일리노이",
+  "state": "IL",
+  "city_ko": "시카고(미드웨이)"
+ },
+ "SEA": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "시애틀"
+ },
+ "GEG": {
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "city_ko": "스포캔"
+ },
+ "PDX": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "포틀랜드"
+ },
+ "MSP": {
+  "state_ko": "미네소타",
+  "state": "MN",
+  "city_ko": "미니애폴리스"
+ },
+ "MCI": {
+  "state_ko": "미주리",
+  "state": "MO",
+  "city_ko": "캔자스시티"
+ },
+ "STL": {
+  "state_ko": "미주리",
+  "state": "MO",
+  "city_ko": "세인트루이스"
+ },
+ "BNA": {
+  "state_ko": "테네시",
+  "state": "TN",
+  "city_ko": "내슈빌"
+ },
+ "MEM": {
+  "state_ko": "테네시",
+  "state": "TN",
+  "city_ko": "멤피스"
+ },
+ "MSY": {
+  "state_ko": "루이지애나",
+  "state": "LA",
+  "city_ko": "뉴올리언스"
+ },
+ "BGR": {
+  "state_ko": "메인",
+  "state": "ME",
+  "city_ko": "뱅고어"
+ },
+ "PWM": {
+  "state_ko": "메인",
+  "state": "ME",
+  "city_ko": "포틀랜드(메인)"
+ },
+ "HNL": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "호놀룰루"
+ },
+ "OGG": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "마우이(카훌루이)"
+ },
+ "KOA": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "빅아일랜드(코나)"
+ },
+ "LIH": {
+  "state_ko": "하와이",
+  "state": "HI",
+  "city_ko": "카우아이(리후에)"
+ },
+ "ANC": {
+  "state_ko": "알래스카",
+  "state": "AK",
+  "city_ko": "앵커리지"
+ },
+ "BZN": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "보즈먼"
+ },
+ "BOI": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "보이시"
+ },
+ "MKE": {
+  "state_ko": "위스콘신",
+  "state": "WI",
+  "city_ko": "밀워키"
+ },
+ "MSN": {
+  "state_ko": "위스콘신",
+  "state": "WI",
+  "city_ko": "매디슨"
+ },
+ "OMA": {
+  "state_ko": "네브래스카",
+  "state": "NE",
+  "city_ko": "오마하"
+ },
+ "ABQ": {
+  "state_ko": "뉴멕시코",
+  "state": "NM",
+  "city_ko": "앨버커키"
+ },
+ "OKC": {
+  "state_ko": "오클라호마",
+  "state": "OK",
+  "city_ko": "오클라호마시티"
+ },
+ "TUL": {
+  "state_ko": "오클라호마",
+  "state": "OK",
+  "city_ko": "털사"
+ },
+ "BHM": {
+  "state_ko": "앨라배마",
+  "state": "AL",
+  "city_ko": "버밍햄"
+ },
+ "HSV": {
+  "state_ko": "앨라배마",
+  "state": "AL",
+  "city_ko": "헌츠빌"
+ },
+ "LIT": {
+  "state_ko": "아칸소",
+  "state": "AR",
+  "city_ko": "리틀록"
+ },
+ "XNA": {
+  "state_ko": "아칸소",
+  "state": "AR",
+  "city_ko": "페이엇빌·벤턴빌"
+ },
+ "DSM": {
+  "state_ko": "아이오와",
+  "state": "IA",
+  "city_ko": "디모인"
+ },
+ "ICT": {
+  "state_ko": "캔자스",
+  "state": "KS",
+  "city_ko": "위치토"
+ },
+ "BDL": {
+  "state_ko": "코네티컷",
+  "state": "CT",
+  "city_ko": "하트퍼드"
+ },
+ "PVD": {
+  "state_ko": "로드아일랜드",
+  "state": "RI",
+  "city_ko": "프로비던스"
+ },
+ "MHT": {
+  "state_ko": "뉴햄프셔",
+  "state": "NH",
+  "city_ko": "맨체스터"
+ },
+ "EWR": {
+  "state_ko": "뉴저지",
+  "state": "NJ",
+  "city_ko": "뉴어크"
+ },
+ "JAC": {
+  "state_ko": "와이오밍",
+  "state": "WY",
+  "city_ko": "잭슨홀"
+ },
+ "EGE": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "이글(베일)"
+ },
+ "HDN": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "헤이든(스팀보트)"
+ },
+ "ASE": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "애스펀"
+ },
+ "MTJ": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "몬트로즈"
+ },
+ "SUN": {
+  "state_ko": "아이다호",
+  "state": "ID",
+  "city_ko": "선밸리"
+ },
+ "FCA": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "캘리스펠"
+ },
+ "MSO": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "미줄라"
+ },
+ "BIL": {
+  "state_ko": "몬태나",
+  "state": "MT",
+  "city_ko": "빌링스"
+ },
+ "RDM": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "레드먼드(벤드)"
+ },
+ "EUG": {
+  "state_ko": "오리건",
+  "state": "OR",
+  "city_ko": "유진"
+ },
+ "MRY": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "몬터레이"
+ },
+ "SBP": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌루이스오비스포"
+ },
+ "STS": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "샌타로자"
+ },
+ "ACV": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "아카타"
+ },
+ "TVL": {
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "city_ko": "레이크타호"
+ },
+ "IFP": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "불헤드시티"
+ },
+ "FLG": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "플래그스태프"
+ },
+ "AZA": {
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "city_ko": "피닉스(메사)"
+ },
+ "SGU": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "세인트조지"
+ },
+ "PVU": {
+  "state_ko": "유타",
+  "state": "UT",
+  "city_ko": "프로보"
+ },
+ "GJT": {
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "city_ko": "그랜드정크션"
+ },
+ "CRW": {
+  "state_ko": "웨스트버지니아",
+  "state": "WV",
+  "city_ko": "찰스턴"
+ },
+ "CAK": {
+  "state_ko": "오하이오",
+  "state": "OH",
+  "city_ko": "애크런·캔턴"
+ },
+ "DAY": {
+  "state_ko": "오하이오",
+  "state": "OH",
+  "city_ko": "데이턴"
+ },
+ "TYS": {
+  "state_ko": "테네시",
+  "state": "TN",
+  "city_ko": "녹스빌"
+ },
+ "CHA": {
+  "state_ko": "테네시",
+  "state": "TN",
+  "city_ko": "채터누가"
+ },
+ "SJU": {
+  "state_ko": "푸에르토리코",
+  "state": "PR",
+  "city_ko": "산후안"
+ },
+ "FAR": {
+  "state_ko": "노스다코타",
+  "state": "ND",
+  "city_ko": "파고"
+ },
+ "FSD": {
+  "state_ko": "사우스다코타",
+  "state": "SD",
+  "city_ko": "수폴스"
+ },
+ "RAP": {
+  "state_ko": "사우스다코타",
+  "state": "SD",
+  "city_ko": "래피드시티"
+ },
+ "SAF": {
+  "state_ko": "뉴멕시코",
+  "state": "NM",
+  "city_ko": "샌타페이"
+ },
+ "LBB": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "러벅"
+ },
+ "MAF": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "미들랜드"
+ },
+ "CRP": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "코퍼스크리스티"
+ },
+ "MFE": {
+  "state_ko": "텍사스",
+  "state": "TX",
+  "city_ko": "매캘런"
+ },
+ "VPS": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "데스틴"
+ },
+ "ECP": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "파나마시티"
+ },
+ "SFB": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "올랜도(샌퍼드)"
+ },
+ "PIE": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "세인트피터즈버그"
+ },
+ "PGD": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "푼타고다"
+ },
+ "EYW": {
+  "state_ko": "플로리다",
+  "state": "FL",
+  "city_ko": "키웨스트"
+ },
+ "GPT": {
+  "state_ko": "미시시피",
+  "state": "MS",
+  "city_ko": "걸프포트"
+ },
+ "JAN": {
+  "state_ko": "미시시피",
+  "state": "MS",
+  "city_ko": "잭슨"
+ },
+ "SHV": {
+  "state_ko": "루이지애나",
+  "state": "LA",
+  "city_ko": "슈리브포트"
+ },
+ "BTR": {
+  "state_ko": "루이지애나",
+  "state": "LA",
+  "city_ko": "배턴루지"
+ },
+ "ILM": {
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "city_ko": "윌밍턴"
+ },
+ "AVL": {
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "city_ko": "애슈빌"
+ },
+ "ROA": {
+  "state_ko": "버지니아",
+  "state": "VA",
+  "city_ko": "로어노크"
+ },
+ "HPN": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "화이트플레인스"
+ },
+ "SWF": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "뉴버그"
+ },
+ "ISP": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "아이슬립"
+ },
+ "ELM": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "엘마이라"
+ },
+ "BGM": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "빙엄턴"
+ },
+ "PSM": {
+  "state_ko": "뉴햄프셔",
+  "state": "NH",
+  "city_ko": "포츠머스"
+ },
+ "ACK": {
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "city_ko": "낸터킷"
+ },
+ "MVY": {
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "city_ko": "마서스비니어드"
+ },
+ "HYA": {
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "city_ko": "하이애니스"
+ },
+ "ORH": {
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "city_ko": "우스터"
+ },
+ "SLK": {
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "city_ko": "사라낙레이크(애디론댁)"
+ }
+}

@@ -37,7 +37,7 @@ API = ("https://api.flightradar24.com/common/v1/airport.json?code={code}&plugin[
        "&plugin-setting[schedule][mode]=departures&plugin-setting[schedule][timestamp]={ts}&page={page}&limit=100")
 AC_NAMES = {"E75L": "E175", "E75S": "E175", "CRJ7": "CRJ-550/700", "CRJ9": "CRJ-900", "CRJ2": "CRJ-200",
             "A319": "A319", "A320": "A320", "A321": "A321", "A21N": "A321neo", "B738": "B737-800", "B739": "B737-900ER",
-            "BCS1": "A220-100", "BCS3": "A220-300", "B752": "B757-200", "B763": "B767-300ER", "A332": "A330-200",
+            "BCS1": "A220-100", "BCS3": "A220-300", "B752": "B757-200", "B763": "B767-300ER", "B764": "B767-400ER", "A332": "A330-200",
             "A333": "A330-300", "A339": "A330-900neo", "A359": "A350-900", "B712": "B717-200", "B737": "B737-700",
             "B38M": "B737 MAX 8", "B39M": "B737 MAX 9", "A20N": "A320neo", "B788": "B787-8", "B789": "B787-9", "B78X": "B787-10",
             "B772": "B777-200", "B77W": "B777-300ER", "A35K": "A350-1000", "C208": "세스나 208", "AT76": "ATR 72-600",

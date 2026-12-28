@@ -1,0 +1,112 @@
+{
+ "slug": "jfk",
+ "order": 3,
+ "code": "JFK",
+ "xy": [
+  -73.7781,
+  40.6413
+ ],
+ "name": "존 F. 케네디 국제공항(뉴욕)",
+ "short": "뉴욕 JFK",
+ "state_ko": "뉴욕",
+ "airline": "델타항공",
+ "connection_label": "델타항공",
+ "connection_desc": "델타항공 본사 편과 델타 커넥션(엔데버·리퍼블릭 등 지역 항공사가 델타 편명 DL로 운항)을 합친 미국 국내선",
+ "index_sub": "델타항공 · 국내선 {cities}개 도시 · 인천 직항 주 {weekly}회(대한항공)",
+ "lead": "대한항공이 하루 4편 도착하는 뉴욕 JFK에서, 대한항공과 태평양 노선 공동사업을 하는 델타항공의 미국 국내선을 뉴욕주 안과 밖으로 나눠 정리합니다. 뉴어크(EWR)에는 유나이티드항공·에어프레미아가 매일 운항합니다(이 페이지의 노선 집계에는 들지 않음).",
+ "labels": {
+  "kpi_cities": "델타항공 국내 도시",
+  "kpi_flights_note": "델타 본사 편 + 델타 커넥션",
+  "extra_col": "다른 항공사 편",
+  "extra_none": "델타항공만 운항",
+  "table_note": "같은 날 JFK에서 다른 항공사만 가는 미국 국내 도시는 {mainline_only_cities}곳입니다.",
+  "basis": "편명이 DL로 시작하고 델타항공·델타 커넥션으로 운항하는 미국 국내 여객 노선만 셉니다(푸에르토리코·미국령 버진아일랜드와 국제선 제외). '다른 항공사 편'은 같은 날 같은 도시로 가는 다른 여객 항공사(제트블루·아메리칸 등) 편수입니다. 인천 쪽 시각은 인천국제공항공사 시간표, JFK 쪽 시각은 편명 기록의 예정 시각입니다.",
+  "brand_ko": {
+   "JetBlue": "제트블루",
+   "American Airlines": "아메리칸항공",
+   "American Eagle": "아메리칸 이글",
+   "Alaska Airlines": "알래스카항공",
+   "United Airlines": "유나이티드항공",
+   "Southwest Airlines": "사우스웨스트항공",
+   "Frontier": "프런티어항공",
+   "Spirit Airlines": "스피릿항공"
+  },
+  "map_note": " 호놀룰루(HNL)는 지도 왼쪽 밖에 있습니다."
+ },
+ "collect": {
+  "code": "JFK",
+  "airline_prefix": [
+   "DL"
+  ],
+  "connection_name": "Delta Air Lines",
+  "brands": [
+   "Delta Air Lines",
+   "Delta Connection"
+  ],
+  "extra_brands": "others",
+  "countries": [
+   "US"
+  ],
+  "home_state": "NY",
+  "utc_offset": -5,
+  "exclude_flights": []
+ },
+ "intl": {
+  "hub": "americas",
+  "flights": [
+   {
+    "out": "KE083",
+    "in": "KE084",
+    "airline": "대한항공",
+    "local_arr": "09:00",
+    "local_dep": "10:30"
+   },
+   {
+    "out": "KE081",
+    "in": "KE082",
+    "airline": "대한항공",
+    "local_arr": "10:00",
+    "local_dep": "12:00"
+   },
+   {
+    "out": "KE085",
+    "in": "KE086",
+    "airline": "대한항공",
+    "local_arr": "19:40",
+    "local_dep": "23:00",
+    "kr_arr_note": "이틀 뒤"
+   },
+   {
+    "out": "KE087",
+    "in": "KE088",
+    "airline": "대한항공",
+    "local_arr": "21:00",
+    "local_dep": "00:30",
+    "kr_arr_note": "다음 날, JFK 자정 넘어 출발"
+   }
+  ],
+  "connect_after": "10:30",
+  "connect_note": "첫 인천편(KE083) 도착 1시간 30분 뒤(10:30)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 저녁에 도착하는 KE085(19:40)·KE087(21:00)은 당일 연결이 거의 없습니다. 국제선→국내선 최소 연결 시간은 항공사·날짜마다 달라 참고용입니다."
+ },
+ "watch": [],
+ "sources": [
+  {
+   "name": "Flightradar24 JFK 출발 시간표",
+   "what": "편명·운항 항공사·기종·예정 출발 시각(하루치)",
+   "url": "https://www.flightradar24.com/data/airports/jfk/departures"
+  },
+  {
+   "name": "Flightradar24 편명 기록",
+   "what": "인천 직항의 JFK 도착·출발 예정 시각",
+   "url": ""
+  },
+  {
+   "name": "인천국제공항공사 여객 출·도착 시간표",
+   "what": "인천 출발·도착 시각과 운항 요일(미주 허브)",
+   "url": ""
+  }
+ ],
+ "map_fit_exclude": [
+  "HNL"
+ ]
+}

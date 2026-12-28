@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-27",
+ "weekday": "일",
+ "collected_at": "2026-12-28 01:31",
+ "connection_cities": 50,
+ "home_cities": 4,
+ "connection_flights": 142,
+ "domestic_cities_all": 63,
+ "mainline_only_cities": 13,
+ "both_cities": 41,
+ "skipped_count": 0,
+ "source": "Flightradar24 공항 출발 시간표",
+ "home_others": [
+  {
+   "code": "SLK",
+   "city_ko": "사라낙레이크(애디론댁)",
+   "state_ko": "뉴욕",
+   "flights": 1,
+   "airlines": [
+    "Cape Air 1"
+   ]
+  }
+ ]
+}

@@ -401,7 +401,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         ml = f'{r["mainline_flights"]}편' if r["mainline_flights"] else '<span class="ap-muted">없음</span>'
         return (f'      <tr class="{cls}"><td class="ap-city">{esc(r["city_ko"])}<small>{esc(r["airport_en"])}</small></td>'
                 f'<td class="ap-st">{esc(r["state_ko"])}</td><td>{esc(r["code"])}</td><td class="ap-n">{r["flights"]}</td>'
-                f'<td class="ap-times">{hhmm_bold(r["times"], after)}</td><td class="ap-ac ap-hide-sm">{esc(r["aircraft"])}</td>'
+                f'<td class="ap-times">{hhmm_bold(r["times"], after)}</td><td class="ap-ac ap-hide-sm">{esc(r["aircraft"]).replace("/", "/<wbr>")}</td>'
                 f'<td class="ap-n ap-hide-sm">{ml}</td></tr>')
 
     def grp(rows: list[dict], cls: str, title: str) -> list[str]:
@@ -427,7 +427,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
     hub_short = c["short"].split()[0]
     ap_data = {"hub": {"code": c["code"], "name": c["name"], "short": hub_short, "xy": c["xy"]}, "label": lab,
                "land_url": asset("land-110m.json", pre), "land_hi": LAND_50M_URL if c.get("land") == "50m" else "",
-               "proj": c.get("map", "us"), "extra_label": extra_col, "extra_none": L.get("extra_none", f"{lab}만 운항"),
+               "proj": c.get("map", "us"), "fit_exclude": c.get("map_fit_exclude", []), "extra_label": extra_col, "extra_none": L.get("extra_none", f"{lab}만 운항"),
                "rows": [{k: r[k] for k in ("code", "city_ko", "state_ko", "in_home", "lat", "lon", "flights", "times", "aircraft", "mainline_flights")} for r in conn]}
     code = c["code"]
     weekly = sum(f["weekly"] for f in fl)
@@ -449,7 +449,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         trs = [f'      <tr><td class="ap-city">{esc(f["out"])} · {esc(f["in"])}<small>{esc(f["airline"])}</small></td>'
                f'<td>{esc(f.get("days") or "매일")}</td><td class="ap-n ap-hide-sm">{f["weekly"]}</td>'
                f'<td class="ap-tt">인천 {esc(f.get("kr_dep", ""))} → <b>{esc(f["local_arr"])}</b></td>'
-               f'<td class="ap-tt">{esc(f["local_dep"])} → 인천 {esc(f.get("kr_arr", ""))}<span class="ap-muted">(다음 날)</span></td></tr>' for f in fl]
+               f'<td class="ap-tt">{esc(f["local_dep"])} → 인천 {esc(f.get("kr_arr", ""))}<span class="ap-muted">({esc(f.get("kr_arr_note", "다음 날"))})</span></td></tr>' for f in fl]
         intl_sec = ['  <section class="rk-box">', f'    <h2>인천 직항 {len(fl)}편 · 주 {weekly}회</h2>',
                     f'    <p class="rk-sub">인천 쪽 시각·요일은 인천국제공항공사 시간표, {esc(code)} 쪽 시각은 운항 편명 기록의 예정 시각(현지)입니다. '
                     f'귀국편 요일은 가는 편과 다를 수 있습니다.</p>',
@@ -483,7 +483,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         '  <section class="rk-box">',
         f'    <h2>{esc(lab)} 연계노선 지도</h2>',
         f'    <p class="rk-sub">{esc(code)}에서 출발하는 {esc(lab)} {esc(scope)}입니다. 선이 굵을수록 하루 편수가 많습니다. 점이나 선에 마우스를 올리면 편수·출발 시각·기종이 나옵니다.'
-        f'{" 아래 표의 보기 단추를 누르면 지도도 그 범위로 맞춰집니다." if c.get("map") == "world" else ""}</p>',
+        f'{" 아래 표의 보기 단추를 누르면 지도도 그 범위로 맞춰집니다." if c.get("map") == "world" else ""}{esc(L.get("map_note", ""))}</p>',
         '    <div id="ap-map" class="ap-map"></div>',
         f'    <div class="ap-legend"><span><i class="ap-sw-hub"></i>{esc(c["short"])}</span><span><i class="ap-sw-home"></i>{esc(home_lab)}</span>'
         f'<span><i class="ap-sw-out"></i>{esc(away_lab)}</span></div>',

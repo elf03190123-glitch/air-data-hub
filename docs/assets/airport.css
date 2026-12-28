@@ -45,7 +45,8 @@
 .ap-times b { color: var(--color-fg); font-weight: 600; }
 .ap-tt { color: var(--color-fg-muted); }
 .ap-tt b { color: var(--color-fg); font-weight: 600; }
-.ap-ac, .ap-st { white-space: nowrap; }
+.ap-st { white-space: nowrap; }
+.ap-ac { min-width: 6rem; }  /* 기종이 여럿이면 / 뒤에서 줄바꿈 (2026-12-28) */
 .ap-muted { color: var(--color-fg-muted); }
 .ap-badge { display: inline-block; font-size: 0.68rem; line-height: 1.4; padding: 0.05rem 0.45rem; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
 .ap-badge.new { border-color: color-mix(in srgb, var(--color-ok) 45%, transparent); color: var(--color-ok); }

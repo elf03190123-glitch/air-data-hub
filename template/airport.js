@@ -45,7 +45,9 @@
     const rows = AP.rows;
     const live = (r) => mapFilter === 'all' || (mapFilter === 'home') === r.in_home;
     // 미국 본토(SLC)는 원추 도법, 그 밖(world)은 메르카토르. world는 보기 단추로 고른 범위에 맞춰 다시 맞춘다
-    const fitRows = AP.proj === 'world' && rows.some(live) ? rows.filter(live) : rows;
+    let fitRows = AP.proj === 'world' && rows.some(live) ? rows.filter(live) : rows;
+    // 멀리 떨어진 한두 곳(뉴욕 기준 호놀룰루)은 지도 맞춤에서 빼고 선만 지도 밖으로 이어지게
+    if (AP.fit_exclude && fitRows.some((r) => !AP.fit_exclude.includes(r.code))) fitRows = fitRows.filter((r) => !AP.fit_exclude.includes(r.code));
     const pts = [AP.hub.xy].concat(fitRows.map((r) => [r.lon, r.lat]));
     const lon0 = AP.hub.xy[0];
     const proj = (AP.proj === 'world' ? d3.geoMercator().rotate([-lon0, 0]) : d3.geoConicEqualArea().parallels([29.5, 45.5]).rotate([105, 0]))

@@ -1,0 +1,1094 @@
+[
+ {
+  "code": "ROC",
+  "city_ko": "로체스터",
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "in_home": true,
+  "airport_en": "Rochester International Airport",
+  "lat": 43.1189,
+  "lon": -77.6723,
+  "flights": 2,
+  "times": [
+   "16:38",
+   "21:29"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue (Dunkin' Livery) 1"
+  ]
+ },
+ {
+  "code": "BUF",
+  "city_ko": "버펄로",
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "in_home": true,
+  "airport_en": "Buffalo Niagara International Airport",
+  "lat": 42.9403,
+  "lon": -78.7297,
+  "flights": 2,
+  "times": [
+   "12:40",
+   "21:29"
+  ],
+  "aircraft": "CRJ-900/E175",
+  "operator": "Endeavor Air/Republic Airways",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "JetBlue 3"
+  ]
+ },
+ {
+  "code": "SYR",
+  "city_ko": "시러큐스",
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "in_home": true,
+  "airport_en": "Syracuse Hancock International Airport",
+  "lat": 43.1112,
+  "lon": -76.1063,
+  "flights": 2,
+  "times": [
+   "14:55",
+   "21:50"
+  ],
+  "aircraft": "E175/CRJ-900",
+  "operator": "Republic Airways/Endeavor Air",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "ITH",
+  "city_ko": "이타카",
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "in_home": true,
+  "airport_en": "Ithaca Tompkins International Airport",
+  "lat": 42.4911,
+  "lon": -76.4584,
+  "flights": 2,
+  "times": [
+   "11:00",
+   "20:59"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "LAS",
+  "city_ko": "라스베이거스",
+  "state_ko": "네바다",
+  "state": "NV",
+  "in_home": false,
+  "airport_en": "Las Vegas Harry Reid International Airport",
+  "lat": 36.0801,
+  "lon": -115.152,
+  "flights": 4,
+  "times": [
+   "07:15",
+   "11:27",
+   "16:59",
+   "20:59"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "JetBlue 2",
+   "American Airlines 2",
+   "JetBlue (First Mint Livery) 1"
+  ]
+ },
+ {
+  "code": "RDU",
+  "city_ko": "롤리·더럼",
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "in_home": false,
+  "airport_en": "Raleigh-Durham International Airport",
+  "lat": 35.8776,
+  "lon": -78.7874,
+  "flights": 4,
+  "times": [
+   "08:19",
+   "12:00",
+   "16:54",
+   "19:35"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "JetBlue 3",
+   "American Eagle 3",
+   "American Airlines 1"
+  ]
+ },
+ {
+  "code": "CLT",
+  "city_ko": "샬럿",
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "in_home": false,
+  "airport_en": "Charlotte Douglas International Airport",
+  "lat": 35.214,
+  "lon": -80.9431,
+  "flights": 3,
+  "times": [
+   "08:39",
+   "13:35",
+   "19:45"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air/SkyWest Airlines",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "American Airlines 5"
+  ]
+ },
+ {
+  "code": "MSY",
+  "city_ko": "뉴올리언스",
+  "state_ko": "루이지애나",
+  "state": "LA",
+  "in_home": false,
+  "airport_en": "New Orleans Louis Armstrong International Airport",
+  "lat": 29.9934,
+  "lon": -90.258,
+  "flights": 2,
+  "times": [
+   "07:30",
+   "16:34"
+  ],
+  "aircraft": "A320",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "BOS",
+  "city_ko": "보스턴",
+  "state_ko": "매사추세츠",
+  "state": "MA",
+  "in_home": false,
+  "airport_en": "Boston Logan International Airport",
+  "lat": 42.363,
+  "lon": -71.0064,
+  "flights": 3,
+  "times": [
+   "09:50",
+   "15:59",
+   "21:05"
+  ],
+  "aircraft": "E175/A220-100",
+  "operator": "Republic Airways/Delta Air Lines",
+  "mainline_flights": 11,
+  "other_airlines": [
+   "JetBlue 9",
+   "American Eagle 2"
+  ]
+ },
+ {
+  "code": "BGR",
+  "city_ko": "뱅고어",
+  "state_ko": "메인",
+  "state": "ME",
+  "in_home": false,
+  "airport_en": "Bangor International Airport",
+  "lat": 44.8074,
+  "lon": -68.8281,
+  "flights": 1,
+  "times": [
+   "13:06"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "PWM",
+  "city_ko": "포틀랜드(메인)",
+  "state_ko": "메인",
+  "state": "ME",
+  "in_home": false,
+  "airport_en": "Portland International Jetport",
+  "lat": 43.6462,
+  "lon": -70.3092,
+  "flights": 1,
+  "times": [
+   "11:00"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BZN",
+  "city_ko": "보즈먼",
+  "state_ko": "몬태나",
+  "state": "MT",
+  "in_home": false,
+  "airport_en": "Bozeman Yellowstone International Airport",
+  "lat": 45.7784,
+  "lon": -111.153,
+  "flights": 1,
+  "times": [
+   "09:26"
+  ],
+  "aircraft": "A220-100",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "MSP",
+  "city_ko": "미니애폴리스",
+  "state_ko": "미네소타",
+  "state": "MN",
+  "in_home": false,
+  "airport_en": "Minneapolis Saint Paul International Airport",
+  "lat": 44.882,
+  "lon": -93.2217,
+  "flights": 3,
+  "times": [
+   "07:00",
+   "11:54",
+   "18:50"
+  ],
+  "aircraft": "A220-100",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Sun Country Airlines 1"
+  ]
+ },
+ {
+  "code": "DTW",
+  "city_ko": "디트로이트",
+  "state_ko": "미시간",
+  "state": "MI",
+  "in_home": false,
+  "airport_en": "Detroit Metropolitan Wayne County Airport",
+  "lat": 42.2124,
+  "lon": -83.3533,
+  "flights": 4,
+  "times": [
+   "07:05",
+   "13:00",
+   "16:55",
+   "19:30"
+  ],
+  "aircraft": "CRJ-900/A220-100",
+  "operator": "Endeavor Air/Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "MCI",
+  "city_ko": "캔자스시티",
+  "state_ko": "미주리",
+  "state": "MO",
+  "in_home": false,
+  "airport_en": "Kansas City International Airport",
+  "lat": 39.2976,
+  "lon": -94.7139,
+  "flights": 1,
+  "times": [
+   "18:24"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BTV",
+  "city_ko": "벌링턴",
+  "state_ko": "버몬트",
+  "state": "VT",
+  "in_home": false,
+  "airport_en": "Burlington International Airport",
+  "lat": 44.4719,
+  "lon": -73.1532,
+  "flights": 2,
+  "times": [
+   "12:00",
+   "20:56"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ORF",
+  "city_ko": "노퍽",
+  "state_ko": "버지니아",
+  "state": "VA",
+  "in_home": false,
+  "airport_en": "Norfolk International Airport",
+  "lat": 36.8938,
+  "lon": -76.2007,
+  "flights": 2,
+  "times": [
+   "10:30",
+   "20:15"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "American Eagle 1"
+  ]
+ },
+ {
+  "code": "RIC",
+  "city_ko": "리치먼드",
+  "state_ko": "버지니아",
+  "state": "VA",
+  "in_home": false,
+  "airport_en": "Richmond Airport",
+  "lat": 37.509,
+  "lon": -77.3204,
+  "flights": 2,
+  "times": [
+   "10:06",
+   "15:00"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "DCA",
+  "city_ko": "워싱턴 DC(레이건)",
+  "state_ko": "버지니아",
+  "state": "VA",
+  "in_home": false,
+  "airport_en": "Washington Ronald Reagan National Airport",
+  "lat": 38.8521,
+  "lon": -77.0377,
+  "flights": 2,
+  "times": [
+   "13:50",
+   "20:20"
+  ],
+  "aircraft": "E175",
+  "operator": "Republic Airways",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "American Eagle 2",
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "IAD",
+  "city_ko": "워싱턴 DC(덜레스)",
+  "state_ko": "버지니아",
+  "state": "VA",
+  "in_home": false,
+  "airport_en": "Washington Dulles International Airport",
+  "lat": 38.9474,
+  "lon": -77.4599,
+  "flights": 1,
+  "times": [
+   "15:18"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "CHS",
+  "city_ko": "찰스턴",
+  "state_ko": "사우스캐롤라이나",
+  "state": "SC",
+  "in_home": false,
+  "airport_en": "Charleston International Airport",
+  "lat": 32.8986,
+  "lon": -80.0405,
+  "flights": 3,
+  "times": [
+   "09:23",
+   "13:35",
+   "17:50"
+  ],
+  "aircraft": "E175/CRJ-900",
+  "operator": "Republic Airways/Endeavor Air",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "JetBlue 2"
+  ]
+ },
+ {
+  "code": "PHX",
+  "city_ko": "피닉스",
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "in_home": false,
+  "airport_en": "Phoenix Sky Harbor International Airport",
+  "lat": 33.4343,
+  "lon": -112.011,
+  "flights": 3,
+  "times": [
+   "08:30",
+   "16:15",
+   "20:59"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 8,
+  "other_airlines": [
+   "American Airlines 6",
+   "JetBlue (First Mint Livery) 1",
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "PDX",
+  "city_ko": "포틀랜드",
+  "state_ko": "오리건",
+  "state": "OR",
+  "in_home": false,
+  "airport_en": "Portland International Airport",
+  "lat": 45.5887,
+  "lon": -122.597,
+  "flights": 1,
+  "times": [
+   "18:55"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Alaska Airlines 1"
+  ]
+ },
+ {
+  "code": "CMH",
+  "city_ko": "콜럼버스",
+  "state_ko": "오하이오",
+  "state": "OH",
+  "in_home": false,
+  "airport_en": "Columbus John Glenn International Airport",
+  "lat": 39.998,
+  "lon": -82.8918,
+  "flights": 2,
+  "times": [
+   "09:25",
+   "17:15"
+  ],
+  "aircraft": "E175",
+  "operator": "Republic Airways",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "American Eagle 2"
+  ]
+ },
+ {
+  "code": "CLE",
+  "city_ko": "클리블랜드",
+  "state_ko": "오하이오",
+  "state": "OH",
+  "in_home": false,
+  "airport_en": "Cleveland Hopkins International Airport",
+  "lat": 41.4103,
+  "lon": -81.8539,
+  "flights": 2,
+  "times": [
+   "08:05",
+   "15:22"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air/SkyWest Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "American Eagle 2",
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "SEA",
+  "city_ko": "시애틀",
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "in_home": false,
+  "airport_en": "Seattle Tacoma International Airport",
+  "lat": 47.4482,
+  "lon": -122.3112,
+  "flights": 4,
+  "times": [
+   "07:05",
+   "13:48",
+   "16:45",
+   "19:19"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "Alaska Airlines 4",
+   "EVA Air 1"
+  ]
+ },
+ {
+  "code": "SLC",
+  "city_ko": "솔트레이크시티",
+  "state_ko": "유타",
+  "state": "UT",
+  "in_home": false,
+  "airport_en": "Salt Lake City International Airport",
+  "lat": 40.7884,
+  "lon": -111.977,
+  "flights": 5,
+  "times": [
+   "06:00",
+   "09:00",
+   "15:55",
+   "17:40",
+   "20:05"
+  ],
+  "aircraft": "A321neo/B737-900ER/B767-300ER",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "IND",
+  "city_ko": "인디애나폴리스",
+  "state_ko": "인디애나",
+  "state": "IN",
+  "in_home": false,
+  "airport_en": "Indianapolis International Airport",
+  "lat": 39.7173,
+  "lon": -86.2946,
+  "flights": 2,
+  "times": [
+   "09:30",
+   "19:29"
+  ],
+  "aircraft": "E175/CRJ-900",
+  "operator": "Republic Airways/Endeavor Air",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "American Eagle 2"
+  ]
+ },
+ {
+  "code": "ORD",
+  "city_ko": "시카고(오헤어)",
+  "state_ko": "일리노이",
+  "state": "IL",
+  "in_home": false,
+  "airport_en": "Chicago O'Hare International Airport",
+  "lat": 41.9781,
+  "lon": -87.9058,
+  "flights": 3,
+  "times": [
+   "09:59",
+   "15:45",
+   "19:20"
+  ],
+  "aircraft": "CRJ-900/E175",
+  "operator": "Endeavor Air/Republic Airways",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "American Airlines 3",
+   "American Airlines (Retro Livery) 1"
+  ]
+ },
+ {
+  "code": "ATL",
+  "city_ko": "애틀랜타",
+  "state_ko": "조지아",
+  "state": "GA",
+  "in_home": false,
+  "airport_en": "Atlanta Hartsfield-Jackson International Airport",
+  "lat": 33.6367,
+  "lon": -84.428,
+  "flights": 10,
+  "times": [
+   "06:00",
+   "06:35",
+   "08:20",
+   "09:00",
+   "12:55",
+   "14:00",
+   "15:56",
+   "17:43",
+   "18:24",
+   "20:59"
+  ],
+  "aircraft": "B737-900ER/A330-900neo/B767-400ER",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "JetBlue 4"
+  ]
+ },
+ {
+  "code": "SAV",
+  "city_ko": "서배너",
+  "state_ko": "조지아",
+  "state": "GA",
+  "in_home": false,
+  "airport_en": "Savannah Hilton Head International Airport",
+  "lat": 32.1276,
+  "lon": -81.2021,
+  "flights": 3,
+  "times": [
+   "08:30",
+   "13:55",
+   "17:59"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "LAX",
+  "city_ko": "로스앤젤레스",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Los Angeles International Airport",
+  "lat": 33.9425,
+  "lon": -118.407,
+  "flights": 9,
+  "times": [
+   "07:00",
+   "08:00",
+   "09:00",
+   "10:00",
+   "11:10",
+   "15:15",
+   "16:15",
+   "17:30",
+   "19:05"
+  ],
+  "aircraft": "A330-300/B767-300ER/B767-400ER/B757-200/A330-900neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 21,
+  "other_airlines": [
+   "JetBlue 11",
+   "American Airlines 10"
+  ]
+ },
+ {
+  "code": "SFO",
+  "city_ko": "샌프란시스코",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Francisco International Airport",
+  "lat": 37.619,
+  "lon": -122.374,
+  "flights": 5,
+  "times": [
+   "07:05",
+   "09:00",
+   "15:45",
+   "17:25",
+   "19:15"
+  ],
+  "aircraft": "B767-300ER/B757-200",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 12,
+  "other_airlines": [
+   "JetBlue 6",
+   "Alaska Airlines 3",
+   "American Airlines 3"
+  ]
+ },
+ {
+  "code": "SAN",
+  "city_ko": "샌디에이고",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Diego International Airport",
+  "lat": 32.7336,
+  "lon": -117.189,
+  "flights": 3,
+  "times": [
+   "08:45",
+   "17:30",
+   "20:41"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Alaska Airlines 2",
+   "JetBlue 2"
+  ]
+ },
+ {
+  "code": "CVG",
+  "city_ko": "신시내티",
+  "state_ko": "켄터키",
+  "state": "KY",
+  "in_home": false,
+  "airport_en": "Cincinnati Northern Kentucky International Airport",
+  "lat": 39.0488,
+  "lon": -84.6678,
+  "flights": 2,
+  "times": [
+   "10:50",
+   "19:45"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "SkyWest Airlines/Endeavor Air",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "American Eagle 1"
+  ]
+ },
+ {
+  "code": "DEN",
+  "city_ko": "덴버",
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "in_home": false,
+  "airport_en": "Denver International Airport",
+  "lat": 39.8588,
+  "lon": -104.6739,
+  "flights": 2,
+  "times": [
+   "08:20",
+   "19:57"
+  ],
+  "aircraft": "B737-900ER/A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "BNA",
+  "city_ko": "내슈빌",
+  "state_ko": "테네시",
+  "state": "TN",
+  "in_home": false,
+  "airport_en": "Nashville International Airport",
+  "lat": 36.1245,
+  "lon": -86.6781,
+  "flights": 3,
+  "times": [
+   "08:30",
+   "14:58",
+   "18:24"
+  ],
+  "aircraft": "E175/CRJ-900",
+  "operator": "Republic Airways/Endeavor Air",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "American Eagle 2"
+  ]
+ },
+ {
+  "code": "AUS",
+  "city_ko": "오스틴",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Austin Bergstrom International Airport",
+  "lat": 30.1945,
+  "lon": -97.6698,
+  "flights": 3,
+  "times": [
+   "07:00",
+   "12:57",
+   "18:30"
+  ],
+  "aircraft": "A320",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "American Airlines 3"
+  ]
+ },
+ {
+  "code": "DFW",
+  "city_ko": "댈러스(포트워스)",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Dallas Fort Worth International Airport",
+  "lat": 32.8968,
+  "lon": -97.0379,
+  "flights": 1,
+  "times": [
+   "17:50"
+  ],
+  "aircraft": "A220-100",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "American Airlines 5"
+  ]
+ },
+ {
+  "code": "SAT",
+  "city_ko": "샌안토니오",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "San Antonio International Airport",
+  "lat": 29.5337,
+  "lon": -98.4697,
+  "flights": 1,
+  "times": [
+   "08:25"
+  ],
+  "aircraft": "A220-100",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "PIT",
+  "city_ko": "피츠버그",
+  "state_ko": "펜실베이니아",
+  "state": "PA",
+  "in_home": false,
+  "airport_en": "Pittsburgh International Airport",
+  "lat": 40.4915,
+  "lon": -80.2328,
+  "flights": 2,
+  "times": [
+   "14:20",
+   "20:25"
+  ],
+  "aircraft": "E175/CRJ-900",
+  "operator": "Republic Airways/Endeavor Air",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "JetBlue (Dominican Republic Livery) 1",
+   "American Eagle 1",
+   "American Airlines 1"
+  ]
+ },
+ {
+  "code": "MCO",
+  "city_ko": "올랜도",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Orlando International Airport",
+  "lat": 28.4294,
+  "lon": -81.3089,
+  "flights": 6,
+  "times": [
+   "07:00",
+   "09:10",
+   "11:19",
+   "13:00",
+   "15:54",
+   "19:24"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 8,
+  "other_airlines": [
+   "JetBlue 8"
+  ]
+ },
+ {
+  "code": "MIA",
+  "city_ko": "마이애미",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Miami International Airport",
+  "lat": 25.7932,
+  "lon": -80.2905,
+  "flights": 5,
+  "times": [
+   "07:15",
+   "11:15",
+   "13:22",
+   "15:32",
+   "19:45"
+  ],
+  "aircraft": "B737-900ER",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "American Airlines 7"
+  ]
+ },
+ {
+  "code": "FLL",
+  "city_ko": "포트로더데일",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Fort Lauderdale Hollywood International Airport",
+  "lat": 26.0726,
+  "lon": -80.1527,
+  "flights": 5,
+  "times": [
+   "07:30",
+   "11:20",
+   "15:40",
+   "17:35",
+   "19:59"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "JetBlue 9"
+  ]
+ },
+ {
+  "code": "JAX",
+  "city_ko": "잭슨빌",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Jacksonville International Airport",
+  "lat": 30.494,
+  "lon": -81.6878,
+  "flights": 4,
+  "times": [
+   "07:30",
+   "11:34",
+   "14:50",
+   "18:59"
+  ],
+  "aircraft": "CRJ-900/A220-100",
+  "operator": "Endeavor Air/Delta Air Lines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "JetBlue 3"
+  ]
+ },
+ {
+  "code": "TPA",
+  "city_ko": "탬파",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Tampa International Airport",
+  "lat": 27.9755,
+  "lon": -82.5332,
+  "flights": 3,
+  "times": [
+   "07:30",
+   "11:45",
+   "19:59"
+  ],
+  "aircraft": "A321neo/B737-900ER",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "JetBlue 2"
+  ]
+ },
+ {
+  "code": "DJT",
+  "city_ko": "웨스트팜비치",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "West Palm Beach Donald J. Trump International Airport",
+  "lat": 26.6832,
+  "lon": -80.0955,
+  "flights": 2,
+  "times": [
+   "07:00",
+   "15:16"
+  ],
+  "aircraft": "B737-900ER",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "JetBlue 5"
+  ]
+ },
+ {
+  "code": "RSW",
+  "city_ko": "포트마이어스",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Southwest Florida International Airport",
+  "lat": 26.5362,
+  "lon": -81.7551,
+  "flights": 2,
+  "times": [
+   "07:30",
+   "15:50"
+  ],
+  "aircraft": "A220-100",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "JetBlue 2",
+   "JetBlue (Boston Red Sox Livery) 1"
+  ]
+ },
+ {
+  "code": "SRQ",
+  "city_ko": "새러소타",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Sarasota Bradenton International Airport",
+  "lat": 27.3943,
+  "lon": -82.5537,
+  "flights": 1,
+  "times": [
+   "09:15"
+  ],
+  "aircraft": "CRJ-900",
+  "operator": "Endeavor Air",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "HNL",
+  "city_ko": "호놀룰루",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": false,
+  "airport_en": "Honolulu International Airport",
+  "lat": 21.3187,
+  "lon": -157.922,
+  "flights": 1,
+  "times": [
+   "10:10"
+  ],
+  "aircraft": "B767-300ER",
+  "operator": "Delta Air Lines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Hawaiian Airlines 1"
+  ]
+ }
+]
