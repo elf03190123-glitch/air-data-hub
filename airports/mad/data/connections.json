@@ -1,0 +1,1543 @@
+[
+ {
+  "code": "PMI",
+  "city_ko": "팔마데마요르카",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Palma de Mallorca Airport",
+  "lat": 39.5492,
+  "lon": 2.7394,
+  "flights": 13,
+  "times": [
+   "06:00",
+   "07:00",
+   "07:10",
+   "07:50",
+   "11:25",
+   "12:30",
+   "15:50",
+   "17:55",
+   "19:30",
+   "20:00",
+   "20:30",
+   "21:40",
+   "23:40"
+  ],
+  "aircraft": "A320/A321neo",
+  "operator": "Iberia Express/Iberia",
+  "mainline_flights": 14,
+  "other_airlines": [
+   "Ryanair 6",
+   "Air Europa 3",
+   "Air Europa (40 Años Sticker) 2",
+   "Air Europa (Barranquilla Sticker) 2",
+   "Wizz Air 1"
+  ]
+ },
+ {
+  "code": "TFN",
+  "city_ko": "테네리페(북)",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Tenerife North Airport",
+  "lat": 28.4827,
+  "lon": -16.3415,
+  "flights": 11,
+  "times": [
+   "06:20",
+   "07:05",
+   "08:40",
+   "11:30",
+   "12:10",
+   "13:35",
+   "14:35",
+   "16:00",
+   "18:40",
+   "19:10",
+   "20:50"
+  ],
+  "aircraft": "A321neo/A320",
+  "operator": "Iberia Express",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "Binter Canarias 4",
+   "Air Europa 4",
+   "Air Europa (Barranquilla Sticker) 1"
+  ]
+ },
+ {
+  "code": "LPA",
+  "city_ko": "그란카나리아",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Gran Canaria Airport",
+  "lat": 27.9319,
+  "lon": -15.3865,
+  "flights": 10,
+  "times": [
+   "06:20",
+   "08:40",
+   "10:20",
+   "11:50",
+   "13:40",
+   "16:00",
+   "17:35",
+   "18:55",
+   "21:00",
+   "22:35"
+  ],
+  "aircraft": "A321neo/A320",
+  "operator": "Iberia Express/Iberia",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "Air Europa 5",
+   "Binter Canarias 4"
+  ]
+ },
+ {
+  "code": "BCN",
+  "city_ko": "바르셀로나",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Barcelona El Prat Airport",
+  "lat": 41.2971,
+  "lon": 2.0785,
+  "flights": 9,
+  "times": [
+   "07:05",
+   "08:25",
+   "11:25",
+   "13:00",
+   "15:50",
+   "18:00",
+   "19:10",
+   "20:00",
+   "21:40"
+  ],
+  "aircraft": "A320neo/A320/A321",
+  "operator": "Iberia",
+  "mainline_flights": 6,
+  "other_airlines": [
+   "Air Europa 3",
+   "Volotea 2",
+   "Vueling 1"
+  ]
+ },
+ {
+  "code": "MLN",
+  "city_ko": "멜리야",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Melilla Airport",
+  "lat": 35.2798,
+  "lon": -2.9562,
+  "flights": 5,
+  "times": [
+   "07:40",
+   "09:30",
+   "11:15",
+   "12:35",
+   "19:30"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Nostrum/Mel Air",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "TFS",
+  "city_ko": "테네리페(남)",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Tenerife South Airport",
+  "lat": 28.0445,
+  "lon": -16.5724,
+  "flights": 5,
+  "times": [
+   "06:25",
+   "11:50",
+   "16:55",
+   "16:55",
+   "23:05"
+  ],
+  "aircraft": "A320/A321neo",
+  "operator": "Iberia Express",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "XRY",
+  "city_ko": "헤레스",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Jerez Airport",
+  "lat": 36.7446,
+  "lon": -6.0601,
+  "flights": 5,
+  "times": [
+   "07:30",
+   "11:45",
+   "15:45",
+   "18:55",
+   "19:40"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ACE",
+  "city_ko": "란사로테",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Lanzarote Airport",
+  "lat": 28.9455,
+  "lon": -13.6052,
+  "flights": 4,
+  "times": [
+   "08:45",
+   "13:45",
+   "15:45",
+   "22:35"
+  ],
+  "aircraft": "A321neo/A320",
+  "operator": "Iberia Express",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Ryanair 2",
+   "Air Europa 1"
+  ]
+ },
+ {
+  "code": "AGP",
+  "city_ko": "말라가",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Malaga Costa Del Sol Airport",
+  "lat": 36.68,
+  "lon": -4.4959,
+  "flights": 4,
+  "times": [
+   "07:10",
+   "11:25",
+   "15:40",
+   "17:20"
+  ],
+  "aircraft": "CRJ-1000/A321neo/A319",
+  "operator": "Air Nostrum/Iberia Express/Iberia",
+  "mainline_flights": 11,
+  "other_airlines": [
+   "Air Europa 4",
+   "Ryanair 2",
+   "Volotea 1",
+   "flyplus Airlines 1",
+   "Wizz Air 1",
+   "Air Europa (Barranquilla Sticker) 1",
+   "Iberia Regional (Reserva La Rioja Livery) 1"
+  ]
+ },
+ {
+  "code": "BIO",
+  "city_ko": "빌바오",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Bilbao Airport",
+  "lat": 43.3011,
+  "lon": -2.9106,
+  "flights": 4,
+  "times": [
+   "07:25",
+   "15:50",
+   "19:45",
+   "22:10"
+  ],
+  "aircraft": "A320/A320neo/A319/A321",
+  "operator": "Iberia",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "Air Europa 4",
+   "flyplus Airlines 1"
+  ]
+ },
+ {
+  "code": "IBZ",
+  "city_ko": "이비사",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Ibiza Airport",
+  "lat": 38.8728,
+  "lon": 1.3731,
+  "flights": 4,
+  "times": [
+   "07:10",
+   "11:35",
+   "14:05",
+   "19:45"
+  ],
+  "aircraft": "A321neo/A320",
+  "operator": "Iberia Express",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Ryanair 1",
+   "Air Europa 1"
+  ]
+ },
+ {
+  "code": "MAH",
+  "city_ko": "메노르카",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Mahon Menorca Airport",
+  "lat": 39.8626,
+  "lon": 4.2186,
+  "flights": 3,
+  "times": [
+   "07:10",
+   "11:35",
+   "20:15"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "VGO",
+  "city_ko": "비고",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Vigo Peinador Airport",
+  "lat": 42.2318,
+  "lon": -8.6268,
+  "flights": 3,
+  "times": [
+   "07:10",
+   "11:30",
+   "22:15"
+  ],
+  "aircraft": "A320/A320neo/CRJ-1000",
+  "operator": "Iberia/Air Nostrum",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "Air Europa 3",
+   "Iberia Regional (Aralleida Stickers) 1",
+   "Air Europa (Barranquilla Sticker) 1"
+  ]
+ },
+ {
+  "code": "SDR",
+  "city_ko": "산탄데르",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Santander Airport",
+  "lat": 43.4271,
+  "lon": -3.82,
+  "flights": 3,
+  "times": [
+   "07:35",
+   "15:50",
+   "19:50"
+  ],
+  "aircraft": "CRJ-1000/A320",
+  "operator": "Air Nostrum/Iberia",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Volotea 1"
+  ]
+ },
+ {
+  "code": "SVQ",
+  "city_ko": "세비야",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Seville San Pablo Airport",
+  "lat": 37.4179,
+  "lon": -5.8928,
+  "flights": 3,
+  "times": [
+   "07:20",
+   "11:30",
+   "19:50"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Volotea 2",
+   "Wizz Air 2",
+   "Air Europa 2",
+   "Air Europa (SkyTeam Livery) 1"
+  ]
+ },
+ {
+  "code": "FUE",
+  "city_ko": "푸에르테벤투라",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Fuerteventura Airport",
+  "lat": 28.4527,
+  "lon": -13.8637,
+  "flights": 3,
+  "times": [
+   "07:15",
+   "11:25",
+   "21:00"
+  ],
+  "aircraft": "A320",
+  "operator": "Iberia Express",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "GRX",
+  "city_ko": "그라나다",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Granada Federico Garcia Lorca Airport",
+  "lat": 37.1887,
+  "lon": -3.7774,
+  "flights": 2,
+  "times": [
+   "12:05",
+   "14:25"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Iberia Regional (Cantabria Livery) 1",
+   "Volotea 1"
+  ]
+ },
+ {
+  "code": "VLC",
+  "city_ko": "발렌시아",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Valencia Airport",
+  "lat": 39.4893,
+  "lon": -0.4816,
+  "flights": 2,
+  "times": [
+   "08:00",
+   "23:00"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Air Europa 2",
+   "Iberia Regional (Valencia floods Livery) 1"
+  ]
+ },
+ {
+  "code": "EAS",
+  "city_ko": "산세바스티안",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "San Sebastian Airport",
+  "lat": 43.3565,
+  "lon": -1.7906,
+  "flights": 2,
+  "times": [
+   "11:50",
+   "19:40"
+  ],
+  "aircraft": "A319",
+  "operator": "Iberia",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "LEI",
+  "city_ko": "알메리아",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Almeria Airport",
+  "lat": 36.8439,
+  "lon": -2.3701,
+  "flights": 2,
+  "times": [
+   "07:40",
+   "19:55"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Iberia Regional (Destino Castellon Livery) 1"
+  ]
+ },
+ {
+  "code": "PNA",
+  "city_ko": "팜플로나",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Pamplona Airport",
+  "lat": 42.77,
+  "lon": -1.6463,
+  "flights": 2,
+  "times": [
+   "07:55",
+   "16:10"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Iberia Regional (100 milliones de pasajeros) 1"
+  ]
+ },
+ {
+  "code": "SPC",
+  "city_ko": "라팔마",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "La Palma Airport",
+  "lat": 28.6265,
+  "lon": -17.7556,
+  "flights": 1,
+  "times": [
+   "11:30"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Iberia Express",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BJZ",
+  "city_ko": "바다호스",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Badajoz Airport",
+  "lat": 38.8913,
+  "lon": -6.8213,
+  "flights": 1,
+  "times": [
+   "17:55"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "OVD",
+  "city_ko": "아스투리아스",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Asturias Airport",
+  "lat": 43.5636,
+  "lon": -6.0346,
+  "flights": 1,
+  "times": [
+   "07:25"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "Iberia Regional (Reserva La Rioja Livery) 2",
+   "Air Europa 2",
+   "Wizz Air 1"
+  ]
+ },
+ {
+  "code": "LCG",
+  "city_ko": "아코루냐",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "A Coruna Airport",
+  "lat": 43.3021,
+  "lon": -8.3773,
+  "flights": 1,
+  "times": [
+   "22:20"
+  ],
+  "aircraft": "A321",
+  "operator": "Iberia",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Air Europa 4",
+   "Volotea 1",
+   "Iberia Regional (Destino Castellon Livery) 1",
+   "Iberia (Disneyland Paris Livery) 1"
+  ]
+ },
+ {
+  "code": "LEU",
+  "city_ko": "안도라·라세우",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Andorra La Seu de Urgel Airport",
+  "lat": 42.3406,
+  "lon": 1.4103,
+  "flights": 1,
+  "times": [
+   "14:45"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ALC",
+  "city_ko": "알리칸테",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Alicante Airport",
+  "lat": 38.2822,
+  "lon": -0.5582,
+  "flights": 1,
+  "times": [
+   "07:20"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Air Europa 2",
+   "Iberia Regional (Cantabria Livery) 1"
+  ]
+ },
+ {
+  "code": "CDT",
+  "city_ko": "카스테욘",
+  "state_ko": "스페인",
+  "state": "ES",
+  "in_home": true,
+  "airport_en": "Castellon Costa Azahar Airport",
+  "lat": 40.2097,
+  "lon": 0.0697,
+  "flights": 1,
+  "times": [
+   "16:00"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ATH",
+  "city_ko": "아테네",
+  "state_ko": "그리스",
+  "state": "GR",
+  "in_home": false,
+  "airport_en": "Athens Eleftherios Venizelos",
+  "lat": 37.9364,
+  "lon": 23.9445,
+  "flights": 3,
+  "times": [
+   "10:35",
+   "20:45",
+   "21:25"
+  ],
+  "aircraft": "A320neo/A321neo",
+  "operator": "Iberia/Iberia Express",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Aegean Airlines 2",
+   "SKY express 1"
+  ]
+ },
+ {
+  "code": "AMS",
+  "city_ko": "암스테르담",
+  "state_ko": "네덜란드",
+  "state": "NL",
+  "in_home": false,
+  "airport_en": "Amsterdam Schiphol Airport",
+  "lat": 52.3086,
+  "lon": 4.7639,
+  "flights": 3,
+  "times": [
+   "12:20",
+   "16:10",
+   "19:35"
+  ],
+  "aircraft": "CRJ-1000/A320",
+  "operator": "Air Nostrum/Iberia",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "KLM 6",
+   "Air Europa 2",
+   "Iberia (Oneworld Livery) 1"
+  ]
+ },
+ {
+  "code": "OSL",
+  "city_ko": "오슬로",
+  "state_ko": "노르웨이",
+  "state": "NO",
+  "in_home": false,
+  "airport_en": "Oslo Gardermoen Airport",
+  "lat": 60.1997,
+  "lon": 11.1024,
+  "flights": 1,
+  "times": [
+   "07:00"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Norwegian 1"
+  ]
+ },
+ {
+  "code": "TOS",
+  "city_ko": "트롬쇠",
+  "state_ko": "노르웨이",
+  "state": "NO",
+  "in_home": false,
+  "airport_en": "Tromso Airport",
+  "lat": 69.6833,
+  "lon": 18.9189,
+  "flights": 1,
+  "times": [
+   "08:25"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "CPH",
+  "city_ko": "코펜하겐",
+  "state_ko": "덴마크",
+  "state": "DK",
+  "in_home": false,
+  "airport_en": "Copenhagen Airport",
+  "lat": 55.617,
+  "lon": 12.6456,
+  "flights": 1,
+  "times": [
+   "11:25"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "SAS 1",
+   "Norwegian (N.F.S. Gruntvig Livery) 1"
+  ]
+ },
+ {
+  "code": "MUC",
+  "city_ko": "뮌헨",
+  "state_ko": "독일",
+  "state": "DE",
+  "in_home": false,
+  "airport_en": "Munich Airport",
+  "lat": 48.3538,
+  "lon": 11.7861,
+  "flights": 3,
+  "times": [
+   "08:50",
+   "16:20",
+   "20:00"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Lufthansa 2",
+   "Air Europa 2"
+  ]
+ },
+ {
+  "code": "DUS",
+  "city_ko": "뒤셀도르프",
+  "state_ko": "독일",
+  "state": "DE",
+  "in_home": false,
+  "airport_en": "Dusseldorf Airport",
+  "lat": 51.2895,
+  "lon": 6.7668,
+  "flights": 2,
+  "times": [
+   "08:45",
+   "12:30"
+  ],
+  "aircraft": "A320neo/CRJ-1000",
+  "operator": "Iberia/Air Nostrum",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Iberia Regional (Destino Castellon Livery) 1",
+   "Eurowings 1",
+   "Air Europa (Barranquilla Sticker) 1",
+   "Air Europa 1"
+  ]
+ },
+ {
+  "code": "FRA",
+  "city_ko": "프랑크푸르트",
+  "state_ko": "독일",
+  "state": "DE",
+  "in_home": false,
+  "airport_en": "Frankfurt Airport",
+  "lat": 50.0378,
+  "lon": 8.5558,
+  "flights": 2,
+  "times": [
+   "08:40",
+   "16:05"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 5,
+  "other_airlines": [
+   "Lufthansa 2",
+   "Air Europa 2",
+   "Iberia Regional (Aralleida Stickers) 1"
+  ]
+ },
+ {
+  "code": "HAM",
+  "city_ko": "함부르크",
+  "state_ko": "독일",
+  "state": "DE",
+  "in_home": false,
+  "airport_en": "Hamburg Airport",
+  "lat": 53.6304,
+  "lon": 9.9882,
+  "flights": 2,
+  "times": [
+   "12:10",
+   "19:45"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BER",
+  "city_ko": "베를린",
+  "state_ko": "독일",
+  "state": "DE",
+  "in_home": false,
+  "airport_en": "Berlin Brandenburg Airport",
+  "lat": 52.3629,
+  "lon": 13.5037,
+  "flights": 1,
+  "times": [
+   "20:05"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Iberia (Cantabria Infinita Sticker) 2"
+  ]
+ },
+ {
+  "code": "RAK",
+  "city_ko": "마라케시",
+  "state_ko": "모로코",
+  "state": "MA",
+  "in_home": false,
+  "airport_en": "Marrakesh Menara Airport",
+  "lat": 31.6069,
+  "lon": -8.0363,
+  "flights": 1,
+  "times": [
+   "11:50"
+  ],
+  "aircraft": "A321neo",
+  "operator": "Iberia Express",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Ryanair 2"
+  ]
+ },
+ {
+  "code": "CMN",
+  "city_ko": "카사블랑카",
+  "state_ko": "모로코",
+  "state": "MA",
+  "in_home": false,
+  "airport_en": "Casablanca Mohammed V International Airport",
+  "lat": 33.3675,
+  "lon": -7.59,
+  "flights": 1,
+  "times": [
+   "11:10"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Royal Air Maroc 2",
+   "Air Arabia 1"
+  ]
+ },
+ {
+  "code": "TNG",
+  "city_ko": "탕헤르",
+  "state_ko": "모로코",
+  "state": "MA",
+  "in_home": false,
+  "airport_en": "Tangier Ibn Battouta Airport",
+  "lat": 35.7269,
+  "lon": -5.9169,
+  "flights": 1,
+  "times": [
+   "11:25"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Air Arabia 1",
+   "Ryanair 1"
+  ]
+ },
+ {
+  "code": "BRU",
+  "city_ko": "브뤼셀",
+  "state_ko": "벨기에",
+  "state": "BE",
+  "in_home": false,
+  "airport_en": "Brussels Airport",
+  "lat": 50.9014,
+  "lon": 4.4844,
+  "flights": 4,
+  "times": [
+   "09:05",
+   "12:20",
+   "16:35",
+   "20:10"
+  ],
+  "aircraft": "A320/A320neo/A321",
+  "operator": "Iberia",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Air Europa 2",
+   "Brussels Airlines 1"
+  ]
+ },
+ {
+  "code": "DSS",
+  "city_ko": "다카르",
+  "state_ko": "세네갈",
+  "state": "SN",
+  "in_home": false,
+  "airport_en": "Dakar Blaise Diagne International Airport",
+  "lat": 14.6711,
+  "lon": -17.0669,
+  "flights": 1,
+  "times": [
+   "18:00"
+  ],
+  "aircraft": "A321",
+  "operator": "Iberia",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "GVA",
+  "city_ko": "제네바",
+  "state_ko": "스위스",
+  "state": "CH",
+  "in_home": false,
+  "airport_en": "Geneva International Airport",
+  "lat": 46.2381,
+  "lon": 6.109,
+  "flights": 6,
+  "times": [
+   "07:10",
+   "09:45",
+   "11:25",
+   "15:55",
+   "18:00",
+   "20:20"
+  ],
+  "aircraft": "A320neo/A320/CRJ-1000",
+  "operator": "Iberia/Air Nostrum",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Privilege Style 2",
+   "easyJet 1"
+  ]
+ },
+ {
+  "code": "ZRH",
+  "city_ko": "취리히",
+  "state_ko": "스위스",
+  "state": "CH",
+  "in_home": false,
+  "airport_en": "Zurich Airport",
+  "lat": 47.4647,
+  "lon": 8.5492,
+  "flights": 4,
+  "times": [
+   "08:45",
+   "11:50",
+   "16:35",
+   "20:10"
+  ],
+  "aircraft": "A320neo/A321",
+  "operator": "Iberia",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Swiss 1",
+   "Air Europa 1",
+   "Helvetic Airways (1600th E-jet sticker) 1",
+   "Air Europa (SkyTeam Livery) 1"
+  ]
+ },
+ {
+  "code": "DUB",
+  "city_ko": "더블린",
+  "state_ko": "아일랜드",
+  "state": "IE",
+  "in_home": false,
+  "airport_en": "Dublin Airport",
+  "lat": 53.4278,
+  "lon": -6.2553,
+  "flights": 1,
+  "times": [
+   "16:10"
+  ],
+  "aircraft": "A320",
+  "operator": "Iberia Express",
+  "mainline_flights": 6,
+  "other_airlines": [
+   "Ryanair 3",
+   "Aer Lingus 2",
+   "VistaJet 1"
+  ]
+ },
+ {
+  "code": "LHR",
+  "city_ko": "런던(히스로)",
+  "state_ko": "영국",
+  "state": "GB",
+  "in_home": false,
+  "airport_en": "London Heathrow Airport",
+  "lat": 51.4716,
+  "lon": -0.4671,
+  "flights": 8,
+  "times": [
+   "06:45",
+   "07:40",
+   "09:00",
+   "13:20",
+   "15:05",
+   "15:50",
+   "16:45",
+   "17:20"
+  ],
+  "aircraft": "A320neo/A330-200",
+  "operator": "Iberia",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "British Airways 7"
+  ]
+ },
+ {
+  "code": "VIE",
+  "city_ko": "빈",
+  "state_ko": "오스트리아",
+  "state": "AT",
+  "in_home": false,
+  "airport_en": "Vienna International Airport",
+  "lat": 48.1103,
+  "lon": 16.5697,
+  "flights": 4,
+  "times": [
+   "08:40",
+   "12:00",
+   "16:00",
+   "19:55"
+  ],
+  "aircraft": "A320neo/A321/A320",
+  "operator": "Iberia",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Lauda Europe 1"
+  ]
+ },
+ {
+  "code": "FCO",
+  "city_ko": "로마(피우미치노)",
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "in_home": false,
+  "airport_en": "Rome Leonardo da Vinci Fiumicino Airport",
+  "lat": 41.8045,
+  "lon": 12.2508,
+  "flights": 5,
+  "times": [
+   "08:45",
+   "11:30",
+   "13:05",
+   "15:45",
+   "21:50"
+  ],
+  "aircraft": "A321/A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 14,
+  "other_airlines": [
+   "Ryanair 4",
+   "Wizz Air 3",
+   "ITA Airways 3",
+   "Air Europa 3",
+   "Iberia (Disneyland Paris Livery) 1"
+  ]
+ },
+ {
+  "code": "LIN",
+  "city_ko": "밀라노(리나테)",
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "in_home": false,
+  "airport_en": "Milan Linate Airport",
+  "lat": 45.4451,
+  "lon": 9.2767,
+  "flights": 4,
+  "times": [
+   "08:45",
+   "11:50",
+   "17:30",
+   "20:50"
+  ],
+  "aircraft": "A320neo/A320",
+  "operator": "Iberia",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "MXP",
+  "city_ko": "밀라노(말펜사)",
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "in_home": false,
+  "airport_en": "Milan Malpensa Airport",
+  "lat": 45.6306,
+  "lon": 8.7281,
+  "flights": 3,
+  "times": [
+   "07:15",
+   "11:25",
+   "16:10"
+  ],
+  "aircraft": "A320/A321/A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "Wizz Air 3",
+   "Ryanair 3",
+   "Air Europa 2",
+   "Air Europa (40 Años Sticker) 1"
+  ]
+ },
+ {
+  "code": "VCE",
+  "city_ko": "베네치아",
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "in_home": false,
+  "airport_en": "Venice Marco Polo Airport",
+  "lat": 45.5053,
+  "lon": 12.3519,
+  "flights": 3,
+  "times": [
+   "08:55",
+   "16:30",
+   "21:30"
+  ],
+  "aircraft": "A320neo/A321",
+  "operator": "Iberia",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Air Europa 2",
+   "Ryanair 1",
+   "Wizz Air 1"
+  ]
+ },
+ {
+  "code": "BLQ",
+  "city_ko": "볼로냐",
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "in_home": false,
+  "airport_en": "Bologna Guglielmo Marconi Airport",
+  "lat": 44.5354,
+  "lon": 11.2887,
+  "flights": 3,
+  "times": [
+   "09:10",
+   "15:50",
+   "21:20"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Nortea Jets 1",
+   "Ryanair 1"
+  ]
+ },
+ {
+  "code": "NAP",
+  "city_ko": "나폴리",
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "in_home": false,
+  "airport_en": "Naples Airport",
+  "lat": 40.886,
+  "lon": 14.2908,
+  "flights": 2,
+  "times": [
+   "11:45",
+   "19:55"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Ryanair 2",
+   "Wizz Air 1"
+  ]
+ },
+ {
+  "code": "PRG",
+  "city_ko": "프라하",
+  "state_ko": "체코",
+  "state": "CZ",
+  "in_home": false,
+  "airport_en": "Prague Vaclav Havel Airport",
+  "lat": 50.1008,
+  "lon": 14.26,
+  "flights": 2,
+  "times": [
+   "08:40",
+   "16:00"
+  ],
+  "aircraft": "A321",
+  "operator": "Iberia",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Ryanair 2",
+   "Smartwings 1"
+  ]
+ },
+ {
+  "code": "LIS",
+  "city_ko": "리스본",
+  "state_ko": "포르투갈",
+  "state": "PT",
+  "in_home": false,
+  "airport_en": "Lisbon Humberto Delgado Airport",
+  "lat": 38.7813,
+  "lon": -9.1359,
+  "flights": 4,
+  "times": [
+   "11:25",
+   "15:40",
+   "17:40",
+   "23:00"
+  ],
+  "aircraft": "A321/A320/A320neo/CRJ-1000",
+  "operator": "Iberia/Air Nostrum",
+  "mainline_flights": 15,
+  "other_airlines": [
+   "Air Europa 4",
+   "TAP Air Portugal 4",
+   "easyJet 3",
+   "TAP Express 2",
+   "Ryanair 1",
+   "Iberia Regional (Valencia floods Livery) 1"
+  ]
+ },
+ {
+  "code": "OPO",
+  "city_ko": "포르투",
+  "state_ko": "포르투갈",
+  "state": "PT",
+  "in_home": false,
+  "airport_en": "Porto Francisco de Sa Carneiro Airport",
+  "lat": 41.2476,
+  "lon": -8.6811,
+  "flights": 3,
+  "times": [
+   "07:20",
+   "11:25",
+   "15:40"
+  ],
+  "aircraft": "CRJ-1000/A320",
+  "operator": "Air Nostrum/Iberia",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Air Europa 4",
+   "Ryanair 2",
+   "Iberia (Oneworld Livery) 1"
+  ]
+ },
+ {
+  "code": "ORY",
+  "city_ko": "파리(오를리)",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Paris Orly Airport",
+  "lat": 48.7233,
+  "lon": 2.3797,
+  "flights": 8,
+  "times": [
+   "06:30",
+   "09:55",
+   "11:30",
+   "14:25",
+   "16:00",
+   "18:05",
+   "18:45",
+   "20:10"
+  ],
+  "aircraft": "A320neo/A320/A321",
+  "operator": "Iberia",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Transavia 4",
+   "Air Europa 2",
+   "Air Europa (SkyTeam Livery) 1"
+  ]
+ },
+ {
+  "code": "NCE",
+  "city_ko": "니스",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Nice Cote d'Azur Airport",
+  "lat": 43.6615,
+  "lon": 7.2174,
+  "flights": 3,
+  "times": [
+   "10:00",
+   "16:15",
+   "22:00"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "CDG",
+  "city_ko": "파리(샤를드골)",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Paris Charles de Gaulle Airport",
+  "lat": 49.0125,
+  "lon": 2.5558,
+  "flights": 3,
+  "times": [
+   "09:40",
+   "15:45",
+   "21:40"
+  ],
+  "aircraft": "A321/A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 6,
+  "other_airlines": [
+   "Air France 6"
+  ]
+ },
+ {
+  "code": "LYS",
+  "city_ko": "리옹",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Lyon Saint Exupery Airport",
+  "lat": 45.7196,
+  "lon": 5.0891,
+  "flights": 2,
+  "times": [
+   "16:50",
+   "21:55"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "easyJet 1",
+   "Iberia Regional (Reserva La Rioja Livery) 1"
+  ]
+ },
+ {
+  "code": "BOD",
+  "city_ko": "보르도",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Bordeaux Merignac Airport",
+  "lat": 44.8286,
+  "lon": -0.7153,
+  "flights": 2,
+  "times": [
+   "07:10",
+   "15:55"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "TLS",
+  "city_ko": "툴루즈",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Toulouse Blagnac Airport",
+  "lat": 43.6281,
+  "lon": 1.3673,
+  "flights": 2,
+  "times": [
+   "07:10",
+   "19:40"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Volotea 1",
+   "Iberia Regional (Reserva La Rioja Livery) 1"
+  ]
+ },
+ {
+  "code": "NTE",
+  "city_ko": "낭트",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Nantes Atlantique Airport",
+  "lat": 47.1569,
+  "lon": -1.6078,
+  "flights": 1,
+  "times": [
+   "15:45"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Volotea 1"
+  ]
+ },
+ {
+  "code": "MRS",
+  "city_ko": "마르세유",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Marseille Provence Airport",
+  "lat": 43.4367,
+  "lon": 5.215,
+  "flights": 1,
+  "times": [
+   "21:40"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Iberia Regional (100 milliones de pasajeros) 1",
+   "Iberia Regional (Cantabria Livery) 1"
+  ]
+ },
+ {
+  "code": "SXB",
+  "city_ko": "스트라스부르",
+  "state_ko": "프랑스",
+  "state": "FR",
+  "in_home": false,
+  "airport_en": "Strasbourg Airport",
+  "lat": 48.5383,
+  "lon": 7.6284,
+  "flights": 1,
+  "times": [
+   "08:00"
+  ],
+  "aircraft": "CRJ-1000",
+  "operator": "Air Nostrum",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "RVN",
+  "city_ko": "로바니에미",
+  "state_ko": "핀란드",
+  "state": "FI",
+  "in_home": false,
+  "airport_en": "Rovaniemi Airport",
+  "lat": 66.5628,
+  "lon": 25.8266,
+  "flights": 1,
+  "times": [
+   "08:20"
+  ],
+  "aircraft": "A320neo",
+  "operator": "Iberia",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BUD",
+  "city_ko": "부다페스트",
+  "state_ko": "헝가리",
+  "state": "HU",
+  "in_home": false,
+  "airport_en": "Budapest Ferenc Liszt International Airport",
+  "lat": 47.4369,
+  "lon": 19.2556,
+  "flights": 1,
+  "times": [
+   "07:20"
+  ],
+  "aircraft": "A320",
+  "operator": "Iberia",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Ryanair 2",
+   "Wizz Air 1"
+  ]
+ }
+]

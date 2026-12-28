@@ -1,0 +1,777 @@
+{
+ "EDI": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "에든버러"
+ },
+ "BCN": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "바르셀로나"
+ },
+ "LHR": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "런던(히스로)"
+ },
+ "BER": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "베를린"
+ },
+ "BJZ": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "바다호스"
+ },
+ "LIS": {
+  "state_ko": "포르투갈",
+  "state": "PT",
+  "city_ko": "리스본"
+ },
+ "ZRH": {
+  "state_ko": "스위스",
+  "state": "CH",
+  "city_ko": "취리히"
+ },
+ "ALC": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "알리칸테"
+ },
+ "AZR": {
+  "state_ko": "알제리",
+  "state": "DZ",
+  "city_ko": "아드라르"
+ },
+ "TFN": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "테네리페(북)"
+ },
+ "DUB": {
+  "state_ko": "아일랜드",
+  "state": "IE",
+  "city_ko": "더블린"
+ },
+ "LCA": {
+  "state_ko": "키프로스",
+  "state": "CY",
+  "city_ko": "라르나카"
+ },
+ "LXR": {
+  "state_ko": "이집트",
+  "state": "EG",
+  "city_ko": "룩소르"
+ },
+ "PMI": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "팔마데마요르카"
+ },
+ "GVA": {
+  "state_ko": "스위스",
+  "state": "CH",
+  "city_ko": "제네바"
+ },
+ "VLC": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "발렌시아"
+ },
+ "ORY": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "파리(오를리)"
+ },
+ "SVQ": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "세비야"
+ },
+ "BRI": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "바리"
+ },
+ "SDR": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "산탄데르"
+ },
+ "OVD": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "아스투리아스"
+ },
+ "TLV": {
+  "state_ko": "이스라엘",
+  "state": "IL",
+  "city_ko": "텔아비브"
+ },
+ "FRA": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "프랑크푸르트"
+ },
+ "LEI": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "알메리아"
+ },
+ "VIE": {
+  "state_ko": "오스트리아",
+  "state": "AT",
+  "city_ko": "빈"
+ },
+ "AMS": {
+  "state_ko": "네덜란드",
+  "state": "NL",
+  "city_ko": "암스테르담"
+ },
+ "LPA": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "그란카나리아"
+ },
+ "MPL": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "몽펠리에"
+ },
+ "FCO": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "로마(피우미치노)"
+ },
+ "LIN": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "밀라노(리나테)"
+ },
+ "DUS": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "뒤셀도르프"
+ },
+ "ACE": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "란사로테"
+ },
+ "FUE": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "푸에르테벤투라"
+ },
+ "MUC": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "뮌헨"
+ },
+ "TNG": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "탕헤르"
+ },
+ "AGP": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "말라가"
+ },
+ "VCE": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "베네치아"
+ },
+ "KAO": {
+  "state_ko": "핀란드",
+  "state": "FI",
+  "city_ko": "쿠사모"
+ },
+ "BRU": {
+  "state_ko": "벨기에",
+  "state": "BE",
+  "city_ko": "브뤼셀"
+ },
+ "SXB": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "스트라스부르"
+ },
+ "BLQ": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "볼로냐"
+ },
+ "IST": {
+  "state_ko": "튀르키예",
+  "state": "TR",
+  "city_ko": "이스탄불"
+ },
+ "CRA": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "크라이오바"
+ },
+ "MXP": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "밀라노(말펜사)"
+ },
+ "TRN": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "토리노"
+ },
+ "FAB": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "판버러"
+ },
+ "CRL": {
+  "state_ko": "벨기에",
+  "state": "BE",
+  "city_ko": "브뤼셀(샤를루아)"
+ },
+ "RBA": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "라바트"
+ },
+ "MLA": {
+  "state_ko": "몰타",
+  "state": "MT",
+  "city_ko": "몰타"
+ },
+ "LYS": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "리옹"
+ },
+ "LGW": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "런던(개트윅)"
+ },
+ "MLN": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "멜리야"
+ },
+ "BUD": {
+  "state_ko": "헝가리",
+  "state": "HU",
+  "city_ko": "부다페스트"
+ },
+ "CDG": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "파리(샤를드골)"
+ },
+ "SNN": {
+  "state_ko": "아일랜드",
+  "state": "IE",
+  "city_ko": "섀넌"
+ },
+ "FLR": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "피렌체"
+ },
+ "RVN": {
+  "state_ko": "핀란드",
+  "state": "FI",
+  "city_ko": "로바니에미"
+ },
+ "NCE": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "니스"
+ },
+ "BHX": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "버밍엄"
+ },
+ "ARN": {
+  "state_ko": "스웨덴",
+  "state": "SE",
+  "city_ko": "스톡홀름(알란다)"
+ },
+ "HEL": {
+  "state_ko": "핀란드",
+  "state": "FI",
+  "city_ko": "헬싱키"
+ },
+ "BSL": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "바젤·뮐루즈"
+ },
+ "STN": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "런던(스탠스테드)"
+ },
+ "MRS": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "마르세유"
+ },
+ "LCG": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "아코루냐"
+ },
+ "OPO": {
+  "state_ko": "포르투갈",
+  "state": "PT",
+  "city_ko": "포르투"
+ },
+ "ATH": {
+  "state_ko": "그리스",
+  "state": "GR",
+  "city_ko": "아테네"
+ },
+ "OSL": {
+  "state_ko": "노르웨이",
+  "state": "NO",
+  "city_ko": "오슬로"
+ },
+ "LTN": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "런던(루턴)"
+ },
+ "VGO": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "비고"
+ },
+ "OTP": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "부쿠레슈티"
+ },
+ "BIO": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "빌바오"
+ },
+ "WRO": {
+  "state_ko": "폴란드",
+  "state": "PL",
+  "city_ko": "브로츠와프"
+ },
+ "BGY": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "밀라노(베르가모)"
+ },
+ "TSF": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "베네치아(트레비소)"
+ },
+ "SIR": {
+  "state_ko": "스위스",
+  "state": "CH",
+  "city_ko": "시옹"
+ },
+ "CMN": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "카사블랑카"
+ },
+ "CPH": {
+  "state_ko": "덴마크",
+  "state": "DK",
+  "city_ko": "코펜하겐"
+ },
+ "SPC": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "라팔마"
+ },
+ "CDT": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "카스테욘"
+ },
+ "MAH": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "메노르카"
+ },
+ "IBZ": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "이비사"
+ },
+ "SCQ": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "산티아고데콤포스텔라"
+ },
+ "NAP": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "나폴리"
+ },
+ "XRY": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "헤레스"
+ },
+ "TFS": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "테네리페(남)"
+ },
+ "RAK": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "마라케시"
+ },
+ "MAN": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "맨체스터"
+ },
+ "PRG": {
+  "state_ko": "체코",
+  "state": "CZ",
+  "city_ko": "프라하"
+ },
+ "GRX": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "그라나다"
+ },
+ "HAM": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "함부르크"
+ },
+ "EIN": {
+  "state_ko": "네덜란드",
+  "state": "NL",
+  "city_ko": "에인트호번"
+ },
+ "PSA": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "피사"
+ },
+ "SAW": {
+  "state_ko": "튀르키예",
+  "state": "TR",
+  "city_ko": "이스탄불(사비하괵첸)"
+ },
+ "ODB": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "코르도바"
+ },
+ "ZAG": {
+  "state_ko": "크로아티아",
+  "state": "HR",
+  "city_ko": "자그레브"
+ },
+ "TTU": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "테투안"
+ },
+ "BVA": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "파리(보베)"
+ },
+ "ADB": {
+  "state_ko": "튀르키예",
+  "state": "TR",
+  "city_ko": "이즈미르"
+ },
+ "LCY": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "런던(시티)"
+ },
+ "NTE": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "낭트"
+ },
+ "SOF": {
+  "state_ko": "불가리아",
+  "state": "BG",
+  "city_ko": "소피아"
+ },
+ "BEY": {
+  "state_ko": "레바논",
+  "state": "LB",
+  "city_ko": "베이루트"
+ },
+ "LUX": {
+  "state_ko": "룩셈부르크",
+  "state": "LU",
+  "city_ko": "룩셈부르크"
+ },
+ "CAI": {
+  "state_ko": "이집트",
+  "state": "EG",
+  "city_ko": "카이로"
+ },
+ "LOS": {
+  "state_ko": "나이지리아",
+  "state": "NG",
+  "city_ko": "라고스"
+ },
+ "AMM": {
+  "state_ko": "요르단",
+  "state": "JO",
+  "city_ko": "암만"
+ },
+ "WAW": {
+  "state_ko": "폴란드",
+  "state": "PL",
+  "city_ko": "바르샤바"
+ },
+ "TLS": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "툴루즈"
+ },
+ "BOD": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "보르도"
+ },
+ "PNA": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "팜플로나"
+ },
+ "CIA": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "로마(참피노)"
+ },
+ "FEZ": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "페스"
+ },
+ "BRS": {
+  "state_ko": "영국",
+  "state": "GB",
+  "city_ko": "브리스틀"
+ },
+ "BEG": {
+  "state_ko": "세르비아",
+  "state": "RS",
+  "city_ko": "베오그라드"
+ },
+ "DSS": {
+  "state_ko": "세네갈",
+  "state": "SN",
+  "city_ko": "다카르"
+ },
+ "IAS": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "야시"
+ },
+ "ALG": {
+  "state_ko": "알제리",
+  "state": "DZ",
+  "city_ko": "알제"
+ },
+ "EAS": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "산세바스티안"
+ },
+ "KRK": {
+  "state_ko": "폴란드",
+  "state": "PL",
+  "city_ko": "크라쿠프"
+ },
+ "WMI": {
+  "state_ko": "폴란드",
+  "state": "PL",
+  "city_ko": "바르샤바(모들린)"
+ },
+ "CLJ": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "클루지나포카"
+ },
+ "SKP": {
+  "state_ko": "북마케도니아",
+  "state": "MK",
+  "city_ko": "스코페"
+ },
+ "GDN": {
+  "state_ko": "폴란드",
+  "state": "PL",
+  "city_ko": "그단스크"
+ },
+ "PMO": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "팔레르모"
+ },
+ "OLB": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "올비아"
+ },
+ "TIA": {
+  "state_ko": "알바니아",
+  "state": "AL",
+  "city_ko": "티라나"
+ },
+ "FKB": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "카를스루에"
+ },
+ "HME": {
+  "state_ko": "알제리",
+  "state": "DZ",
+  "city_ko": "하시메사우드"
+ },
+ "SBZ": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "시비우"
+ },
+ "VIL": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "다흘라"
+ },
+ "MJI": {
+  "state_ko": "리비아",
+  "state": "LY",
+  "city_ko": "트리폴리"
+ },
+ "CTA": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "카타니아"
+ },
+ "KUT": {
+  "state_ko": "조지아",
+  "state": "GE",
+  "city_ko": "쿠타이시"
+ },
+ "TSR": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "티미쇼아라"
+ },
+ "VRN": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "베로나"
+ },
+ "CGN": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "쾰른·본"
+ },
+ "TUN": {
+  "state_ko": "튀니지",
+  "state": "TN",
+  "city_ko": "튀니스"
+ },
+ "AGA": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "아가디르"
+ },
+ "AOI": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "안코나"
+ },
+ "SLM": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "살라망카"
+ },
+ "RIX": {
+  "state_ko": "라트비아",
+  "state": "LV",
+  "city_ko": "리가"
+ },
+ "INN": {
+  "state_ko": "오스트리아",
+  "state": "AT",
+  "city_ko": "인스브루크"
+ },
+ "ESB": {
+  "state_ko": "튀르키예",
+  "state": "TR",
+  "city_ko": "앙카라"
+ },
+ "GOA": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "제노바"
+ },
+ "LEU": {
+  "state_ko": "스페인",
+  "state": "ES",
+  "city_ko": "안도라·라세우"
+ },
+ "LEJ": {
+  "state_ko": "독일",
+  "state": "DE",
+  "city_ko": "라이프치히"
+ },
+ "CMF": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "샹베리"
+ },
+ "SMV": {
+  "state_ko": "스위스",
+  "state": "CH",
+  "city_ko": "생모리츠"
+ },
+ "SUF": {
+  "state_ko": "이탈리아",
+  "state": "IT",
+  "city_ko": "라메치아테르메"
+ },
+ "GYD": {
+  "state_ko": "아제르바이잔",
+  "state": "AZ",
+  "city_ko": "바쿠"
+ },
+ "GHV": {
+  "state_ko": "루마니아",
+  "state": "RO",
+  "city_ko": "브라쇼브"
+ },
+ "TOS": {
+  "state_ko": "노르웨이",
+  "state": "NO",
+  "city_ko": "트롬쇠"
+ },
+ "NDR": {
+  "state_ko": "모로코",
+  "state": "MA",
+  "city_ko": "나도르"
+ },
+ "TBS": {
+  "state_ko": "조지아",
+  "state": "GE",
+  "city_ko": "트빌리시"
+ }
+}

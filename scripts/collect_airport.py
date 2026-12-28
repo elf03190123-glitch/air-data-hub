@@ -16,6 +16,7 @@
   extra_brands     표의 오른쪽 열에 따로 셀 브랜드 목록(SLC는 ["Delta Air Lines"] = 델타 본사 편), 또는 "others" = 다른 여객 항공사 모두
   countries        목적지 나라 코드 목록(기본 ["US"]). 빈 목록이면 나라를 가리지 않는다
   airline_prefix   목록도 된다(["AS"])
+  max_km           이 거리(km, 대권)보다 먼 목적지는 뺀다(스페인: 유럽·북아프리카만 보려고 대서양 횡단편 제외)
 출력: airports/<slug>/data/connections.json, data/meta.json, collect_last.txt(요약, git 제외)
 
 출처: Flightradar24 공항 출발 시간표(편명·운항 항공사·기종·예정 출발 시각). 공항 공식 「항공사별 국내선」 표는
@@ -25,6 +26,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import math
 import sys
 import time
 import urllib.request
@@ -51,6 +53,13 @@ CARGO_BRANDS = ("Cargo", "FedEx", "UPS", "Atlas Air", "Kalitta", "DHL", "Jet Lin
 def ac_name(fl: dict) -> str:
     code = ((fl.get("aircraft") or {}).get("model") or {}).get("code", "")
     return AC_NAMES.get(code, code or "?")
+
+
+def km(a, b) -> float:
+    """두 점(경도, 위도) 사이 대권 거리(km)."""
+    (x1, y1), (x2, y2) = [(math.radians(p[0]), math.radians(p[1])) for p in (a, b)]
+    h = math.sin((y2 - y1) / 2) ** 2 + math.cos(y1) * math.cos(y2) * math.sin((x2 - x1) / 2) ** 2
+    return 12742 * math.asin(math.sqrt(h))
 
 
 def fetch_page(code: str, ts: int, page: int) -> list[dict]:
@@ -127,6 +136,8 @@ def main() -> None:
         brand = (fl.get("airline") or {}).get("name") or ""
         d = fl["airport"]["destination"]
         if not d or d["code"]["iata"] == C["code"] or (countries and d["position"]["country"]["code"] not in countries):
+            continue
+        if C.get("max_km") and km(cfg["xy"], (d["position"]["longitude"], d["position"]["latitude"])) > C["max_km"]:
             continue
         if brands is None:  # SLC 방식: 브랜드 이름 앞 단어가 같은 편(Delta …)만, 연계 브랜드면 연계·아니면 본사
             if not brand.startswith(conn_name.split()[0]):

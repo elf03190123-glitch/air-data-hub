@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-27",
+ "weekday": "일",
+ "collected_at": "2026-12-28 07:38",
+ "connection_cities": 68,
+ "home_cities": 28,
+ "connection_flights": 210,
+ "domestic_cities_all": 122,
+ "mainline_only_cities": 54,
+ "both_cities": 50,
+ "skipped_count": 5,
+ "source": "Flightradar24 공항 출발 시간표",
+ "home_others": [
+  {
+   "code": "SCQ",
+   "city_ko": "산티아고데콤포스텔라",
+   "state_ko": "스페인",
+   "flights": 3,
+   "airlines": [
+    "Iberia Regional (Reserva La Rioja Livery) 1",
+    "Iberia Regional (Valencia floods Livery) 1",
+    "Iberia Regional (Destino Castellon Livery) 1"
+   ]
+  },
+  {
+   "code": "ODB",
+   "city_ko": "코르도바",
+   "state_ko": "스페인",
+   "flights": 1,
+   "airlines": [
+    "Volotea 1"
+   ]
+  }
+ ]
+}
