@@ -434,7 +434,7 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
     if len(fl) == 1:
         o = fl[0]
         kpi_intl = (f'    <div class="ap-kpi"><span>인천 직항</span><b>{esc(o["out"])}<small>{esc(o.get("days") or "매일")}</small></b>'
-                    f'<i>인천 {esc(o["kr_dep"])} → {esc(code)} {esc(o["local_arr"])}<br>귀국 {esc(o["in"])} {esc(code)} {esc(o["local_dep"])} → 인천 {esc(o["kr_arr"])}(다음 날)</i></div>')
+                    f'<i>인천 {esc(o["kr_dep"])} → {esc(code)} {esc(o["local_arr"])}<br>귀국 {esc(o["in"])} {esc(code)} {esc(o["local_dep"])} → 인천 {esc(o["kr_arr"])}({esc(o.get("kr_arr_note", "다음 날"))})</i></div>')
     elif fl:
         names = []
         for f in fl:
@@ -506,13 +506,13 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
         "      </tbody>", "    </table></div>",
         f'    <p class="rk-note">{esc(c["intl"]["connect_note"])} {esc(tnote)}</p>',
         "  </section>",
-        '  <section class="rk-box">',
-        f'    <h2>{esc(L.get("watch_title", f"목록 밖 {st}주 공항 · 신규·계절 노선"))}</h2>',
-        f'    <p class="rk-sub">{esc(day)} 하루 {esc(lab)} 운항에 없어 위 {m["connection_cities"]}곳에 들지 않은 곳입니다.</p>',
-        '    <div class="rk-wrap"><table class="ap-table">',
-        f'      <thead><tr><th>도시</th><th>{esc(region_col)}</th><th>상태</th><th>내용</th><th class="ap-hide-sm">출처</th></tr></thead>',
-        "      <tbody>", *watch, "      </tbody>", "    </table></div>",
-        "  </section>",
+        *(['  <section class="rk-box">',
+           f'    <h2>{esc(L.get("watch_title", f"목록 밖 {st}주 공항 · 신규·계절 노선"))}</h2>',
+           f'    <p class="rk-sub">{esc(day)} 하루 {esc(lab)} 운항에 없어 위 {m["connection_cities"]}곳에 들지 않은 곳입니다.</p>',
+           '    <div class="rk-wrap"><table class="ap-table">',
+           f'      <thead><tr><th>도시</th><th>{esc(region_col)}</th><th>상태</th><th>내용</th><th class="ap-hide-sm">출처</th></tr></thead>',
+           "      <tbody>", *watch, "      </tbody>", "    </table></div>",
+           "  </section>"] if watch else []),  # 목록 밖 공항이 없으면 상자째 뺀다
         '  <section class="rk-box">',
         f'    <h2>기준 · 출처{" · 내려받기" if OFFER_DOWNLOADS else ""}</h2>',
         f'    <p class="rk-sub">{esc(basis)} {esc(m["collected_at"][:10])} 조회.</p>',

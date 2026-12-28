@@ -1,0 +1,1565 @@
+[
+ {
+  "code": "RNO",
+  "city_ko": "리노",
+  "state_ko": "네바다",
+  "state": "NV",
+  "in_home": true,
+  "airport_en": "Reno Tahoe International Airport",
+  "lat": 39.4991,
+  "lon": -119.768,
+  "flights": 10,
+  "times": [
+   "05:45",
+   "08:00",
+   "09:05",
+   "11:05",
+   "13:15",
+   "14:45",
+   "17:25",
+   "20:20",
+   "21:55",
+   "22:55"
+  ],
+  "aircraft": "B737-700/B737-800/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "JSX 1",
+   "Frontier(Emmitt the Golden-Cheeked Warbler Livery) 1",
+   "SkyShare 1"
+  ]
+ },
+ {
+  "code": "OMA",
+  "city_ko": "오마하",
+  "state_ko": "네브래스카",
+  "state": "NE",
+  "in_home": false,
+  "airport_en": "Omaha Eppley Airfield",
+  "lat": 41.3032,
+  "lon": -95.894,
+  "flights": 3,
+  "times": [
+   "08:40",
+   "14:55",
+   "21:05"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "RDU",
+  "city_ko": "롤리·더럼",
+  "state_ko": "노스캐롤라이나",
+  "state": "NC",
+  "in_home": false,
+  "airport_en": "Raleigh-Durham International Airport",
+  "lat": 35.8776,
+  "lon": -78.7874,
+  "flights": 1,
+  "times": [
+   "12:25"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Delta Air Lines 1"
+  ]
+ },
+ {
+  "code": "ABQ",
+  "city_ko": "앨버커키",
+  "state_ko": "뉴멕시코",
+  "state": "NM",
+  "in_home": false,
+  "airport_en": "Albuquerque International Airport",
+  "lat": 35.0402,
+  "lon": -106.609,
+  "flights": 5,
+  "times": [
+   "07:35",
+   "12:00",
+   "15:35",
+   "20:20",
+   "22:40"
+  ],
+  "aircraft": "B737-800/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BUF",
+  "city_ko": "버펄로",
+  "state_ko": "뉴욕",
+  "state": "NY",
+  "in_home": false,
+  "airport_en": "Buffalo Niagara International Airport",
+  "lat": 42.9403,
+  "lon": -78.7297,
+  "flights": 1,
+  "times": [
+   "14:45"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "MSY",
+  "city_ko": "뉴올리언스",
+  "state_ko": "루이지애나",
+  "state": "LA",
+  "in_home": false,
+  "airport_en": "New Orleans Louis Armstrong International Airport",
+  "lat": 29.9934,
+  "lon": -90.258,
+  "flights": 1,
+  "times": [
+   "08:10"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Breeze Airways 1",
+   "Southwest Airlines (Canyon Blue Retro Livery) 1"
+  ]
+ },
+ {
+  "code": "BWI",
+  "city_ko": "볼티모어",
+  "state_ko": "메릴랜드",
+  "state": "MD",
+  "in_home": false,
+  "airport_en": "Baltimore Washington International Airport",
+  "lat": 39.1754,
+  "lon": -76.6683,
+  "flights": 5,
+  "times": [
+   "06:05",
+   "09:50",
+   "13:55",
+   "17:40",
+   "22:20"
+  ],
+  "aircraft": "B737 MAX 8/B737-800/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BZN",
+  "city_ko": "보즈먼",
+  "state_ko": "몬태나",
+  "state": "MT",
+  "in_home": false,
+  "airport_en": "Bozeman Yellowstone International Airport",
+  "lat": 45.7784,
+  "lon": -111.153,
+  "flights": 1,
+  "times": [
+   "12:25"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Southwest Airlines (Independence One Livery) 1",
+   "Slate Aviation 1"
+  ]
+ },
+ {
+  "code": "GRR",
+  "city_ko": "그랜드래피즈",
+  "state_ko": "미시간",
+  "state": "MI",
+  "in_home": false,
+  "airport_en": "Grand Rapids Gerald R. Ford International Airport",
+  "lat": 42.8801,
+  "lon": -85.5196,
+  "flights": 1,
+  "times": [
+   "10:30"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Allegiant Air 1"
+  ]
+ },
+ {
+  "code": "DTW",
+  "city_ko": "디트로이트",
+  "state_ko": "미시간",
+  "state": "MI",
+  "in_home": false,
+  "airport_en": "Detroit Metropolitan Wayne County Airport",
+  "lat": 42.2124,
+  "lon": -83.3533,
+  "flights": 1,
+  "times": [
+   "13:25"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 6,
+  "other_airlines": [
+   "Delta Air Lines 5",
+   "Frontier (Jaragua the Ricord's Rock Iguana Livery) 1"
+  ]
+ },
+ {
+  "code": "STL",
+  "city_ko": "세인트루이스",
+  "state_ko": "미주리",
+  "state": "MO",
+  "in_home": false,
+  "airport_en": "St. Louis Lambert International Airport",
+  "lat": 38.7487,
+  "lon": -90.37,
+  "flights": 6,
+  "times": [
+   "06:10",
+   "07:20",
+   "12:40",
+   "14:00",
+   "16:40",
+   "20:35"
+  ],
+  "aircraft": "B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Frontier (Isla the Mona Ground Iguana Livery) 1"
+  ]
+ },
+ {
+  "code": "MCI",
+  "city_ko": "캔자스시티",
+  "state_ko": "미주리",
+  "state": "MO",
+  "in_home": false,
+  "airport_en": "Kansas City International Airport",
+  "lat": 39.2976,
+  "lon": -94.7139,
+  "flights": 6,
+  "times": [
+   "05:05",
+   "07:00",
+   "12:45",
+   "16:35",
+   "19:50",
+   "21:15"
+  ],
+  "aircraft": "B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Frontier (Flower the Hummingbird Livery) 1"
+  ]
+ },
+ {
+  "code": "DCA",
+  "city_ko": "워싱턴 DC(레이건)",
+  "state_ko": "버지니아",
+  "state": "VA",
+  "in_home": false,
+  "airport_en": "Washington Ronald Reagan National Airport",
+  "lat": 38.8521,
+  "lon": -77.0377,
+  "flights": 1,
+  "times": [
+   "09:20"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "American Airlines 1"
+  ]
+ },
+ {
+  "code": "BOI",
+  "city_ko": "보이시",
+  "state_ko": "아이다호",
+  "state": "ID",
+  "in_home": false,
+  "airport_en": "Boise Airport",
+  "lat": 43.5644,
+  "lon": -116.222,
+  "flights": 2,
+  "times": [
+   "10:15",
+   "15:50"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Southwest Airlines (New Mexico One Livery) 1",
+   "Alaska Horizon 1"
+  ]
+ },
+ {
+  "code": "DSM",
+  "city_ko": "디모인",
+  "state_ko": "아이오와",
+  "state": "IA",
+  "in_home": false,
+  "airport_en": "Des Moines International Airport",
+  "lat": 41.534,
+  "lon": -93.663,
+  "flights": 1,
+  "times": [
+   "13:50"
+  ],
+  "aircraft": "B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Allegiant Air 1"
+  ]
+ },
+ {
+  "code": "LIT",
+  "city_ko": "리틀록",
+  "state_ko": "아칸소",
+  "state": "AR",
+  "in_home": false,
+  "airport_en": "Little Rock Clinton National Airport",
+  "lat": 34.7294,
+  "lon": -92.2243,
+  "flights": 1,
+  "times": [
+   "13:20"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "PHX",
+  "city_ko": "피닉스",
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "in_home": false,
+  "airport_en": "Phoenix Sky Harbor International Airport",
+  "lat": 33.4343,
+  "lon": -112.011,
+  "flights": 9,
+  "times": [
+   "05:10",
+   "06:50",
+   "09:40",
+   "11:00",
+   "13:00",
+   "14:25",
+   "17:30",
+   "18:45",
+   "22:25"
+  ],
+  "aircraft": "B737 MAX 8/B737-700/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "American Airlines 6",
+   "Frontier (Geneva the American Bittern Livery) 2",
+   "Frontier (Jaragua the Ricord's Rock Iguana Livery) 1"
+  ]
+ },
+ {
+  "code": "TUS",
+  "city_ko": "투손",
+  "state_ko": "애리조나",
+  "state": "AZ",
+  "in_home": false,
+  "airport_en": "Tucson International Airport",
+  "lat": 32.1161,
+  "lon": -110.941,
+  "flights": 4,
+  "times": [
+   "07:40",
+   "13:15",
+   "17:40",
+   "22:50"
+  ],
+  "aircraft": "B737-700/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Private owner 1"
+  ]
+ },
+ {
+  "code": "BHM",
+  "city_ko": "버밍햄",
+  "state_ko": "앨라배마",
+  "state": "AL",
+  "in_home": false,
+  "airport_en": "Birmingham Shuttlesworth International Airport",
+  "lat": 33.5636,
+  "lon": -86.756,
+  "flights": 1,
+  "times": [
+   "12:40"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "PDX",
+  "city_ko": "포틀랜드",
+  "state_ko": "오리건",
+  "state": "OR",
+  "in_home": false,
+  "airport_en": "Portland International Airport",
+  "lat": 45.5887,
+  "lon": -122.597,
+  "flights": 2,
+  "times": [
+   "18:40",
+   "22:50"
+  ],
+  "aircraft": "B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Alaska Airlines 5",
+   "Frontier (Honey the Badger Livery) 1",
+   "Southwest Airlines (New Mexico One Livery) 1"
+  ]
+ },
+ {
+  "code": "EUG",
+  "city_ko": "유진",
+  "state_ko": "오리건",
+  "state": "OR",
+  "in_home": false,
+  "airport_en": "Eugene Airport",
+  "lat": 44.1246,
+  "lon": -123.211,
+  "flights": 1,
+  "times": [
+   "11:30"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Allegiant Air 1"
+  ]
+ },
+ {
+  "code": "OKC",
+  "city_ko": "오클라호마시티",
+  "state_ko": "오클라호마",
+  "state": "OK",
+  "in_home": false,
+  "airport_en": "Oklahoma City Will Rogers World Airport",
+  "lat": 35.3922,
+  "lon": -97.598,
+  "flights": 3,
+  "times": [
+   "07:35",
+   "14:35",
+   "21:05"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "TUL",
+  "city_ko": "털사",
+  "state_ko": "오클라호마",
+  "state": "OK",
+  "in_home": false,
+  "airport_en": "Tulsa International Airport",
+  "lat": 36.1955,
+  "lon": -95.8861,
+  "flights": 2,
+  "times": [
+   "10:50",
+   "20:20"
+  ],
+  "aircraft": "B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "CMH",
+  "city_ko": "콜럼버스",
+  "state_ko": "오하이오",
+  "state": "OH",
+  "in_home": false,
+  "airport_en": "Columbus John Glenn International Airport",
+  "lat": 39.998,
+  "lon": -82.8918,
+  "flights": 1,
+  "times": [
+   "19:10"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Southwest Airlines (Independence One Livery) 1"
+  ]
+ },
+ {
+  "code": "CLE",
+  "city_ko": "클리블랜드",
+  "state_ko": "오하이오",
+  "state": "OH",
+  "in_home": false,
+  "airport_en": "Cleveland Hopkins International Airport",
+  "lat": 41.4103,
+  "lon": -81.8539,
+  "flights": 1,
+  "times": [
+   "12:40"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Frontier (Midnight the Wolf Livery) 1"
+  ]
+ },
+ {
+  "code": "SEA",
+  "city_ko": "시애틀",
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "in_home": false,
+  "airport_en": "Seattle Tacoma International Airport",
+  "lat": 47.4482,
+  "lon": -122.3112,
+  "flights": 3,
+  "times": [
+   "10:50",
+   "17:10",
+   "22:55"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 14,
+  "other_airlines": [
+   "Alaska Airlines 8",
+   "Delta Air Lines 5",
+   "Frontier (Midnight the Wolf Livery) 1"
+  ]
+ },
+ {
+  "code": "GEG",
+  "city_ko": "스포캔",
+  "state_ko": "워싱턴",
+  "state": "WA",
+  "in_home": false,
+  "airport_en": "Spokane International Airport",
+  "lat": 47.6169,
+  "lon": -117.5398,
+  "flights": 2,
+  "times": [
+   "08:40",
+   "22:50"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Allegiant Air (Las Vegas Raiders Livery) 1"
+  ]
+ },
+ {
+  "code": "MKE",
+  "city_ko": "밀워키",
+  "state_ko": "위스콘신",
+  "state": "WI",
+  "in_home": false,
+  "airport_en": "Milwaukee General Mitchell International Airport",
+  "lat": 42.9472,
+  "lon": -87.8965,
+  "flights": 3,
+  "times": [
+   "08:40",
+   "15:35",
+   "20:00"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "SLC",
+  "city_ko": "솔트레이크시티",
+  "state_ko": "유타",
+  "state": "UT",
+  "in_home": false,
+  "airport_en": "Salt Lake City International Airport",
+  "lat": 40.7884,
+  "lon": -111.977,
+  "flights": 4,
+  "times": [
+   "07:45",
+   "14:45",
+   "19:05",
+   "22:40"
+  ],
+  "aircraft": "B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Delta Air Lines 5",
+   "Frontier (Marty the Marmot Livery) 1",
+   "JSX 1"
+  ]
+ },
+ {
+  "code": "IND",
+  "city_ko": "인디애나폴리스",
+  "state_ko": "인디애나",
+  "state": "IN",
+  "in_home": false,
+  "airport_en": "Indianapolis International Airport",
+  "lat": 39.7173,
+  "lon": -86.2946,
+  "flights": 4,
+  "times": [
+   "05:35",
+   "12:00",
+   "14:45",
+   "19:15"
+  ],
+  "aircraft": "B737 MAX 8/B737-700/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "MDW",
+  "city_ko": "시카고(미드웨이)",
+  "state_ko": "일리노이",
+  "state": "IL",
+  "in_home": false,
+  "airport_en": "Chicago Midway International Airport",
+  "lat": 41.786,
+  "lon": -87.7524,
+  "flights": 6,
+  "times": [
+   "00:20",
+   "05:15",
+   "07:45",
+   "11:10",
+   "16:20",
+   "20:00"
+  ],
+  "aircraft": "B737 MAX 8/B737-700/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ATL",
+  "city_ko": "애틀랜타",
+  "state_ko": "조지아",
+  "state": "GA",
+  "in_home": false,
+  "airport_en": "Atlanta Hartsfield-Jackson International Airport",
+  "lat": 33.6367,
+  "lon": -84.428,
+  "flights": 2,
+  "times": [
+   "09:15",
+   "23:55"
+  ],
+  "aircraft": "B737-700/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 12,
+  "other_airlines": [
+   "Delta Air Lines 9",
+   "Frontier (Cortez the Green Turtle Livery) 1",
+   "Delta Air Lines (100 Years Livery) 1",
+   "Frontier (Cubby the Bear Livery) 1"
+  ]
+ },
+ {
+  "code": "ICT",
+  "city_ko": "위치토",
+  "state_ko": "캔자스",
+  "state": "KS",
+  "in_home": false,
+  "airport_en": "Wichita Dwight D. Eisenhower National Airport",
+  "lat": 37.6499,
+  "lon": -97.433,
+  "flights": 1,
+  "times": [
+   "14:45"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Allegiant Air 1"
+  ]
+ },
+ {
+  "code": "SAN",
+  "city_ko": "샌디에이고",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Diego International Airport",
+  "lat": 32.7336,
+  "lon": -117.189,
+  "flights": 12,
+  "times": [
+   "06:00",
+   "07:00",
+   "08:30",
+   "10:00",
+   "11:10",
+   "12:50",
+   "15:30",
+   "17:10",
+   "18:50",
+   "19:38",
+   "20:10",
+   "22:10"
+  ],
+  "aircraft": "B737-700/B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "Alaska Horizon 3",
+   "Alaska Airlines 2",
+   "Frontier (Honey the Badger Livery) 1",
+   "Flexjet 1"
+  ]
+ },
+ {
+  "code": "SJC",
+  "city_ko": "새너제이",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Jose International Airport",
+  "lat": 37.3627,
+  "lon": -121.929,
+  "flights": 11,
+  "times": [
+   "06:00",
+   "06:35",
+   "06:40",
+   "07:45",
+   "08:55",
+   "10:55",
+   "13:00",
+   "15:15",
+   "17:35",
+   "20:15",
+   "22:25"
+  ],
+  "aircraft": "B737-700/B737-800/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "Frontier(Emmitt the Golden-Cheeked Warbler Livery) 1",
+   "Flexjet 1",
+   "Frontier (Jaragua the Ricord's Rock Iguana Livery) 1"
+  ]
+ },
+ {
+  "code": "BUR",
+  "city_ko": "버뱅크",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Burbank Bob Hope Airport",
+  "lat": 34.2007,
+  "lon": -118.358,
+  "flights": 10,
+  "times": [
+   "06:30",
+   "07:40",
+   "09:25",
+   "11:25",
+   "13:30",
+   "14:35",
+   "17:00",
+   "18:30",
+   "19:10",
+   "20:45"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 14,
+  "other_airlines": [
+   "JSX 14"
+  ]
+ },
+ {
+  "code": "SMF",
+  "city_ko": "새크라멘토",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Sacramento International Airport",
+  "lat": 38.6954,
+  "lon": -121.59,
+  "flights": 10,
+  "times": [
+   "05:35",
+   "07:45",
+   "09:50",
+   "12:40",
+   "14:35",
+   "16:35",
+   "18:15",
+   "19:45",
+   "20:40",
+   "22:15"
+  ],
+  "aircraft": "B737 MAX 8/B737-700/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Frontier (Sammy the Squirrel Livery) 1"
+  ]
+ },
+ {
+  "code": "OAK",
+  "city_ko": "오클랜드",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Oakland International Airport",
+  "lat": 37.7213,
+  "lon": -122.22,
+  "flights": 10,
+  "times": [
+   "05:20",
+   "07:50",
+   "08:50",
+   "12:20",
+   "13:55",
+   "15:30",
+   "18:00",
+   "19:45",
+   "21:45",
+   "22:45"
+  ],
+  "aircraft": "B737-700/B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 7,
+  "other_airlines": [
+   "JSX 6",
+   "Frontier (Marty the Marmot Livery) 1"
+  ]
+ },
+ {
+  "code": "LAX",
+  "city_ko": "로스앤젤레스",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Los Angeles International Airport",
+  "lat": 33.9425,
+  "lon": -118.407,
+  "flights": 7,
+  "times": [
+   "05:25",
+   "07:45",
+   "11:30",
+   "16:00",
+   "18:10",
+   "21:20",
+   "22:45"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 23,
+  "other_airlines": [
+   "Delta Air Lines 6",
+   "JSX 4",
+   "American Eagle 3",
+   "American Airlines 2",
+   "United Express 2",
+   "United Airlines 2",
+   "Frontier (Isla the Mona Ground Iguana Livery) 1",
+   "Frontier (Hunter the Bobcat Livery) 1",
+   "United Airlines (Star Alliance Livery) 1",
+   "Frontier (Pine the Red-Cockaded Woodpecker Livery) 1"
+  ]
+ },
+ {
+  "code": "SNA",
+  "city_ko": "오렌지카운티",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Santa Ana John Wayne Airport",
+  "lat": 33.6757,
+  "lon": -117.868,
+  "flights": 7,
+  "times": [
+   "07:20",
+   "09:30",
+   "12:00",
+   "14:25",
+   "18:05",
+   "19:25",
+   "21:10"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 9,
+  "other_airlines": [
+   "JSX 7",
+   "Frontier (Marshall the Ring-tailed Cat Livery) 1",
+   "Breeze Airways 1"
+  ]
+ },
+ {
+  "code": "LGB",
+  "city_ko": "롱비치",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Long Beach Airport",
+  "lat": 33.8177,
+  "lon": -118.151,
+  "flights": 5,
+  "times": [
+   "07:25",
+   "10:20",
+   "13:55",
+   "17:05",
+   "20:00"
+  ],
+  "aircraft": "B737 MAX 8/B737-800/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ONT",
+  "city_ko": "온타리오",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Ontario International Airport",
+  "lat": 34.056,
+  "lon": -117.601,
+  "flights": 5,
+  "times": [
+   "07:40",
+   "11:20",
+   "15:00",
+   "19:55",
+   "22:55"
+  ],
+  "aircraft": "B737-800/B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Frontier(Emmitt the Golden-Cheeked Warbler Livery) 1",
+   "Frontier (Tia the Great Green Macaw Livery) 1"
+  ]
+ },
+ {
+  "code": "SBA",
+  "city_ko": "샌타바버라",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Santa Barbara Municipal Airport",
+  "lat": 34.4262,
+  "lon": -119.841,
+  "flights": 3,
+  "times": [
+   "08:45",
+   "16:50",
+   "22:50"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Vista America 1"
+  ]
+ },
+ {
+  "code": "SFO",
+  "city_ko": "샌프란시스코",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "San Francisco International Airport",
+  "lat": 37.619,
+  "lon": -122.374,
+  "flights": 3,
+  "times": [
+   "09:00",
+   "20:15",
+   "22:45"
+  ],
+  "aircraft": "B737-700/B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 17,
+  "other_airlines": [
+   "United Airlines 7",
+   "Alaska Airlines 3",
+   "Executive Jet Management 1",
+   "Southwest Airlines (Canyon Blue Retro Livery) 1",
+   "Frontier (Hugh the Manatee Livery) 1",
+   "Frontier (Marshall the Ring-tailed Cat Livery) 1",
+   "United Express 1",
+   "Frontier (Jaragua the Ricord's Rock Iguana Livery) 1",
+   "United Airlines (Stars and Stripes Livery) 1"
+  ]
+ },
+ {
+  "code": "PSP",
+  "city_ko": "팜스프링스",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Palm Springs International Airport",
+  "lat": 33.8297,
+  "lon": -116.506,
+  "flights": 3,
+  "times": [
+   "11:15",
+   "16:25",
+   "22:40"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "FAT",
+  "city_ko": "프레즈노",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Fresno Yosemite International Airport",
+  "lat": 36.7762,
+  "lon": -119.718,
+  "flights": 3,
+  "times": [
+   "09:05",
+   "15:05",
+   "22:45"
+  ],
+  "aircraft": "B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Allegiant Air 2"
+  ]
+ },
+ {
+  "code": "STS",
+  "city_ko": "샌타로자",
+  "state_ko": "캘리포니아",
+  "state": "CA",
+  "in_home": false,
+  "airport_en": "Santa Rosa Sonoma County Airport",
+  "lat": 38.5089,
+  "lon": -122.8117,
+  "flights": 1,
+  "times": [
+   "12:00"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Alaska Horizon (University of Washington Livery) 1"
+  ]
+ },
+ {
+  "code": "SDF",
+  "city_ko": "루이빌",
+  "state_ko": "켄터키",
+  "state": "KY",
+  "in_home": false,
+  "airport_en": "Louisville International Airport",
+  "lat": 38.1741,
+  "lon": -85.7364,
+  "flights": 1,
+  "times": [
+   "17:35"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "DEN",
+  "city_ko": "덴버",
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "in_home": false,
+  "airport_en": "Denver International Airport",
+  "lat": 39.8588,
+  "lon": -104.6739,
+  "flights": 9,
+  "times": [
+   "05:15",
+   "07:05",
+   "09:10",
+   "11:35",
+   "13:10",
+   "16:20",
+   "17:50",
+   "20:40",
+   "21:35"
+  ],
+  "aircraft": "B737-800/B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 12,
+  "other_airlines": [
+   "United Airlines 7",
+   "Frontier (Pine the Red-Cockaded Woodpecker Livery) 1",
+   "Frontier (Tia the Great Green Macaw Livery) 1",
+   "Frontier (Kevin the Gila Monster Livery) 1",
+   "Frontier (Cruz the Island Fox Livery) 1",
+   "Frontier (Rosie the River Otter Livery) 1"
+  ]
+ },
+ {
+  "code": "COS",
+  "city_ko": "콜로라도스프링스",
+  "state_ko": "콜로라도",
+  "state": "CO",
+  "in_home": false,
+  "airport_en": "Colorado Springs Airport",
+  "lat": 38.8058,
+  "lon": -104.7,
+  "flights": 2,
+  "times": [
+   "07:35",
+   "21:55"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BNA",
+  "city_ko": "내슈빌",
+  "state_ko": "테네시",
+  "state": "TN",
+  "in_home": false,
+  "airport_en": "Nashville International Airport",
+  "lat": 36.1245,
+  "lon": -86.6781,
+  "flights": 5,
+  "times": [
+   "05:10",
+   "10:15",
+   "14:20",
+   "19:55",
+   "23:35"
+  ],
+  "aircraft": "B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "United Airlines 1"
+  ]
+ },
+ {
+  "code": "MEM",
+  "city_ko": "멤피스",
+  "state_ko": "테네시",
+  "state": "TN",
+  "in_home": false,
+  "airport_en": "Memphis Frederick W. Smith International Airport",
+  "lat": 35.0424,
+  "lon": -89.9766,
+  "flights": 1,
+  "times": [
+   "11:40"
+  ],
+  "aircraft": "B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "DAL",
+  "city_ko": "댈러스(러브필드)",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Dallas Love Field Airport",
+  "lat": 32.8471,
+  "lon": -96.8517,
+  "flights": 8,
+  "times": [
+   "01:25",
+   "05:00",
+   "07:35",
+   "10:00",
+   "13:25",
+   "16:25",
+   "17:30",
+   "19:00"
+  ],
+  "aircraft": "B737 MAX 8/B737-800/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 3,
+  "other_airlines": [
+   "JSX 3"
+  ]
+ },
+ {
+  "code": "AUS",
+  "city_ko": "오스틴",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Austin Bergstrom International Airport",
+  "lat": 30.1945,
+  "lon": -97.6698,
+  "flights": 7,
+  "times": [
+   "05:05",
+   "07:40",
+   "10:10",
+   "12:00",
+   "13:30",
+   "16:45",
+   "20:45"
+  ],
+  "aircraft": "B737-700/B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Delta Air Lines 1",
+   "Frontier (Flower the Hummingbird Livery) 1"
+  ]
+ },
+ {
+  "code": "SAT",
+  "city_ko": "샌안토니오",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "San Antonio International Airport",
+  "lat": 29.5337,
+  "lon": -98.4697,
+  "flights": 5,
+  "times": [
+   "05:30",
+   "07:20",
+   "15:55",
+   "19:10",
+   "21:25"
+  ],
+  "aircraft": "B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Frontier (Midnight the Wolf Livery) 1"
+  ]
+ },
+ {
+  "code": "HOU",
+  "city_ko": "휴스턴(호비)",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Houston William P. Hobby Airport",
+  "lat": 29.6454,
+  "lon": -95.2788,
+  "flights": 5,
+  "times": [
+   "01:15",
+   "05:00",
+   "07:40",
+   "12:05",
+   "20:40"
+  ],
+  "aircraft": "B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Southwest Airlines (Triple Crown Livery) 1"
+  ]
+ },
+ {
+  "code": "ELP",
+  "city_ko": "엘패소",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "El Paso International Airport",
+  "lat": 31.8064,
+  "lon": -106.3886,
+  "flights": 3,
+  "times": [
+   "07:35",
+   "17:05",
+   "22:15"
+  ],
+  "aircraft": "B737 MAX 8/B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Frontier (Sammy the Squirrel Livery) 1"
+  ]
+ },
+ {
+  "code": "LBB",
+  "city_ko": "러벅",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Lubbock Preston Smith International Airport",
+  "lat": 33.6636,
+  "lon": -101.822,
+  "flights": 1,
+  "times": [
+   "07:40"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "MAF",
+  "city_ko": "미들랜드",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Midland International Airport",
+  "lat": 31.9425,
+  "lon": -102.201,
+  "flights": 1,
+  "times": [
+   "13:55"
+  ],
+  "aircraft": "B737-700",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "AMA",
+  "city_ko": "애머릴로",
+  "state_ko": "텍사스",
+  "state": "TX",
+  "in_home": false,
+  "airport_en": "Amarillo Rick Husband  International Airport",
+  "lat": 35.2194,
+  "lon": -101.705,
+  "flights": 1,
+  "times": [
+   "11:05"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "PIT",
+  "city_ko": "피츠버그",
+  "state_ko": "펜실베이니아",
+  "state": "PA",
+  "in_home": false,
+  "airport_en": "Pittsburgh International Airport",
+  "lat": 40.4915,
+  "lon": -80.2328,
+  "flights": 2,
+  "times": [
+   "09:55",
+   "18:55"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "MCO",
+  "city_ko": "올랜도",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Orlando International Airport",
+  "lat": 28.4294,
+  "lon": -81.3089,
+  "flights": 4,
+  "times": [
+   "05:30",
+   "12:55",
+   "17:30",
+   "22:45"
+  ],
+  "aircraft": "B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Frontier (D&A the Hispaniolan Parakeets Livery) 1",
+   "JetBlue 1"
+  ]
+ },
+ {
+  "code": "TPA",
+  "city_ko": "탬파",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Tampa International Airport",
+  "lat": 27.9755,
+  "lon": -82.5332,
+  "flights": 3,
+  "times": [
+   "08:40",
+   "17:15",
+   "22:55"
+  ],
+  "aircraft": "B737 MAX 8/B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "JAX",
+  "city_ko": "잭슨빌",
+  "state_ko": "플로리다",
+  "state": "FL",
+  "in_home": false,
+  "airport_en": "Jacksonville International Airport",
+  "lat": 30.494,
+  "lon": -81.6878,
+  "flights": 1,
+  "times": [
+   "11:05"
+  ],
+  "aircraft": "B737-800",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "HNL",
+  "city_ko": "호놀룰루",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": false,
+  "airport_en": "Honolulu International Airport",
+  "lat": 21.3187,
+  "lon": -157.922,
+  "flights": 3,
+  "times": [
+   "08:15",
+   "09:35",
+   "11:00"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 4,
+  "other_airlines": [
+   "Hawaiian Airlines 4"
+  ]
+ },
+ {
+  "code": "OGG",
+  "city_ko": "마우이(카훌루이)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": false,
+  "airport_en": "Kahului Airport",
+  "lat": 20.8986,
+  "lon": -156.43,
+  "flights": 1,
+  "times": [
+   "09:05"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Thrive 1",
+   "Hawaiian Airlines (Moana Livery) 1"
+  ]
+ },
+ {
+  "code": "KOA",
+  "city_ko": "빅아일랜드(코나)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": false,
+  "airport_en": "Kona International Airport",
+  "lat": 19.7388,
+  "lon": -156.045,
+  "flights": 1,
+  "times": [
+   "09:25"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "ITO",
+  "city_ko": "빅아일랜드(힐로)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": false,
+  "airport_en": "Hilo International Airport",
+  "lat": 19.7203,
+  "lon": -155.048,
+  "flights": 1,
+  "times": [
+   "09:15"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "LIH",
+  "city_ko": "카우아이(리후에)",
+  "state_ko": "하와이",
+  "state": "HI",
+  "in_home": false,
+  "airport_en": "Lihue Airport",
+  "lat": 21.976,
+  "lon": -159.338,
+  "flights": 1,
+  "times": [
+   "08:45"
+  ],
+  "aircraft": "B737 MAX 8",
+  "operator": "Southwest Airlines",
+  "mainline_flights": 0,
+  "other_airlines": []
+ }
+]

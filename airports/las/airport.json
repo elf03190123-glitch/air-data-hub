@@ -1,0 +1,99 @@
+{
+ "slug": "las",
+ "order": 4,
+ "code": "LAS",
+ "xy": [
+  -115.1523,
+  36.084
+ ],
+ "name": "해리 리드 국제공항(라스베이거스)",
+ "short": "라스베이거스 LAS",
+ "state_ko": "네바다",
+ "airline": "사우스웨스트항공",
+ "connection_label": "사우스웨스트항공",
+ "connection_desc": "라스베이거스에서 가장 많은 도시로 가는 사우스웨스트항공(편명 WN)의 미국 국내선",
+ "index_sub": "사우스웨스트항공 · 국내선 {cities}개 도시 · 인천 직항 주 {weekly}회(대한항공)",
+ "lead": "대한항공 인천 직항(매일)이 도착하는 라스베이거스에서, 이 공항에서 가장 많은 도시로 가는 사우스웨스트항공의 미국 국내선을 네바다주 안과 밖으로 나눠 정리합니다. 대한항공 편과 한 장의 항공권으로 이어지는지는 예약할 때 따로 확인해야 합니다.",
+ "labels": {
+  "kpi_cities": "사우스웨스트항공 국내 도시",
+  "kpi_flights_note": "사우스웨스트항공 국내선",
+  "extra_col": "다른 항공사 편",
+  "extra_none": "사우스웨스트항공만 운항",
+  "table_note": "같은 날 LAS에서 다른 항공사만 가는 미국 국내 도시는 {mainline_only_cities}곳입니다.",
+  "basis": "편명이 WN으로 시작하는 사우스웨스트항공 미국 국내 여객 노선만 셉니다(멕시코 등 국제선 제외). '다른 항공사 편'은 같은 날 같은 도시로 가는 다른 여객 항공사(아메리칸·델타·유나이티드 등) 편수입니다. 인천 쪽 시각은 인천국제공항공사 시간표, LAS 쪽 시각은 편명 기록의 예정 시각입니다.",
+  "brand_ko": {
+   "American Airlines": "아메리칸항공",
+   "Delta Air Lines": "델타항공",
+   "United Airlines": "유나이티드항공",
+   "Alaska Airlines": "알래스카항공",
+   "Spirit Airlines": "스피릿항공",
+   "Frontier": "프런티어항공",
+   "Allegiant Air": "얼리전트항공",
+   "JetBlue": "제트블루",
+   "Sun Country Airlines": "선컨트리항공",
+   "Breeze Airways": "브리즈항공",
+   "JSX": "JSX",
+   "Hawaiian Airlines": "하와이안항공",
+   "Avelo Airlines": "아벨로항공"
+  },
+  "map_note": " 하와이 4곳은 지도 왼쪽 밖에 있습니다."
+ },
+ "collect": {
+  "code": "LAS",
+  "airline_prefix": [
+   "WN"
+  ],
+  "connection_name": "Southwest Airlines",
+  "brands": [
+   "Southwest Airlines"
+  ],
+  "extra_brands": "others",
+  "countries": [
+   "US"
+  ],
+  "home_state": "NV",
+  "utc_offset": -8,
+  "exclude_flights": []
+ },
+ "map": "us",
+ "map_fit_exclude": [
+  "HNL",
+  "OGG",
+  "KOA",
+  "LIH",
+  "ITO"
+ ],
+ "intl": {
+  "hub": "americas",
+  "flights": [
+   {
+    "out": "KE005",
+    "in": "KE006",
+    "airline": "대한항공",
+    "local_arr": "15:10",
+    "local_dep": "22:50",
+    "kr_arr_note": "이틀 뒤"
+   }
+  ],
+  "connect_after": "16:40",
+  "connect_note": "인천편(KE005) 도착 1시간 30분 뒤(16:40)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 국제선→국내선 최소 연결 시간(입국 심사·짐 다시 부치기)은 항공사·날짜마다 달라 참고용이며, 다른 항공사로 따로 예약하면 여유를 더 두는 편이 안전합니다."
+ },
+ "watch": [],
+ "sources": [
+  {
+   "name": "Flightradar24 LAS 출발 시간표",
+   "what": "편명·운항 항공사·기종·예정 출발 시각(하루치)",
+   "url": "https://www.flightradar24.com/data/airports/las/departures"
+  },
+  {
+   "name": "Flightradar24 편명 기록",
+   "what": "인천 직항의 LAS 도착·출발 예정 시각",
+   "url": ""
+  },
+  {
+   "name": "인천국제공항공사 여객 출·도착 시간표",
+   "what": "인천 출발·도착 시각과 운항 요일(미주 허브)",
+   "url": ""
+  }
+ ]
+}
