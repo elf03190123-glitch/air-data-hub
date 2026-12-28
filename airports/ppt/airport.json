@@ -1,0 +1,131 @@
+{
+ "slug": "ppt",
+ "order": 7,
+ "code": "PPT",
+ "xy": [
+  -149.6115,
+  -17.5537
+ ],
+ "name": "파아 국제공항(타히티 파페에테)",
+ "short": "타히티 PPT",
+ "state_ko": "프랑스령 폴리네시아",
+ "airline": "에어타히티",
+ "connection_label": "에어타히티·에어타히티누이",
+ "connection_desc": "섬을 잇는 에어타히티(편명 VT)와 국제선 에어타히티누이(편명 TN)의 노선",
+ "index_sub": "에어타히티 · 섬 {home}곳 포함 {cities}개 도시 · 인천 직항 없음(도쿄·오클랜드·호놀룰루 경유)",
+ "lead": "타히티(프랑스령 폴리네시아)는 인천 직항이 없어 도쿄 나리타·오클랜드·호놀룰루 등을 거쳐 갑니다. 국제선이 모두 닿는 파페에테 공항에서 에어타히티가 잇는 섬(보라보라·무레아·랑기로아 등)과 에어타히티누이 국제선을 프랑스령 폴리네시아 안과 밖으로 나눠 정리합니다.",
+ "labels": {
+  "home": "프랑스령 폴리네시아 안(섬)",
+  "home_short": "섬",
+  "away": "프랑스령 폴리네시아 밖",
+  "kpi_split": "섬 · 국제선",
+  "region_col": "제도·나라",
+  "region_unit": "개 나라·지역",
+  "scope": "노선",
+  "kpi_cities": "노선 도시",
+  "kpi_flights_note": "에어타히티·에어타히티누이 이름으로 운항하는 편",
+  "extra_col": "다른 항공사 편",
+  "extra_none": "에어타히티·에어타히티누이만 운항",
+  "watch_title": "목록 밖 섬 · 다른 항공사만 가는 곳",
+  "table_note": "에어타히티 섬 노선은 요일마다 가는 섬이 달라, 하루 운항에 없는 섬(마르키즈·오스트랄 일부 등)도 있습니다. 같은 날 PPT에서 다른 항공사만 가는 곳은 {mainline_only_cities}곳입니다.",
+  "basis": "편명이 VT·TN으로 시작하고 에어타히티·에어타히티누이 이름으로 운항하는 여객 노선만 셉니다(화물기·전세기 제외). '다른 항공사 편'은 같은 날 같은 곳으로 가는 다른 여객 항공사(에어모아나·에어프랑스 등) 편수입니다. 경유 노선의 시각·요일은 운항 편명 기록의 예정 시각입니다.",
+  "brand_ko": {
+   "Air Moana": "에어모아나",
+   "Air France": "에어프랑스",
+   "Air New Zealand": "에어뉴질랜드",
+   "United Airlines": "유나이티드항공",
+   "French bee": "프렌치비",
+   "Hawaiian Airlines": "하와이안항공",
+   "Air Rarotonga": "에어라로통가",
+   "Air Archipels": "에어아르시펠",
+   "Aircalin": "에어칼린",
+   "Delta Air Lines": "델타항공",
+   "LATAM": "라탐항공"
+  },
+  "map_note": " 섬 노선이 잘 보이도록 국제선 도착지(도쿄·로스앤젤레스 등)는 지도 밖에 둡니다. 보기 단추에서 '밖'을 고르면 국제선 지도로 바뀝니다."
+ },
+ "map": "world",
+ "map_fit_exclude": [
+  "LAX",
+  "SFO",
+  "SEA",
+  "NRT",
+  "HND",
+  "CDG",
+  "SYD",
+  "AKL",
+  "HNL",
+  "SCL"
+ ],
+ "collect": {
+  "code": "PPT",
+  "airline_prefix": [
+   "VT",
+   "TN"
+  ],
+  "connection_name": "Air Tahiti",
+  "brands": [
+   "Air Tahiti",
+   "Air Tahiti Nui"
+  ],
+  "extra_brands": "others",
+  "countries": [],
+  "home_state": "PF",
+  "utc_offset": -10,
+  "exclude_flights": [
+   "VT1033"
+  ]
+ },
+ "intl": {
+  "hub": "",
+  "flights": [],
+  "none_note": "도쿄 나리타·오클랜드·호놀룰루 경유",
+  "via": [
+   {
+    "via": "도쿄 나리타 NRT",
+    "flight": "TN87 · TN88",
+    "airline": "에어타히티누이",
+    "days": "목·일",
+    "dep": "나리타 18:25",
+    "arr": "10:05",
+    "back": "PPT 08:25 → 나리타 15:20(다음 날)",
+    "kr": "인천–나리타 하루 여러 편(일본 허브)"
+   },
+   {
+    "via": "오클랜드 AKL",
+    "flight": "NZ902 · NZ903",
+    "airline": "에어뉴질랜드",
+    "days": "화·목·금·일",
+    "dep": "오클랜드 19:25",
+    "arr": "01:25",
+    "back": "PPT 02:55 → 오클랜드 07:35(다음 날)",
+    "kr": "인천–오클랜드 대한항공 매일(오세아니아 허브)"
+   },
+   {
+    "via": "호놀룰루 HNL",
+    "flight": "AS881 · AS882",
+    "airline": "하와이안항공",
+    "days": "월·금",
+    "dep": "호놀룰루 15:30",
+    "arr": "21:25",
+    "back": "PPT 23:25 → 호놀룰루 05:20(다음 날)",
+    "kr": "인천–호놀룰루 대한항공 2편·에어프레미아(호놀룰루 페이지)"
+   }
+  ],
+  "connect_after": "11:35",
+  "connect_note": "도쿄에서 오는 TN87(10:05 도착) 1시간 30분 뒤(11:35)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 오클랜드편(01:25)은 당일 아침부터, 호놀룰루편(21:25)은 다음 날 아침 편으로 이어집니다. 최소 연결 시간은 항공사·날짜마다 달라 참고용입니다."
+ },
+ "watch": [],
+ "sources": [
+  {
+   "name": "Flightradar24 PPT 출발 시간표",
+   "what": "편명·운항 항공사·기종·예정 출발 시각(하루치)",
+   "url": "https://www.flightradar24.com/data/airports/ppt/departures"
+  },
+  {
+   "name": "Flightradar24 편명 기록",
+   "what": "도쿄·오클랜드·호놀룰루 경유편의 요일·예정 시각",
+   "url": ""
+  }
+ ]
+}

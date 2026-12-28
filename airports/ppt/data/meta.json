@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-27",
+ "weekday": "일",
+ "collected_at": "2026-12-27 20:43",
+ "connection_cities": 19,
+ "home_cities": 17,
+ "connection_flights": 36,
+ "domestic_cities_all": 21,
+ "mainline_only_cities": 2,
+ "both_cities": 6,
+ "skipped_count": 1,
+ "source": "Flightradar24 공항 출발 시간표",
+ "home_others": [
+  {
+   "code": "APK",
+   "city_ko": "아파타키",
+   "state_ko": "투아모투 제도",
+   "flights": 1,
+   "airlines": [
+    "Air Archipels 1"
+   ]
+  }
+ ]
+}

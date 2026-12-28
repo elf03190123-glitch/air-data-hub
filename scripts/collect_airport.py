@@ -43,7 +43,7 @@ AC_NAMES = {"E75L": "E175", "E75S": "E175", "CRJ7": "CRJ-550/700", "CRJ9": "CRJ-
             "A333": "A330-300", "A339": "A330-900neo", "A359": "A350-900", "B712": "B717-200", "B737": "B737-700",
             "B38M": "B737 MAX 8", "B39M": "B737 MAX 9", "A20N": "A320neo", "B788": "B787-8", "B789": "B787-9", "B78X": "B787-10",
             "B772": "B777-200", "B77W": "B777-300ER", "A35K": "A350-1000", "C208": "세스나 208", "AT76": "ATR 72-600",
-            "AT75": "ATR 72-500", "AT72": "ATR 72", "AT46": "ATR 42-600", "AT45": "ATR 42-500", "DH8D": "Q400", "DHC6": "트윈 오터",
+            "AT75": "ATR 72-500", "AT72": "ATR 72", "AT7": "ATR 72", "SF3": "사브 340", "SF34": "사브 340", "AT46": "ATR 42-600", "AT45": "ATR 42-500", "DH8D": "Q400", "DHC6": "트윈 오터",
             "CRJX": "CRJ-1000", "E190": "E190", "E195": "E195", "E290": "E190-E2", "E295": "E195-E2", "A388": "A380-800"}
 CARGO_BRANDS = ("Cargo", "FedEx", "UPS", "Atlas Air", "Kalitta", "DHL", "Jet Linx", "NetJets", "Amazon", "Western Global",
                 "Cargolux", "ABX", "Wiggins", "Ameriflight", "ASL", "Swiftair", "West Atlantic", "Charter", "Corporate Air", "Kamaka")

@@ -1,0 +1,373 @@
+[
+ {
+  "code": "NHV",
+  "city_ko": "누쿠히바",
+  "state_ko": "마르키즈 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Nuku Hiva Airport",
+  "lat": -8.7947,
+  "lon": -140.223,
+  "flights": 1,
+  "times": [
+   "06:00"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "AUQ",
+  "city_ko": "히바오아",
+  "state_ko": "마르키즈 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Atuona Airport",
+  "lat": -9.7688,
+  "lon": -139.011,
+  "flights": 1,
+  "times": [
+   "06:30"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "BOB",
+  "city_ko": "보라보라",
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Bora Bora Airport",
+  "lat": -16.4443,
+  "lon": -151.751,
+  "flights": 8,
+  "times": [
+   "06:35",
+   "07:00",
+   "07:30",
+   "07:50",
+   "10:35",
+   "11:15",
+   "15:00",
+   "18:30"
+  ],
+  "aircraft": "ATR 72-600/ATR 72",
+  "operator": "Air Tahiti",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Air Moana 2"
+  ]
+ },
+ {
+  "code": "RFP",
+  "city_ko": "라이아테아",
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Raiatea Airport",
+  "lat": -16.7228,
+  "lon": -151.465,
+  "flights": 3,
+  "times": [
+   "12:00",
+   "15:40",
+   "16:25"
+  ],
+  "aircraft": "ATR 72-600/ATR 72",
+  "operator": "Air Tahiti",
+  "mainline_flights": 2,
+  "other_airlines": [
+   "Air Moana 2"
+  ]
+ },
+ {
+  "code": "HUH",
+  "city_ko": "후아히네",
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Huahine Fare Airport",
+  "lat": -16.688,
+  "lon": -151.026,
+  "flights": 3,
+  "times": [
+   "07:20",
+   "13:25",
+   "18:00"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Air Moana 1"
+  ]
+ },
+ {
+  "code": "MOZ",
+  "city_ko": "무레아",
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Moorea Airport",
+  "lat": -17.4899,
+  "lon": -149.761,
+  "flights": 2,
+  "times": [
+   "07:55",
+   "10:15"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Air Moana 1"
+  ]
+ },
+ {
+  "code": "MAU",
+  "city_ko": "마우피티",
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Maupiti Airport",
+  "lat": -16.4263,
+  "lon": -152.243,
+  "flights": 1,
+  "times": [
+   "12:55"
+  ],
+  "aircraft": "ATR 42-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "RUR",
+  "city_ko": "루루투",
+  "state_ko": "오스트랄 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Rurutu Airport",
+  "lat": -22.434,
+  "lon": -151.36,
+  "flights": 2,
+  "times": [
+   "11:45",
+   "15:55"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "TUB",
+  "city_ko": "투부아이",
+  "state_ko": "오스트랄 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Tubuai Mataura Airport",
+  "lat": -23.3653,
+  "lon": -149.524,
+  "flights": 1,
+  "times": [
+   "14:30"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "RGI",
+  "city_ko": "랑기로아",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Rangiroa Airport",
+  "lat": -14.9552,
+  "lon": -147.657,
+  "flights": 3,
+  "times": [
+   "09:25",
+   "14:10",
+   "17:30"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Air Moana 1"
+  ]
+ },
+ {
+  "code": "MVT",
+  "city_ko": "마타이바",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Mataiva Airport",
+  "lat": -14.8694,
+  "lon": -148.713,
+  "flights": 2,
+  "times": [
+   "13:15",
+   "14:45"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "AXR",
+  "city_ko": "아루투아",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Arutua Airport",
+  "lat": -15.2463,
+  "lon": -146.62,
+  "flights": 2,
+  "times": [
+   "08:55",
+   "12:35"
+  ],
+  "aircraft": "ATR 72/ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "AAA",
+  "city_ko": "아나아",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Anaa Airport",
+  "lat": -17.3533,
+  "lon": -145.5096,
+  "flights": 1,
+  "times": [
+   "10:20"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "AHE",
+  "city_ko": "아헤",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Ahe Airport",
+  "lat": -14.4276,
+  "lon": -146.256,
+  "flights": 1,
+  "times": [
+   "08:30"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "TIH",
+  "city_ko": "티케하우",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Tikehau Airport",
+  "lat": -15.1196,
+  "lon": -148.23,
+  "flights": 1,
+  "times": [
+   "12:50"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "FAV",
+  "city_ko": "파카라바",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Fakarava Airport",
+  "lat": -16.0541,
+  "lon": -145.656,
+  "flights": 1,
+  "times": [
+   "17:10"
+  ],
+  "aircraft": "ATR 42-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "HOI",
+  "city_ko": "하오",
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "in_home": true,
+  "airport_en": "Hao Airport",
+  "lat": -18.0748,
+  "lon": -140.945,
+  "flights": 1,
+  "times": [
+   "05:30"
+  ],
+  "aircraft": "ATR 72-600",
+  "operator": "Air Tahiti",
+  "mainline_flights": 0,
+  "other_airlines": []
+ },
+ {
+  "code": "LAX",
+  "city_ko": "로스앤젤레스",
+  "state_ko": "미국",
+  "state": "US",
+  "in_home": false,
+  "airport_en": "Los Angeles International Airport",
+  "lat": 33.9425,
+  "lon": -118.407,
+  "flights": 1,
+  "times": [
+   "23:45"
+  ],
+  "aircraft": "B787-9",
+  "operator": "Air Tahiti Nui",
+  "mainline_flights": 1,
+  "other_airlines": [
+   "Air France 1"
+  ]
+ },
+ {
+  "code": "NRT",
+  "city_ko": "도쿄(나리타)",
+  "state_ko": "일본",
+  "state": "JP",
+  "in_home": false,
+  "airport_en": "Tokyo Narita International Airport",
+  "lat": 35.7647,
+  "lon": 140.3863,
+  "flights": 1,
+  "times": [
+   "08:25"
+  ],
+  "aircraft": "B787-9",
+  "operator": "Air Tahiti Nui",
+  "mainline_flights": 0,
+  "other_airlines": []
+ }
+]

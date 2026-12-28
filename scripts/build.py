@@ -456,6 +456,16 @@ def render_airport_page(a: dict, hubs: list[dict]) -> str:
                     '    <div class="rk-wrap"><table class="ap-table">',
                     f'      <thead><tr><th>편명(가는 편 · 오는 편)</th><th>요일(가는 편)</th><th class="ap-n ap-hide-sm">주</th><th>가는 편 · {esc(code)} 도착</th><th>오는 편 · {esc(code)} 출발</th></tr></thead>',
                     "      <tbody>", *trs, "      </tbody>", "    </table></div>", "  </section>"]
+    via = c["intl"].get("via") or []
+    if not fl and via:  # 인천 직항이 없는 공항(타히티): 인천에서 갈 수 있는 경유 노선 (2026-12-28)
+        trs = [f'      <tr><td class="ap-city">{esc(v["via"])}<small>{esc(v["kr"])}</small></td>'
+               f'<td>{esc(v["flight"])}<small class="ap-muted" style="display:block">{esc(v["airline"])}</small></td><td>{esc(v["days"])}</td>'
+               f'<td class="ap-tt">{esc(v["dep"])} → <b>{esc(v["arr"])}</b></td><td class="ap-tt ap-hide-sm">{esc(v["back"])}</td></tr>' for v in via]
+        intl_sec = ['  <section class="rk-box">', f'    <h2>인천에서 가는 길 · 경유 노선 {len(via)}곳</h2>',
+                    f'    <p class="rk-sub">인천 직항이 없어, 인천에서 직항이 있는 공항을 거쳐 {esc(code)}로 갑니다. 시각은 현지 예정 시각(운항 편명 기록)입니다.</p>',
+                    '    <div class="rk-wrap"><table class="ap-table">',
+                    f'      <thead><tr><th>경유지(인천에서)</th><th>편명</th><th>요일</th><th>가는 편 · {esc(code)} 도착</th><th class="ap-hide-sm">오는 편</th></tr></thead>',
+                    "      <tbody>", *trs, "      </tbody>", "    </table></div>", "  </section>"]
     if "table_note" in L:
         tnote = L["table_note"].format(**m)
     else:

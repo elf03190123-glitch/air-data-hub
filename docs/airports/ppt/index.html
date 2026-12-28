@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>타히티 PPT 허브공항 모니터링 — 항공 데이터 허브</title>
+<meta name="description" content="파아 국제공항(타히티 파페에테) 에어타히티 에어타히티·에어타히티누이 노선 연계 도시">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../assets/tokens.css?v=bd06e15a">
+<script>try{var f=localStorage.getItem('adh-fs');if(f==='s'||f==='l')document.documentElement.dataset.fs=f;}catch(e){}</script>
+<script src="../../assets/fontsize.js?v=6299d925" defer></script>
+<script src="../../assets/lang.js?v=baa79b06"></script>
+
+<link rel="stylesheet" href="../../assets/airport.css?v=a85cfdb0">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+</head>
+<body>
+<div id="dash-root">
+<main class="hub-index ap-page">
+  <div class="ab-topbar"><p class="ab-crumb"><a href="../../">‹ 항공 데이터 허브</a></p><div class="ab-tools notranslate" translate="no"><div class="lang-pill" role="group" aria-label="언어 Language"><button type="button" data-lang="en" aria-pressed="true" lang="en" title="English" aria-label="English">EN</button><button type="button" data-lang="ko" aria-pressed="false" lang="ko" title="한국어" aria-label="한국어">한</button><button type="button" data-lang="zh-TW" aria-pressed="false" lang="zh-TW" title="繁體中文" aria-label="繁體中文">繁</button><button type="button" data-lang="zh-CN" aria-pressed="false" lang="zh-CN" title="简体中文" aria-label="简体中文">简</button></div><div class="fs-pill" role="group" aria-label="글자 크기"><button type="button" data-fs="s" aria-pressed="false" aria-label="글자 작게" title="글자 작게">가</button><button type="button" data-fs="m" aria-pressed="true" aria-label="글자 보통" title="글자 보통">가</button><button type="button" data-fs="l" aria-pressed="false" aria-label="글자 크게" title="글자 크게">가</button></div></div></div>
+  <h1 class="ab-title">타히티 PPT 허브공항 모니터링</h1>
+  <p class="ab-lead">타히티(프랑스령 폴리네시아)는 인천 직항이 없어 도쿄 나리타·오클랜드·호놀룰루 등을 거쳐 갑니다. 국제선이 모두 닿는 파페에테 공항에서 에어타히티가 잇는 섬(보라보라·무레아·랑기로아 등)과 에어타히티누이 국제선을 프랑스령 폴리네시아 안과 밖으로 나눠 정리합니다.</p>
+  <p class="ab-by notranslate" translate="no">Prepared by EJ</p>
+  <div class="ap-kpis">
+    <div class="ap-kpi"><span>노선 도시</span><b>19<small>곳</small></b><i>12/27(일) 하루 운항 기준</i></div>
+    <div class="ap-kpi"><span>섬 · 국제선</span><b>17 · 2</b><i>프랑스령 폴리네시아 밖은 2개 나라·지역</i></div>
+    <div class="ap-kpi"><span>하루 출발</span><b>36<small>편</small></b><i>에어타히티·에어타히티누이 이름으로 운항하는 편</i></div>
+    <div class="ap-kpi"><span>인천 직항</span><b>없음</b><i>도쿄 나리타·오클랜드·호놀룰루 경유</i></div>
+  </div>
+  <section class="rk-box">
+    <h2>에어타히티·에어타히티누이 연계노선 지도</h2>
+    <p class="rk-sub">PPT에서 출발하는 에어타히티·에어타히티누이 노선입니다. 선이 굵을수록 하루 편수가 많습니다. 점이나 선에 마우스를 올리면 편수·출발 시각·기종이 나옵니다. 아래 표의 보기 단추를 누르면 지도도 그 범위로 맞춰집니다. 섬 노선이 잘 보이도록 국제선 도착지(도쿄·로스앤젤레스 등)는 지도 밖에 둡니다. 보기 단추에서 &#x27;밖&#x27;을 고르면 국제선 지도로 바뀝니다.</p>
+    <div id="ap-map" class="ap-map"></div>
+    <div class="ap-legend"><span><i class="ap-sw-hub"></i>타히티 PPT</span><span><i class="ap-sw-home"></i>프랑스령 폴리네시아 안(섬)</span><span><i class="ap-sw-out"></i>프랑스령 폴리네시아 밖</span></div>
+  </section>
+  <section class="rk-box">
+    <h2>인천에서 가는 길 · 경유 노선 3곳</h2>
+    <p class="rk-sub">인천 직항이 없어, 인천에서 직항이 있는 공항을 거쳐 PPT로 갑니다. 시각은 현지 예정 시각(운항 편명 기록)입니다.</p>
+    <div class="rk-wrap"><table class="ap-table">
+      <thead><tr><th>경유지(인천에서)</th><th>편명</th><th>요일</th><th>가는 편 · PPT 도착</th><th class="ap-hide-sm">오는 편</th></tr></thead>
+      <tbody>
+      <tr><td class="ap-city">도쿄 나리타 NRT<small>인천–나리타 하루 여러 편(일본 허브)</small></td><td>TN87 · TN88<small class="ap-muted" style="display:block">에어타히티누이</small></td><td>목·일</td><td class="ap-tt">나리타 18:25 → <b>10:05</b></td><td class="ap-tt ap-hide-sm">PPT 08:25 → 나리타 15:20(다음 날)</td></tr>
+      <tr><td class="ap-city">오클랜드 AKL<small>인천–오클랜드 대한항공 매일(오세아니아 허브)</small></td><td>NZ902 · NZ903<small class="ap-muted" style="display:block">에어뉴질랜드</small></td><td>화·목·금·일</td><td class="ap-tt">오클랜드 19:25 → <b>01:25</b></td><td class="ap-tt ap-hide-sm">PPT 02:55 → 오클랜드 07:35(다음 날)</td></tr>
+      <tr><td class="ap-city">호놀룰루 HNL<small>인천–호놀룰루 대한항공 2편·에어프레미아(호놀룰루 페이지)</small></td><td>AS881 · AS882<small class="ap-muted" style="display:block">하와이안항공</small></td><td>월·금</td><td class="ap-tt">호놀룰루 15:30 → <b>21:25</b></td><td class="ap-tt ap-hide-sm">PPT 23:25 → 호놀룰루 05:20(다음 날)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="rk-box">
+    <h2>에어타히티·에어타히티누이 노선 19개 도시</h2>
+    <p class="rk-sub">섬을 잇는 에어타히티(편명 VT)와 국제선 에어타히티누이(편명 TN)의 노선입니다. 출발 시각은 PPT 현지 시각, 편수는 12/27(일) 하루 기준입니다. <b>굵은 시각</b>은 인천편 당일 연결 후보입니다.</p>
+    <div class="ap-filter" role="group" aria-label="보기"><button type="button" data-f="all" aria-pressed="true">전체 19</button><button type="button" data-f="home" aria-pressed="false">프랑스령 폴리네시아 안(섬) 17</button><button type="button" data-f="out" aria-pressed="false">프랑스령 폴리네시아 밖 2</button></div>
+    <p class="ap-states">프랑스령 폴리네시아 밖 2개 나라·지역: 미국 1 · 일본 1</p>
+    <div class="rk-wrap"><table id="ap-table" class="ap-table" data-f="all">
+      <thead><tr><th>도시</th><th>제도·나라</th><th>공항</th><th class="ap-n">하루</th><th>출발 시각(현지)</th><th class="ap-hide-sm">기종</th><th class="ap-n ap-hide-sm">다른 항공사 편</th></tr></thead>
+      <tbody>
+      <tr class="grp home"><td colspan="7">프랑스령 폴리네시아 안(섬) · 17곳<small>하루 34편</small></td></tr>
+      <tr class="home"><td class="ap-city">누쿠히바<small>Nuku Hiva Airport</small></td><td class="ap-st">마르키즈 제도</td><td>NHV</td><td class="ap-n">1</td><td class="ap-times">06:00</td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">히바오아<small>Atuona Airport</small></td><td class="ap-st">마르키즈 제도</td><td>AUQ</td><td class="ap-n">1</td><td class="ap-times">06:30</td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">보라보라<small>Bora Bora Airport</small></td><td class="ap-st">소시에테 제도</td><td>BOB</td><td class="ap-n">8</td><td class="ap-times">06:35 07:00 07:30 07:50 10:35 11:15 <b>15:00</b> <b>18:30</b></td><td class="ap-ac ap-hide-sm">ATR 72-600/<wbr>ATR 72</td><td class="ap-n ap-hide-sm">2편</td></tr>
+      <tr class="home"><td class="ap-city">라이아테아<small>Raiatea Airport</small></td><td class="ap-st">소시에테 제도</td><td>RFP</td><td class="ap-n">3</td><td class="ap-times"><b>12:00</b> <b>15:40</b> <b>16:25</b></td><td class="ap-ac ap-hide-sm">ATR 72-600/<wbr>ATR 72</td><td class="ap-n ap-hide-sm">2편</td></tr>
+      <tr class="home"><td class="ap-city">후아히네<small>Huahine Fare Airport</small></td><td class="ap-st">소시에테 제도</td><td>HUH</td><td class="ap-n">3</td><td class="ap-times">07:20 <b>13:25</b> <b>18:00</b></td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="home"><td class="ap-city">무레아<small>Moorea Airport</small></td><td class="ap-st">소시에테 제도</td><td>MOZ</td><td class="ap-n">2</td><td class="ap-times">07:55 10:15</td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="home"><td class="ap-city">마우피티<small>Maupiti Airport</small></td><td class="ap-st">소시에테 제도</td><td>MAU</td><td class="ap-n">1</td><td class="ap-times"><b>12:55</b></td><td class="ap-ac ap-hide-sm">ATR 42-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">루루투<small>Rurutu Airport</small></td><td class="ap-st">오스트랄 제도</td><td>RUR</td><td class="ap-n">2</td><td class="ap-times"><b>11:45</b> <b>15:55</b></td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">투부아이<small>Tubuai Mataura Airport</small></td><td class="ap-st">오스트랄 제도</td><td>TUB</td><td class="ap-n">1</td><td class="ap-times"><b>14:30</b></td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">랑기로아<small>Rangiroa Airport</small></td><td class="ap-st">투아모투 제도</td><td>RGI</td><td class="ap-n">3</td><td class="ap-times">09:25 <b>14:10</b> <b>17:30</b></td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="home"><td class="ap-city">마타이바<small>Mataiva Airport</small></td><td class="ap-st">투아모투 제도</td><td>MVT</td><td class="ap-n">2</td><td class="ap-times"><b>13:15</b> <b>14:45</b></td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">아루투아<small>Arutua Airport</small></td><td class="ap-st">투아모투 제도</td><td>AXR</td><td class="ap-n">2</td><td class="ap-times">08:55 <b>12:35</b></td><td class="ap-ac ap-hide-sm">ATR 72/<wbr>ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">아나아<small>Anaa Airport</small></td><td class="ap-st">투아모투 제도</td><td>AAA</td><td class="ap-n">1</td><td class="ap-times">10:20</td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">아헤<small>Ahe Airport</small></td><td class="ap-st">투아모투 제도</td><td>AHE</td><td class="ap-n">1</td><td class="ap-times">08:30</td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">티케하우<small>Tikehau Airport</small></td><td class="ap-st">투아모투 제도</td><td>TIH</td><td class="ap-n">1</td><td class="ap-times"><b>12:50</b></td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">파카라바<small>Fakarava Airport</small></td><td class="ap-st">투아모투 제도</td><td>FAV</td><td class="ap-n">1</td><td class="ap-times"><b>17:10</b></td><td class="ap-ac ap-hide-sm">ATR 42-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="home"><td class="ap-city">하오<small>Hao Airport</small></td><td class="ap-st">투아모투 제도</td><td>HOI</td><td class="ap-n">1</td><td class="ap-times">05:30</td><td class="ap-ac ap-hide-sm">ATR 72-600</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      <tr class="grp out"><td colspan="7">프랑스령 폴리네시아 밖 · 2곳<small>하루 2편</small></td></tr>
+      <tr class="out"><td class="ap-city">로스앤젤레스<small>Los Angeles International Airport</small></td><td class="ap-st">미국</td><td>LAX</td><td class="ap-n">1</td><td class="ap-times"><b>23:45</b></td><td class="ap-ac ap-hide-sm">B787-9</td><td class="ap-n ap-hide-sm">1편</td></tr>
+      <tr class="out"><td class="ap-city">도쿄(나리타)<small>Tokyo Narita International Airport</small></td><td class="ap-st">일본</td><td>NRT</td><td class="ap-n">1</td><td class="ap-times">08:25</td><td class="ap-ac ap-hide-sm">B787-9</td><td class="ap-n ap-hide-sm"><span class="ap-muted">없음</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="rk-note">도쿄에서 오는 TN87(10:05 도착) 1시간 30분 뒤(11:35)부터 출발하는 편을 당일 연결 후보로 굵게 표시합니다. 오클랜드편(01:25)은 당일 아침부터, 호놀룰루편(21:25)은 다음 날 아침 편으로 이어집니다. 최소 연결 시간은 항공사·날짜마다 달라 참고용입니다. 에어타히티 섬 노선은 요일마다 가는 섬이 달라, 하루 운항에 없는 섬(마르키즈·오스트랄 일부 등)도 있습니다. 같은 날 PPT에서 다른 항공사만 가는 곳은 2곳입니다.</p>
+  </section>
+  <section class="rk-box">
+    <h2>목록 밖 섬 · 다른 항공사만 가는 곳</h2>
+    <p class="rk-sub">12/27(일) 하루 에어타히티·에어타히티누이 운항에 없어 위 19곳에 들지 않은 곳입니다.</p>
+    <div class="rk-wrap"><table class="ap-table">
+      <thead><tr><th>도시</th><th>제도·나라</th><th>상태</th><th>내용</th><th class="ap-hide-sm">출처</th></tr></thead>
+      <tbody>
+      <tr><td class="ap-city">아파타키<small>APK</small></td><td class="ap-st">투아모투 제도</td><td><span class="ap-badge ">다른 항공사만</span></td><td>하루 1편 · 에어아르시펠 1편</td><td class="ap-hide-sm">운항 편명 기록 12/27(일)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="rk-box">
+    <h2>기준 · 출처</h2>
+    <p class="rk-sub">편명이 VT·TN으로 시작하고 에어타히티·에어타히티누이 이름으로 운항하는 여객 노선만 셉니다(화물기·전세기 제외). &#x27;다른 항공사 편&#x27;은 같은 날 같은 곳으로 가는 다른 여객 항공사(에어모아나·에어프랑스 등) 편수입니다. 경유 노선의 시각·요일은 운항 편명 기록의 예정 시각입니다. 2026-12-27 조회.</p>
+    <ul class="ab-dl"><li><span>Flightradar24 PPT 출발 시간표 <span class="ab-dl-m">· 편명·운항 항공사·기종·예정 출발 시각(하루치)</span></span><span><a href="https://www.flightradar24.com/data/airports/ppt/departures">열기</a></span></li><li><span>Flightradar24 편명 기록 <span class="ab-dl-m">· 도쿄·오클랜드·호놀룰루 경유편의 요일·예정 시각</span></span><span></span></li></ul>
+  </section>
+</main>
+<footer class="site-foot">
+  <span>에어타히티·에어타히티누이 운항 기준 2026-12-27</span>
+</footer>
+</div>
+<script>window.AP={"hub": {"code": "PPT", "name": "파아 국제공항(타히티 파페에테)", "short": "타히티", "xy": [-149.6115, -17.5537]}, "label": "에어타히티·에어타히티누이", "land_url": "../../assets/land-110m.json?v=094c4b32", "land_hi": "", "proj": "world", "fit_exclude": ["LAX", "SFO", "SEA", "NRT", "HND", "CDG", "SYD", "AKL", "HNL", "SCL"], "extra_label": "다른 항공사 편", "extra_none": "에어타히티·에어타히티누이만 운항", "rows": [{"code": "NHV", "city_ko": "누쿠히바", "state_ko": "마르키즈 제도", "in_home": true, "lat": -8.7947, "lon": -140.223, "flights": 1, "times": ["06:00"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "AUQ", "city_ko": "히바오아", "state_ko": "마르키즈 제도", "in_home": true, "lat": -9.7688, "lon": -139.011, "flights": 1, "times": ["06:30"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "BOB", "city_ko": "보라보라", "state_ko": "소시에테 제도", "in_home": true, "lat": -16.4443, "lon": -151.751, "flights": 8, "times": ["06:35", "07:00", "07:30", "07:50", "10:35", "11:15", "15:00", "18:30"], "aircraft": "ATR 72-600/ATR 72", "mainline_flights": 2}, {"code": "RFP", "city_ko": "라이아테아", "state_ko": "소시에테 제도", "in_home": true, "lat": -16.7228, "lon": -151.465, "flights": 3, "times": ["12:00", "15:40", "16:25"], "aircraft": "ATR 72-600/ATR 72", "mainline_flights": 2}, {"code": "HUH", "city_ko": "후아히네", "state_ko": "소시에테 제도", "in_home": true, "lat": -16.688, "lon": -151.026, "flights": 3, "times": ["07:20", "13:25", "18:00"], "aircraft": "ATR 72-600", "mainline_flights": 1}, {"code": "MOZ", "city_ko": "무레아", "state_ko": "소시에테 제도", "in_home": true, "lat": -17.4899, "lon": -149.761, "flights": 2, "times": ["07:55", "10:15"], "aircraft": "ATR 72-600", "mainline_flights": 1}, {"code": "MAU", "city_ko": "마우피티", "state_ko": "소시에테 제도", "in_home": true, "lat": -16.4263, "lon": -152.243, "flights": 1, "times": ["12:55"], "aircraft": "ATR 42-600", "mainline_flights": 0}, {"code": "RUR", "city_ko": "루루투", "state_ko": "오스트랄 제도", "in_home": true, "lat": -22.434, "lon": -151.36, "flights": 2, "times": ["11:45", "15:55"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "TUB", "city_ko": "투부아이", "state_ko": "오스트랄 제도", "in_home": true, "lat": -23.3653, "lon": -149.524, "flights": 1, "times": ["14:30"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "RGI", "city_ko": "랑기로아", "state_ko": "투아모투 제도", "in_home": true, "lat": -14.9552, "lon": -147.657, "flights": 3, "times": ["09:25", "14:10", "17:30"], "aircraft": "ATR 72-600", "mainline_flights": 1}, {"code": "MVT", "city_ko": "마타이바", "state_ko": "투아모투 제도", "in_home": true, "lat": -14.8694, "lon": -148.713, "flights": 2, "times": ["13:15", "14:45"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "AXR", "city_ko": "아루투아", "state_ko": "투아모투 제도", "in_home": true, "lat": -15.2463, "lon": -146.62, "flights": 2, "times": ["08:55", "12:35"], "aircraft": "ATR 72/ATR 72-600", "mainline_flights": 0}, {"code": "AAA", "city_ko": "아나아", "state_ko": "투아모투 제도", "in_home": true, "lat": -17.3533, "lon": -145.5096, "flights": 1, "times": ["10:20"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "AHE", "city_ko": "아헤", "state_ko": "투아모투 제도", "in_home": true, "lat": -14.4276, "lon": -146.256, "flights": 1, "times": ["08:30"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "TIH", "city_ko": "티케하우", "state_ko": "투아모투 제도", "in_home": true, "lat": -15.1196, "lon": -148.23, "flights": 1, "times": ["12:50"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "FAV", "city_ko": "파카라바", "state_ko": "투아모투 제도", "in_home": true, "lat": -16.0541, "lon": -145.656, "flights": 1, "times": ["17:10"], "aircraft": "ATR 42-600", "mainline_flights": 0}, {"code": "HOI", "city_ko": "하오", "state_ko": "투아모투 제도", "in_home": true, "lat": -18.0748, "lon": -140.945, "flights": 1, "times": ["05:30"], "aircraft": "ATR 72-600", "mainline_flights": 0}, {"code": "LAX", "city_ko": "로스앤젤레스", "state_ko": "미국", "in_home": false, "lat": 33.9425, "lon": -118.407, "flights": 1, "times": ["23:45"], "aircraft": "B787-9", "mainline_flights": 1}, {"code": "NRT", "city_ko": "도쿄(나리타)", "state_ko": "일본", "in_home": false, "lat": 35.7647, "lon": 140.3863, "flights": 1, "times": ["08:25"], "aircraft": "B787-9", "mainline_flights": 0}]};</script>
+<script src="../../assets/airport.js?v=27079406"></script>
+</body>
+</html>

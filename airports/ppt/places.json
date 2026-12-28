@@ -1,0 +1,317 @@
+{
+ "BOB": {
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "city_ko": "보라보라"
+ },
+ "RFP": {
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "city_ko": "라이아테아"
+ },
+ "HUH": {
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "city_ko": "후아히네"
+ },
+ "MOZ": {
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "city_ko": "무레아"
+ },
+ "MAU": {
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "city_ko": "마우피티"
+ },
+ "TTI": {
+  "state_ko": "소시에테 제도",
+  "state": "PF",
+  "city_ko": "테티아로아"
+ },
+ "RGI": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "랑기로아"
+ },
+ "FAV": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "파카라바"
+ },
+ "TIH": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "티케하우"
+ },
+ "MVT": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "마타이바"
+ },
+ "AXR": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "아루투아"
+ },
+ "AHE": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "아헤"
+ },
+ "AAA": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "아나아"
+ },
+ "HOI": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "하오"
+ },
+ "APK": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "아파타키"
+ },
+ "MKP": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "마케모"
+ },
+ "TKP": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "타카포토"
+ },
+ "XMH": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "마니히"
+ },
+ "TKX": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "타카로아"
+ },
+ "KKR": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "카우쿠라"
+ },
+ "PKP": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "푸카푸카"
+ },
+ "NAU": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "나푸카"
+ },
+ "FGU": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "팡가타우"
+ },
+ "KHZ": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "카우에히"
+ },
+ "TJN": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "타쿠메"
+ },
+ "RRR": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "라로이아"
+ },
+ "FHZ": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "파카히나"
+ },
+ "NUK": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "누쿠타바케"
+ },
+ "REA": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "레아오"
+ },
+ "PUK": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "푸카루아"
+ },
+ "HHZ": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "히쿠에루"
+ },
+ "RKA": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "아라티카"
+ },
+ "ZTA": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "투레이아"
+ },
+ "TKV": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "타타코토"
+ },
+ "VHZ": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "바히타히"
+ },
+ "NIU": {
+  "state_ko": "투아모투 제도",
+  "state": "PF",
+  "city_ko": "니아우"
+ },
+ "NHV": {
+  "state_ko": "마르키즈 제도",
+  "state": "PF",
+  "city_ko": "누쿠히바"
+ },
+ "AUQ": {
+  "state_ko": "마르키즈 제도",
+  "state": "PF",
+  "city_ko": "히바오아"
+ },
+ "UAP": {
+  "state_ko": "마르키즈 제도",
+  "state": "PF",
+  "city_ko": "우아포우"
+ },
+ "UAH": {
+  "state_ko": "마르키즈 제도",
+  "state": "PF",
+  "city_ko": "우아후카"
+ },
+ "TUB": {
+  "state_ko": "오스트랄 제도",
+  "state": "PF",
+  "city_ko": "투부아이"
+ },
+ "RUR": {
+  "state_ko": "오스트랄 제도",
+  "state": "PF",
+  "city_ko": "루루투"
+ },
+ "RVV": {
+  "state_ko": "오스트랄 제도",
+  "state": "PF",
+  "city_ko": "라이바바에"
+ },
+ "RMT": {
+  "state_ko": "오스트랄 제도",
+  "state": "PF",
+  "city_ko": "리마타라"
+ },
+ "GMR": {
+  "state_ko": "감비에 제도",
+  "state": "PF",
+  "city_ko": "망가레바"
+ },
+ "RAR": {
+  "state_ko": "쿡 제도",
+  "state": "CK",
+  "city_ko": "라로통가"
+ },
+ "AIT": {
+  "state_ko": "쿡 제도",
+  "state": "CK",
+  "city_ko": "아이투타키"
+ },
+ "LAX": {
+  "state_ko": "미국",
+  "state": "US",
+  "city_ko": "로스앤젤레스"
+ },
+ "SFO": {
+  "state_ko": "미국",
+  "state": "US",
+  "city_ko": "샌프란시스코"
+ },
+ "SEA": {
+  "state_ko": "미국",
+  "state": "US",
+  "city_ko": "시애틀"
+ },
+ "HNL": {
+  "state_ko": "미국(하와이)",
+  "state": "US",
+  "city_ko": "호놀룰루"
+ },
+ "NRT": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "도쿄(나리타)"
+ },
+ "HND": {
+  "state_ko": "일본",
+  "state": "JP",
+  "city_ko": "도쿄(하네다)"
+ },
+ "AKL": {
+  "state_ko": "뉴질랜드",
+  "state": "NZ",
+  "city_ko": "오클랜드"
+ },
+ "SYD": {
+  "state_ko": "호주",
+  "state": "AU",
+  "city_ko": "시드니"
+ },
+ "CDG": {
+  "state_ko": "프랑스",
+  "state": "FR",
+  "city_ko": "파리(샤를드골)"
+ },
+ "NOU": {
+  "state_ko": "누벨칼레도니",
+  "state": "NC",
+  "city_ko": "누메아"
+ },
+ "WLS": {
+  "state_ko": "왈리스 푸투나",
+  "state": "WF",
+  "city_ko": "왈리스"
+ },
+ "SCL": {
+  "state_ko": "칠레",
+  "state": "CL",
+  "city_ko": "산티아고"
+ },
+ "IPC": {
+  "state_ko": "칠레",
+  "state": "CL",
+  "city_ko": "이스터섬"
+ },
+ "APW": {
+  "state_ko": "사모아",
+  "state": "WS",
+  "city_ko": "아피아"
+ },
+ "NAN": {
+  "state_ko": "피지",
+  "state": "FJ",
+  "city_ko": "난디"
+ },
+ "ICN": {
+  "state_ko": "한국",
+  "state": "KR",
+  "city_ko": "인천"
+ }
+}
